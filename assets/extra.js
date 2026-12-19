@@ -410,67 +410,168 @@ document.querySelectorAll('[data-rsx]').forEach(x=>{
  new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis&&auto&&!raf){last=0;raf=requestAnimationFrame(loop)}},{threshold:.35}).observe(x);
 });})();
 
-/* 16. tur: otel sayfasında denenebilir rezervasyon şeması (yalnız tarayıcıda, örnek veri) */
+/* 20. tur: otel sayfasında denenebilir mini otel programı (yalnız tarayıcıda, örnek veri) */
 (()=>{const R=document.querySelector('[data-otd]');if(!R)return;
 const N=14,TL=new Intl.NumberFormat('tr-TR',{maximumFractionDigits:0}),tl=v=>'₺'+TL.format(v);
-const TY={S:['Standart',2200],D:['Deniz Manzaralı',3200],A:['Aile Odası',4200]};
+const TY={S:['Standart',2200,2600],D:['Deniz Manzaralı',3200,3800],A:['Aile Odası',4200,4800]};
+const PN={oda:['Yalnız oda',0],kah:['Oda + kahvaltı',200],yp:['Yarım pansiyon',450]};
+const KY=['Telefon','Doğrudan','Kapıdan','Online sayfa','Acente','Booking.com','Expedia'];
 const GUN=['Paz','Pzt','Sal','Çar','Per','Cum','Cmt'],AY=['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'];
 const T0=new Date();T0.setHours(12,0,0,0);const dt=i=>{const d=new Date(T0);d.setDate(d.getDate()+i);return d};
 const dtx=i=>{const d=dt(i);return d.getDate()+' '+AY[d.getMonth()]};
-const ST={ops:'Opsiyonlu',onay:'Onaylı',kon:'Konaklıyor',cikti:'Çıktı'},OD={kirli:'Kirli',temiz:'Temiz',kontrol:'Kontrol edildi'};
-const OK={kirli:'Kirli',temiz:'Temiz',kontrol:'Kontrol ✓'},NX={kirli:'temiz',temiz:'kontrol',kontrol:'kirli'};
-let rooms,bk,seq;
-function seed(){rooms=[['101','S','kontrol'],['102','S','kirli'],['103','S','temiz'],['104','S','temiz'],['201','D','temiz'],['202','D','kontrol'],['203','D','kirli'],['301','A','kontrol']].map(([no,t,s])=>({no,t,s}));
- bk=[{r:'201',f:-1,n:3,ad:'Mehmet Kaya',s:'kon',x:[['Minibar',180]]},{r:'202',f:-2,n:3,ad:'John Smith',s:'kon',x:[]},
-  {r:'101',f:0,n:3,ad:'Ayşe Yılmaz',s:'onay',x:[]},{r:'301',f:0,n:4,ad:'Deniz Arslan',s:'onay',x:[]},{r:'103',f:2,n:2,ad:'Can Öztürk',s:'onay',x:[]},
-  {r:'203',f:3,n:3,ad:'Selin Aydın',s:'ops',x:[]},{r:'104',f:1,n:1,ad:'Zeynep Koç',s:'onay',x:[]},{r:'202',f:5,n:4,ad:'Elif Demir',s:'ops',x:[]}];bk.forEach((b,i)=>b.id='R-'+String(i+1).padStart(5,'0'));seq=bk.length}
-const g=R.querySelector('.otd-g'),kp=R.querySelector('.otd-k'),D=R.querySelector('.otd-d'),DB=D.querySelector('.otd-db'),msg=R.querySelector('.otd-m');
-const room=no=>rooms.find(r=>r.no===no),price=b=>TY[room(b.r).t][1];
-const live=b=>b.s!=='iptal';
-function clash(r,f,n,skip){return bk.some(b=>b!==skip&&live(b)&&b.s!=='cikti'&&b.r===r&&b.f<f+n&&f<b.f+b.n)}
-function folyo(b){const k=b.n*price(b),x=b.x.reduce((a,[,v])=>a+v,0),v=Math.round(k*.02);return{k,x,v,t:k+x+v}}
+const ST={ops:'Opsiyonlu',onay:'Onaylı',kon:'Konaklıyor',cikti:'Çıktı',iptal:'İptal'};
+const OD={kirli:'Kirli',temiz:'Temiz',kontrol:'Kontrol edildi',ariza:'Arızalı'},OK={kirli:'Kirli',temiz:'Temiz',kontrol:'Kontrol ✓',ariza:'Arızalı'};
+const $=s=>R.querySelector(s),e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let rooms,bk,seq,view='onburo',hk='yap',q='',qs='';
+function seed(){rooms=[['101','S','kontrol'],['102','S','kirli'],['103','S','temiz'],['104','S','temiz'],['201','D','temiz'],['202','D','kontrol'],['203','D','kirli'],['301','A','kontrol'],['302','A','ariza']].map(([no,t,s])=>({no,t,s,not:''}));
+ rooms[8].not='Klima bakımda · '+dtx(3)+' tarihine kadar';
+ const B=(r,t,f,n,ad,tel,a,c,p,k,s,x,kap)=>({r,t,f,n,ad,tel,a,c,p,k,s,x:x||[],kap:kap||0,ind:0});
+ bk=[B('201','D',-2,2,'Mehmet Kaya','0533 999 88 77',2,0,'kah','Booking.com','kon',[['Minibar: su ×2, çikolata',180],['Restoran / bar: akşam yemeği',1200]],1500),
+  B('202','D',-1,4,'John Smith','+44 7700 900123',2,0,'yp','Expedia','kon',[],0),
+  B('101','S',0,3,'Ayşe Yılmaz','0532 111 22 33',2,0,'kah','Telefon','onay',[],1000),
+  B('301','A',0,4,'Deniz Arslan','0544 111 22 00',2,2,'kah','Doğrudan','onay',[],2000),
+  B(null,'S',0,1,'Zeynep Koç','0532 555 66 77',2,0,'oda','Kapıdan','onay',[],0),
+  B('103','S',2,2,'Can Öztürk','0505 111 22 33',2,0,'kah','Telefon','onay',[],0),
+  B('203','D',3,3,'Selin Aydın','0542 222 11 00',2,0,'oda','Acente','ops',[],0),
+  B('202','D',5,4,'Elif Demir','0537 200 12 34',2,1,'kah','Online sayfa','ops',[],0),
+  B('104','S',6,2,'Burak Şahin','0530 444 55 66',1,0,'oda','Telefon','onay',[],0),
+  B('301','A',8,3,'Aras ailesi','0533 222 44 55',2,2,'yp','Booking.com','onay',[],3000)];
+ bk.forEach((b,i)=>b.id='R-'+String(i+1).padStart(5,'0'));seq=bk.length}
+const room=no=>rooms.find(r=>r.no===no),live=b=>b.s!=='iptal'&&b.s!=='cikti';
+const ngt=i=>{const d=dt(i).getDay();return d===5||d===6};
+const rate=(t,i)=>TY[t][ngt(i)?2:1];
+function clash(r,f,n,skip){return bk.some(b=>b!==skip&&live(b)&&b.r===r&&b.f<f+n&&f<b.f+b.n)}
+function freeRooms(t,f,n,skip){return rooms.filter(o=>o.t===t&&o.s!=='ariza'&&!clash(o.no,f,n,skip))}
+function freeCount(t,i){const un=bk.filter(b=>live(b)&&!b.r&&b.t===t&&b.f<=i&&i<b.f+b.n).length;return Math.max(freeRooms(t,i,1).length-un,0)}
+function typeFree(t,f,n){for(let i=f;i<f+n;i++)if(freeCount(t,i)<1)return false;return true}
+function folyo(b){let k=0;for(let i=b.f;i<b.f+b.n;i++)k+=rate(b.t,i);const p=PN[b.p][1]*(b.a+b.c)*b.n,x=b.x.reduce((a,v)=>a+v[1],0),v=Math.round(k*.02),t=k+p+x-b.ind+v;return{k,p,x,v,t,kal:t-b.kap}}
+const msg=$('.otd-m'),V=$('.otd-v'),D=$('.otd-d'),DB=D.querySelector('.otd-db');
 function say(t){msg.textContent=t;msg.classList.remove('on');void msg.offsetWidth;msg.classList.add('on')}
-function draw(){
- const head='<div class="otd-row otd-h"><div class="otd-rc">Oda</div>'+Array.from({length:N},(_,i)=>{const d=dt(i);return`<div class="otd-dc${i===0?' td':''}${d.getDay()%6===0?' we':''}"><b>${GUN[d.getDay()]}</b>${d.getDate()} ${AY[d.getMonth()]}</div>`}).join('')+'</div>';
- let last='';const rows=rooms.map(r=>{let sec='';if(r.t!==last){last=r.t;const free=Array.from({length:N},(_,i)=>rooms.filter(o=>o.t===r.t&&!clash(o.no,i,1)).length);
-   sec=`<div class="otd-row otd-sec"><div class="otd-rc">${TY[r.t][0]} <span>${tl(TY[r.t][1])}</span></div>${free.map(v=>`<div class="otd-fr${v?'':' z'}">${v}</div>`).join('')}</div>`}
-  const cells=Array.from({length:N},(_,i)=>`<button type="button" class="otd-c${i===0?' td':''}" style="grid-column:${i+2}" data-r="${r.no}" data-i="${i}" aria-label="Oda ${r.no}, ${dtx(i)}: boş, rezervasyon ekle"></button>`).join('');
-  const bars=bk.filter(b=>b.r===r.no&&live(b)&&b.f+b.n>0&&b.f<N).map(b=>{const a=Math.max(b.f,0),e=Math.min(b.f+b.n,N);
-   return`<button type="button" class="otd-b ${b.s}${b.f<0?' cut':''}" style="grid-column:${a+2}/span ${e-a}" data-b="${b.id}" title="${b.ad} · ${ST[b.s]}"><span>${b.ad}</span></button>`}).join('');
-  return sec+`<div class="otd-row"><div class="otd-rc"><b>${r.no}</b><button type="button" class="otd-s ${r.s}" data-o="${r.no}" aria-label="Oda ${r.no} durumu: ${OD[r.s]}. Değiştir">${OK[r.s]}</button></div>${cells}${bars}</div>`}).join('');
- g.innerHTML=head+rows;
- const occ=rooms.filter(r=>bk.some(b=>b.r===r.no&&live(b)&&b.s!=='cikti'&&b.f<=0&&0<b.f+b.n)).length;
- const gir=bk.filter(b=>b.f===0&&(b.s==='onay'||b.s==='ops')).length,cik=bk.filter(b=>b.s==='kon'&&b.f+b.n===1).length,kir=rooms.filter(r=>r.s==='kirli').length;
- kp.innerHTML=`<div><small>Bu gece doluluk</small><b>%${Math.round(occ/rooms.length*100)}</b><span>${occ} / ${rooms.length} oda</span></div><div><small>Bugün giriş</small><b>${gir}</b><span>bekleyen</span></div><div><small>Yarın çıkış</small><b>${cik}</b><span>konaklayan</span></div><div><small>Kat hizmetleri</small><b>${kir}</b><span>kirli oda</span></div>`}
+const chip=s=>`<span class="otd-st ${s}">${ST[s]}</span>`;
+const tonight=()=>bk.filter(b=>live(b)&&b.f<=0&&0<b.f+b.n&&(b.s==='kon'||b.f===0));
+/* ---------- görünümler */
+function vOnburo(){const tn=tonight(),sell=rooms.filter(r=>r.s!=='ariza').length,occ=tn.length,kon=bk.filter(b=>b.s==='kon');
+ const adr=occ?Math.round(tn.reduce((a,b)=>a+rate(b.t,0),0)/occ):0,hz=rooms.filter(r=>r.s==='temiz'||r.s==='kontrol').length;
+ const gir=bk.filter(b=>b.f===0&&(b.s==='onay'||b.s==='ops'||b.s==='kon')),cik=bk.filter(b=>(b.s==='kon'&&b.f+b.n<=0)||(b.s==='cikti'&&b.cd));
+ const it=(b,btn)=>`<li><button type="button" class="otd-li" data-b="${b.id}"><span class="otd-no">${b.r||'—'}</span><span class="otd-nm"><b>${e(b.ad)}</b><small>${b.id} · ${TY[b.t][0]}</small></span>${chip(b.s)}</button>${btn||''}</li>`;
+ return`<div class="otd-k"><div><small>Bu gece doluluk</small><b>%${sell?Math.round(occ/sell*100):0}</b><span>${occ} / ${sell} oda</span><i style="--w:${sell?occ/sell*100:0}%"></i></div>
+ <div><small>Ortalama oda fiyatı</small><b>${tl(adr)}</b><span>bu gece, dolu oda başına</span></div>
+ <div><small>Konaklayan</small><b>${kon.length} oda</b><span>${kon.reduce((a,b)=>a+b.a+b.c,0)} misafir</span></div>
+ <div class="w"><small>Oda durumu</small><b>${hz} hazır</b><span>${rooms.filter(r=>r.s==='kirli').length} kirli · ${rooms.filter(r=>r.s==='ariza').length} arızalı</span></div></div>
+ <div class="otd-act"><button type="button" class="otd-p" data-new>+ Yeni rezervasyon</button><button type="button" class="otd-q" data-walk>Kapıdan gelen misafir</button></div>
+ <div class="otd-3"><div class="otd-box"><h4>Bugün girişler <span>${gir.length}</span></h4><ul>${gir.map(b=>it(b,b.s==='onay'?`<button type="button" class="otd-p sm" data-a="giris" data-id="${b.id}">Giriş yap</button>`:b.s==='ops'?`<button type="button" class="otd-q sm" data-a="onay" data-id="${b.id}">Onayla</button>`:'')).join('')||'<li class="otd-0">Bugün giriş yok.</li>'}</ul></div>
+ <div class="otd-box"><h4>Bugün çıkışlar <span>${cik.length}</span></h4><ul>${cik.map(b=>it(b,b.s==='kon'?`<button type="button" class="otd-p sm" data-b="${b.id}">Çıkış</button>`:'')).join('')||'<li class="otd-0">Bugün çıkış yok.</li>'}</ul></div>
+ <div class="otd-box"><h4>Konaklayanlar <span>${kon.length}</span></h4><ul>${kon.map(b=>it(b)).join('')||'<li class="otd-0">Konaklayan yok.</li>'}</ul></div></div>`}
+function vSema(){
+ const head='<div class="otd-row otd-h"><div class="otd-rc">Oda</div>'+Array.from({length:N},(_,i)=>{const d=dt(i);return`<div class="otd-dc${i===0?' td':''}${ngt(i)?' we':''}"><b>${GUN[d.getDay()]}</b>${d.getDate()} ${AY[d.getMonth()]}</div>`}).join('')+'</div>';
+ let last='';const rows=rooms.map(r=>{let sec='';if(r.t!==last){last=r.t;
+   sec=`<div class="otd-row otd-sec"><div class="otd-rc">${TY[r.t][0]} <span>${tl(TY[r.t][1])}</span></div>${Array.from({length:N},(_,i)=>{const v=freeCount(r.t,i);return`<div class="otd-fr${v?'':' z'}">${v}</div>`}).join('')}</div>`}
+  const cells=Array.from({length:N},(_,i)=>`<button type="button" class="otd-c${i===0?' td':''}" style="grid-column:${i+2}" data-r="${r.no}" data-i="${i}"${r.s==='ariza'?' disabled':''} aria-label="Oda ${r.no}, ${dtx(i)}: boş, rezervasyon ekle"></button>`).join('');
+  const bars=bk.filter(b=>b.r===r.no&&b.s!=='iptal'&&b.f+b.n>0&&b.f<N).map(b=>{const a=Math.max(b.f,0),z=Math.min(b.f+b.n,N);
+   return`<button type="button" class="otd-b ${b.s}${b.f<0?' cut':''}" style="grid-column:${a+2}/span ${z-a}" data-b="${b.id}" title="${e(b.ad)} · ${ST[b.s]}"><span>${e(b.ad)}</span></button>`}).join('');
+  return sec+`<div class="otd-row${r.s==='ariza'?' ar':''}"><div class="otd-rc"><b>${r.no}</b><span class="otd-s ${r.s}">${OK[r.s]}</span></div>${cells}${bars}</div>`}).join('');
+ return`<div class="otd-w"><div class="otd-g">${head+rows}</div></div><div class="otd-leg"><span><i style="background:#f59e0b"></i>Opsiyonlu</span><span><i style="background:#2f7de1"></i>Onaylı</span><span><i style="background:#16a34a"></i>Konaklıyor</span><span><i style="background:#9aa5b1"></i>Çıktı</span><span class="h">Tip satırındaki sayı: o gece boş oda · boş hücre: rezervasyon ekle · çubuk: folyo</span></div>`}
+function vListe(){const L=bk.filter(b=>(!qs||b.s===qs)&&(!q||(b.ad+' '+b.tel+' '+b.id+' '+(b.r||'')).toLocaleLowerCase('tr').includes(q))).sort((a,b)=>a.f-b.f);
+ return`<div class="otd-fl"><label>Ara<input type="search" data-q value="${e(q)}" placeholder="Ad, telefon, no, oda" autocomplete="off"></label><label>Durum<select data-qs><option value="">Tümü</option>${Object.keys(ST).map(k=>`<option value="${k}"${qs===k?' selected':''}>${ST[k]}</option>`).join('')}</select></label><button type="button" class="otd-p" data-new>+ Yeni rezervasyon</button></div>
+ <div class="otd-tw"><table class="otd-t"><thead><tr><th>No</th><th>Misafir</th><th>Giriş → Çıkış</th><th>Gece</th><th>Oda</th><th>Kişi</th><th>Kaynak</th><th class="n">Tutar</th><th>Durum</th></tr></thead><tbody>${L.map(b=>`<tr data-b="${b.id}" tabindex="0"><td>${b.id}</td><td><b>${e(b.ad)}</b><small>${e(b.tel)}</small></td><td>${dtx(b.f)} → ${dtx(b.f+b.n)}</td><td>${b.n} gece<small>${PN[b.p][0]}</small></td><td>${b.r||'—'}<small>${TY[b.t][0]}</small></td><td>${b.a}+${b.c}</td><td>${b.k}</td><td class="n">${tl(folyo(b).t)}</td><td>${chip(b.s)}</td></tr>`).join('')||'<tr><td colspan="9" class="otd-0">Kayıt bulunamadı.</td></tr>'}</tbody></table></div>`}
+function vKat(){const F={yap:['Yapılacaklar',r=>r.s==='kirli'||r.s==='temiz'],kirli:['Kirli',r=>r.s==='kirli'],temiz:['Temiz',r=>r.s==='temiz'],kontrol:['Kontrol edildi',r=>r.s==='kontrol'],ariza:['Arızalı',r=>r.s==='ariza'],hep:['Tümü',()=>1]};
+ const occ=no=>bk.find(b=>b.r===no&&b.s==='kon'),arr=no=>bk.find(b=>b.r===no&&b.f===0&&(b.s==='onay'||b.s==='ops'));
+ const btn=(no,k,t,p)=>`<button type="button" class="${p?'otd-p':'otd-q'} sm" data-hk="${k}" data-o="${no}">${t}</button>`;
+ return`<div class="otd-chips" role="group" aria-label="Süz">${Object.entries(F).map(([k,[t,fn]])=>`<button type="button" data-hf="${k}" aria-pressed="${hk===k}">${t} <span>${rooms.filter(fn).length}</span></button>`).join('')}</div>
+ <div class="otd-hk">${rooms.filter(F[hk][1]).map(r=>{const o=occ(r.no),a=arr(r.no);return`<div class="otd-rm ${r.s}"><div class="h"><b>${r.no}</b><span class="otd-s ${r.s}">${OD[r.s]}</span></div><small>${TY[r.t][0]} · ${r.no[0]}. kat</small>
+  <p>${r.s==='ariza'?'Satış dışı · '+e(r.not):o?'Dolu · '+e(o.ad):a?'Bugün giriş · '+e(a.ad):'Boş'}</p><div class="a">${
+  r.s==='kirli'?btn(r.no,'temiz','Temizlendi',1)+btn(r.no,'ariza','Arızalı'):r.s==='temiz'?btn(r.no,'kontrol','Kontrol edildi',1)+btn(r.no,'kirli','Kirli')+btn(r.no,'ariza','Arızalı'):r.s==='kontrol'?btn(r.no,'kirli','Kirli')+btn(r.no,'ariza','Arızalı'):btn(r.no,'ac','Satışa aç',1)}</div></div>`}).join('')||'<p class="otd-0">Bu süzgeçte oda yok.</p>'}</div>`}
+function vRapor(){let sold=0,gel=0;const day=Array.from({length:N},(_,i)=>{const L=bk.filter(b=>b.s!=='iptal'&&b.f<=i&&i<b.f+b.n);L.forEach(b=>{sold++;gel+=rate(b.t,i)});return L.length});
+ const av=rooms.filter(r=>r.s!=='ariza').length*N,act=bk.filter(b=>b.s!=='iptal'),src={};
+ act.forEach(b=>{const s=src[b.k]||(src[b.k]=[0,0,0]);s[0]++;for(let i=Math.max(b.f,0);i<Math.min(b.f+b.n,N);i++){s[1]++;s[2]+=rate(b.t,i)}});
+ const mx=rooms.length;
+ return`<p class="otd-per">Dönem: ${dtx(0)} – ${dtx(N-1)} (${N} gece)</p><div class="otd-k"><div><small>Doluluk</small><b>%${Math.round(sold/av*100)}</b><span>${sold} / ${av} oda-gece</span></div><div><small>Oda geliri</small><b>${tl(gel)}</b><span>${act.length} rezervasyon</span></div>
+ <div><small>Ortalama oda fiyatı (ADR)</small><b>${tl(sold?Math.round(gel/sold):0)}</b><span>satılan gece başına</span></div><div><small>Oda başı gelir (RevPAR)</small><b>${tl(Math.round(gel/av))}</b><span>ort. kalış ${(act.reduce((a,b)=>a+b.n,0)/(act.length||1)).toFixed(1).replace('.',',')} gece · ${bk.filter(b=>b.s==='iptal').length} iptal</span></div></div>
+ <div class="otd-ch" role="img" aria-label="Günlük dolu oda sayısı">${day.map((v,i)=>`<div><i style="height:${v/mx*100}%"><em>${v}</em></i><small>${dt(i).getDate()}</small></div>`).join('')}</div>
+ <div class="otd-tw"><table class="otd-t"><thead><tr><th>Kaynak</th><th class="n">Rezervasyon</th><th class="n">Gece</th><th class="n">Gelir</th></tr></thead><tbody>${Object.entries(src).sort((a,b)=>b[1][2]-a[1][2]).map(([k,s])=>`<tr><td>${k}</td><td class="n">${s[0]}</td><td class="n">${s[1]}</td><td class="n">${tl(s[2])}</td></tr>`).join('')}</tbody></table></div>
+ <p class="otd-not">Programdaki rapor ekranında kimlik bildirimi için konaklayanlar listesi de bulunur; bildirimi işletme kendisi yapar.</p>`}
+const VW={onburo:vOnburo,sema:vSema,liste:vListe,kat:vKat,rapor:vRapor};
+function draw(){V.innerHTML=VW[view]();R.querySelectorAll('.otd-tab').forEach(t=>{const on=t.dataset.v===view;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1})}
+/* ---------- pencereler */
 let cur=null;
-function open(html){DB.innerHTML=html;if(!D.open)D.showModal();const f=DB.querySelector('input,select,button');f&&f.focus()}
-function newForm(r,i){cur={r,i};const t=TY[room(r).t];
- open(`<h3>Yeni rezervasyon</h3><p class="otd-sub">Oda ${r} · ${t[0]} · ${dtx(i)} girişli</p><form class="otd-f" data-f="new">
- <label>Ad soyad<input name="ad" value="Misafir" maxlength="40" required autocomplete="off"></label>
- <div class="otd-2"><label>Gece<select name="n">${[1,2,3,4,5,7].map(v=>`<option${v===2?' selected':''}>${v}</option>`).join('')}</select></label>
- <label>Durum<select name="s"><option value="onay">Onaylı</option><option value="ops">Opsiyonlu</option></select></label></div>
- <p class="otd-er" hidden></p><div class="otd-a"><button type="button" class="btn b2" data-x>Vazgeç</button><button class="btn b1">Kaydet</button></div></form>`)}
-function card(id){const b=bk.find(x=>x.id===id);cur=b;const f=folyo(b),t=TY[room(b.r).t];
- const act={ops:'<button class="btn b1" data-a="onay">Onayla</button><button class="btn b2" data-a="iptal">İptal et</button>',
-  onay:'<button class="btn b1" data-a="giris">Giriş yap</button><button class="btn b2" data-a="iptal">İptal et</button>',
-  kon:`<button class="btn b2" data-a="minibar">+ Minibar ₺180</button><button class="btn b2" data-a="rest">+ Restoran ₺600</button><button class="btn b1" data-a="cikis">Çıkış yap · ${tl(f.t)}</button>`,cikti:''}[b.s];
- open(`<h3>${b.id} · ${b.ad}</h3><p class="otd-sub"><span class="otd-st ${b.s}">${ST[b.s]}</span> Oda ${b.r} · ${t[0]} · ${dtx(b.f)} → ${dtx(b.f+b.n)} · ${b.n} gece</p>
- <div class="otd-fo"><b>Folyo</b><div><span>Konaklama (${b.n} gece × ${tl(price(b))})</span><span>${tl(f.k)}</span></div>${b.x.map(([a,v])=>`<div><span>${a}</span><span>${tl(v)}</span></div>`).join('')}
- <div><span>Konaklama vergisi (%2)</span><span>${tl(f.v)}</span></div><div class="t"><span>Toplam</span><span>${tl(f.t)}</span></div></div>
- <div class="otd-a">${act}<button type="button" class="btn b2" data-x>Kapat</button></div>`)}
-g.addEventListener('click',e=>{const c=e.target.closest('.otd-c'),b=e.target.closest('.otd-b'),s=e.target.closest('.otd-rc .otd-s');
- if(s){const r=room(s.dataset.o);r.s=NX[r.s];draw();say(`Oda ${r.no}: ${OD[r.s]}`);g.querySelector(`[data-o="${r.no}"]`).focus()}
- else if(b)card(b.dataset.b);else if(c)newForm(c.dataset.r,+c.dataset.i)});
-D.addEventListener('click',e=>{if(e.target===D||e.target.closest('[data-x]')){D.close();return}
- const a=e.target.closest('[data-a]');if(!a||!cur)return;const b=cur,k=a.dataset.a;
+function open(html){DB.innerHTML=html;if(!D.open)D.showModal();const f=DB.querySelector('input,select,button:not([data-x])');f&&f.focus()}
+function newForm(o){cur=o;const f=o.f||0,n=o.n||1;
+ open(`<div class="otd-dh"><h3>${o.walk?'Kapıdan gelen misafir':'Yeni rezervasyon'}</h3><button type="button" class="otd-q sm" data-x>Kapat</button></div><form class="otd-f" data-f="new">
+ <div class="otd-4"><label>Giriş<select name="f">${Array.from({length:N},(_,i)=>`<option value="${i}"${i===f?' selected':''}>${dtx(i)}</option>`).join('')}</select></label>
+ <label>Gece<select name="n">${[1,2,3,4,5,7].map(v=>`<option${v===n?' selected':''}>${v}</option>`).join('')}</select></label>
+ <label>Yetişkin<select name="a">${[1,2,3,4].map(v=>`<option${v===2?' selected':''}>${v}</option>`).join('')}</select></label>
+ <label>Çocuk<select name="c">${[0,1,2].map(v=>`<option>${v}</option>`).join('')}</select></label></div>
+ <label>Pansiyon<select name="p">${Object.entries(PN).map(([k,[t,v]])=>`<option value="${k}"${k==='kah'?' selected':''}>${t}${v?` (+${tl(v)} kişi/gece)`:''}</option>`).join('')}</select></label>
+ <div class="otd-ty" role="radiogroup" aria-label="Oda tipi"></div>
+ <label>Oda<select name="r"></select></label>
+ <div class="otd-tot"></div>
+ <fieldset><legend>Misafir</legend><label>Ad soyad<input name="ad" value="${o.walk?'Kapıdan misafir':'Misafir'}" maxlength="40" required autocomplete="off"></label>
+ <div class="otd-2"><label>Telefon<input name="tel" value="0532 000 00 00" maxlength="20" autocomplete="off"></label><label>Kaynak<select name="k">${KY.map(k=>`<option${k===(o.walk?'Kapıdan':'Telefon')?' selected':''}>${k}</option>`).join('')}</select></label></div>
+ <div class="otd-3f"><label>Durum<select name="s"><option value="onay">Onaylı</option><option value="ops">Opsiyonlu</option></select></label><label>Kapora (₺)<input name="kap" inputmode="numeric" value="0" maxlength="7"></label><label>İndirim (₺)<input name="ind" inputmode="numeric" value="0" maxlength="6"></label></div></fieldset>
+ <p class="otd-er" hidden></p><div class="otd-a"><button type="button" class="otd-q" data-x>Vazgeç</button><button class="otd-p">${o.walk?'Kaydet ve giriş yap':'Kaydet'}</button></div></form>`);
+ const F=DB.querySelector('form');F.dataset.t=o.r?room(o.r).t:'S';upd(F,o.r)}
+function upd(F,pick){const f=+F.f.value,n=+F.n.value,t=F.dataset.t;
+ F.querySelector('.otd-ty').innerHTML=Object.entries(TY).map(([k,[ad]])=>{let s=0;for(let i=f;i<f+n;i++)s+=rate(k,i);const ok=typeFree(k,f,n),fr=Math.min(...Array.from({length:n},(_,j)=>freeCount(k,f+j)));
+  return`<button type="button" role="radio" aria-checked="${k===t}" data-ty="${k}"${ok?'':' disabled'}><b>${ad}</b><span>${tl(s)}</span><small>${ok?fr+' boş oda':'Dolu'}</small></button>`}).join('');
+ const keep=pick||F.r.value;F.r.innerHTML='<option value="">Girişte otomatik atansın</option>'+rooms.filter(o=>o.t===t&&o.s!=='ariza').map(o=>`<option value="${o.no}"${o.no===keep?' selected':''}>${o.no}${clash(o.no,f,n)?' · bu tarihlerde dolu':''}</option>`).join('');
+ const b={t,f,n,a:+F.a.value,c:+F.c.value,p:F.p.value,x:[],ind:Math.max(+F.ind.value||0,0),kap:0},y=folyo(b);
+ F.querySelector('.otd-tot').innerHTML=`<span>Konaklama ${tl(y.k)}${y.p?` · pansiyon ${tl(y.p)}`:''}${b.ind?` · indirim −${tl(b.ind)}`:''} · vergi (%2) ${tl(y.v)}</span><b>Toplam ${tl(y.t)}</b>`}
+function card(id){const b=bk.find(x=>x.id===id);cur=b;const f=folyo(b);
+ const A={ops:'<button class="otd-p" data-a="onay">Onayla</button><button class="otd-q" data-a="iptal">İptal et</button>',
+  onay:'<button class="otd-p" data-a="giris">Giriş yap</button><button class="otd-q" data-a="iptal">İptal et</button>',
+  kon:`<button class="otd-p" data-a="cikis">Çıkış yap · ${tl(f.kal)}</button>`,cikti:'',iptal:''}[b.s];
+ const fr=b.s==='kon'||b.s==='onay'||b.s==='ops'?freeRooms(b.t,Math.max(b.f,0),b.f+b.n-Math.max(b.f,0),b).filter(o=>o.no!==b.r):[];
+ open(`<div class="otd-dh"><h3>${b.id} · ${e(b.ad)}</h3><button type="button" class="otd-q sm" data-x>Kapat</button></div><p class="otd-sub">${chip(b.s)} ${TY[b.t][0]} · Oda ${b.r||'— (girişte atanır)'} · ${b.k}</p>
+ <div class="otd-inf"><div><small>Giriş → çıkış</small><b>${dtx(b.f)} → ${dtx(b.f+b.n)}</b><span>${b.n} gece</span></div><div><small>Kişi</small><b>${b.a} yetişkin${b.c?' + '+b.c+' çocuk':''}</b><span>${PN[b.p][0]}</span></div><div><small>İletişim</small><b>${e(b.tel)}</b><span>${b.k}</span></div></div>
+ <div class="otd-a l">${A}${b.s!=='iptal'?'<button class="otd-q" data-a="wa">WhatsApp onay mesajı</button><button class="otd-q" data-a="yaz">Folyoyu yazdır</button>':''}</div>
+ ${fr.length?`<label class="otd-od">Oda değiştir<select data-od><option value="">${b.r||'—'} (şu an)</option>${fr.map(o=>`<option>${o.no}</option>`).join('')}</select></label>`:''}
+ <div class="otd-fo"><b>Folyo</b><div><span>Konaklama (${b.n} gece)</span><span>${tl(f.k)}</span></div>${f.p?`<div><span>Pansiyon · ${PN[b.p][0]}</span><span>${tl(f.p)}</span></div>`:''}
+ ${b.x.map((x,i)=>`<div><span>${e(x[0])}${b.s==='kon'?` <button type="button" class="otd-lk" data-xi="${i}">İptal</button>`:''}</span><span>${tl(x[1])}</span></div>`).join('')}
+ ${b.ind?`<div><span>İndirim</span><span>−${tl(b.ind)}</span></div>`:''}<div><span>Konaklama vergisi (%2)</span><span>${tl(f.v)}</span></div><div class="t"><span>Toplam</span><span>${tl(f.t)}</span></div>
+ ${b.kap?`<div><span>${b.s==='cikti'?'Ödeme':'Kapora'}</span><span>−${tl(b.kap)}</span></div>`:''}<div class="t"><span>Kalan</span><span>${tl(b.s==='cikti'?0:f.kal)}</span></div></div>
+ ${b.s==='kon'?'<div class="otd-x"><span>Harcama ekle:</span><button class="otd-q sm" data-h="Minibar|180">Minibar ₺180</button><button class="otd-q sm" data-h="Restoran / bar|600">Restoran / bar ₺600</button><button class="otd-q sm" data-h="Çamaşırhane|250">Çamaşırhane ₺250</button></div>':''}
+ <div class="otd-pv" hidden></div>`)}
+function pv(b,k){const P=DB.querySelector('.otd-pv'),f=folyo(b);P.hidden=false;
+ P.innerHTML=k==='wa'?`<b>Mesaj önizlemesi</b><p>Merhaba ${e(b.ad)}, Mavi Koy Otel rezervasyonunuz onaylandı. ${b.id} · Giriş ${dtx(b.f)} 14:00, çıkış ${dtx(b.f+b.n)} 12:00 · ${TY[b.t][0]} · ${PN[b.p][0]}. Toplam ${tl(f.t)}${b.kap?', kapora '+tl(b.kap):''}.</p><small>Bu denemede hiçbir mesaj gönderilmez. Mesajı gönderen her zaman sizsiniz; otomatik gönderim yoktur.</small>`
+ :`<div class="otd-rc2"><b>MAVİ KOY OTEL</b><span>FOLYO · ${b.id}</span><span>${e(b.ad)} · Oda ${b.r||'—'}</span><span>${dtx(b.f)} → ${dtx(b.f+b.n)} · ${b.n} gece</span><hr><span><i>Konaklama</i><i>${tl(f.k)}</i></span>${f.p?`<span><i>Pansiyon</i><i>${tl(f.p)}</i></span>`:''}${b.x.map(x=>`<span><i>${e(x[0])}</i><i>${tl(x[1])}</i></span>`).join('')}${b.ind?`<span><i>İndirim</i><i>−${tl(b.ind)}</i></span>`:''}<span><i>Konaklama vergisi</i><i>${tl(f.v)}</i></span><hr><span class="t"><i>TOPLAM</i><i>${tl(f.t)}</i></span>${b.kap?`<span><i>Ödenen</i><i>−${tl(b.kap)}</i></span>`:''}<span class="t"><i>KALAN</i><i>${tl(b.s==='cikti'?0:f.kal)}</i></span></div><small>Yazdırma önizlemesi · örnek</small>`;
+ P.scrollIntoView({block:'nearest',behavior:'smooth'})}
+function act(b,k){
  if(k==='onay'){b.s='onay';say(`${b.id} onaylandı`)}
  else if(k==='iptal'){b.s='iptal';say(`${b.id} iptal edildi, oda boşaldı`)}
- else if(k==='giris'){b.s='kon';say(`${b.ad} giriş yaptı · Oda ${b.r}`)}
- else if(k==='minibar'||k==='rest'){b.x.push(k==='rest'?['Restoran / bar',600]:['Minibar',180]);draw();card(b.id);say('Folyoya eklendi');return}
- else if(k==='cikis'){const t=folyo(b).t;b.s='cikti';b.n=Math.max(-b.f,1);room(b.r).s='kirli';say(`Çıkış: ${tl(t)} kasaya. Oda ${b.r} kirli olarak işaretlendi`)}
- D.close();draw()});
-D.addEventListener('submit',e=>{e.preventDefault();const f=e.target,n=+f.n.value,ad=f.ad.value.trim()||'Misafir';
- if(clash(cur.r,cur.i,n)){const er=f.querySelector('.otd-er');er.hidden=false;er.textContent=`Oda ${cur.r} bu gecelerde dolu. Çakışan rezervasyon kaydedilmez; başka bir oda ya da tarih seçin.`;return}
- const b={id:'R-'+String(++seq).padStart(5,'0'),r:cur.r,f:cur.i,n,ad,s:f.s.value,x:[]};bk.push(b);D.close();draw();say(`${b.id} kaydedildi · Oda ${b.r}, ${n} gece`)});
-R.querySelector('.otd-rs').addEventListener('click',()=>{seed();draw();say('Örnek veriler yenilendi')});
+ else if(k==='giris'){if(!b.r){const L=freeRooms(b.t,b.f,b.n,b),o=L.find(r=>r.s!=='kirli')||L[0];if(!o){say('Bu tipte boş oda yok');return}b.r=o.no}
+  const r=room(b.r);b.s='kon';say(`${b.ad} giriş yaptı · Oda ${b.r}${r.s==='kirli'?' (oda kirli görünüyor)':''}`)}
+ else if(k==='cikis'){const f=folyo(b);b.kap=f.t;b.s='cikti';b.cd=1;b.n=Math.max(-b.f,1);say(`Çıkış: kalan ${tl(f.kal)} kasaya alındı`)}
+ draw()}
+/* ---------- olaylar */
+const TB=R.querySelector('.otd-tabs');
+TB.addEventListener('click',ev=>{const t=ev.target.closest('.otd-tab');if(t){view=t.dataset.v;draw()}});
+TB.addEventListener('keydown',ev=>{const T=[...R.querySelectorAll('.otd-tab')],i=T.findIndex(t=>t.dataset.v===view);let j=-1;
+ if(ev.key==='ArrowRight')j=(i+1)%T.length;else if(ev.key==='ArrowLeft')j=(i-1+T.length)%T.length;else if(ev.key==='Home')j=0;else if(ev.key==='End')j=T.length-1;
+ if(j>=0){ev.preventDefault();view=T[j].dataset.v;draw();T[j].focus()}});
+V.addEventListener('click',ev=>{const t=ev.target,a=t.closest('[data-a]'),bb=t.closest('[data-b]'),c=t.closest('.otd-c'),h=t.closest('[data-hk]'),hf=t.closest('[data-hf]');
+ if(a)act(bk.find(x=>x.id===a.dataset.id),a.dataset.a);
+ else if(t.closest('[data-new]'))newForm({f:0,n:2});
+ else if(t.closest('[data-walk]'))newForm({f:0,n:1,walk:1});
+ else if(h){const r=room(h.dataset.o),k=h.dataset.hk;r.s=k==='ac'?'temiz':k;if(k==='ariza')r.not='Bakımda';draw();say(`Oda ${r.no}: ${k==='ac'?'satışa açıldı':OD[k]}`)}
+ else if(hf){hk=hf.dataset.hf;draw()}
+ else if(bb)card(bb.dataset.b);else if(c)newForm({r:c.dataset.r,f:+c.dataset.i,n:2})});
+V.addEventListener('keydown',ev=>{const tr=ev.target.closest('tr[data-b]');if(tr&&(ev.key==='Enter'||ev.key===' ')){ev.preventDefault();card(tr.dataset.b)}});
+V.addEventListener('input',ev=>{if(ev.target.matches('[data-q]')){q=ev.target.value.trim().toLocaleLowerCase('tr');const p=ev.target.selectionStart;draw();const i=V.querySelector('[data-q]');i.focus();i.setSelectionRange(p,p)}});
+V.addEventListener('change',ev=>{if(ev.target.matches('[data-qs]')){qs=ev.target.value;draw();V.querySelector('[data-qs]').focus()}});
+D.addEventListener('click',ev=>{const t=ev.target;if(t===D||t.closest('[data-x]')){D.close();return}
+ const F=DB.querySelector('form[data-f="new"]'),ty=t.closest('[data-ty]');if(F&&ty){F.dataset.t=ty.dataset.ty;upd(F);return}
+ const b=cur;if(!b||!b.id)return;const a=t.closest('[data-a]'),h=t.closest('[data-h]'),xi=t.closest('[data-xi]');
+ if(h){const[n,v]=h.dataset.h.split('|');b.x.push([n,+v]);draw();card(b.id);say('Folyoya eklendi')}
+ else if(xi){b.x.splice(+xi.dataset.xi,1);draw();card(b.id);say('Satır iptal edildi')}
+ else if(a&&(a.dataset.a==='wa'||a.dataset.a==='yaz'))pv(b,a.dataset.a);
+ else if(a){act(b,a.dataset.a);D.close()}});
+D.addEventListener('change',ev=>{const F=ev.target.form;if(F&&F.dataset.f==='new'){upd(F);return}
+ if(ev.target.matches('[data-od]')&&cur&&ev.target.value){const o=cur.r;cur.r=ev.target.value;draw();card(cur.id);say(`Oda değişti: ${o||'—'} → ${cur.r}`)}});
+D.addEventListener('input',ev=>{const F=ev.target.form;if(F&&F.dataset.f==='new'&&ev.target.name==='ind')upd(F)});
+D.addEventListener('submit',ev=>{ev.preventDefault();const F=ev.target,f=+F.f.value,n=+F.n.value,t=F.dataset.t,r=F.r.value||null,er=F.querySelector('.otd-er');
+ const bad=r?clash(r,f,n):!typeFree(t,f,n);
+ if(bad){er.hidden=false;er.textContent=r?`Oda ${r} bu gecelerde dolu. Çakışan rezervasyon kaydedilmez; başka oda ya da tarih seçin.`:`${TY[t][0]} bu tarihlerde dolu. Çakışan rezervasyon kaydedilmez.`;return}
+ const b={id:'R-'+String(++seq).padStart(5,'0'),r,t,f,n,ad:F.ad.value.trim()||'Misafir',tel:F.tel.value.trim(),a:+F.a.value,c:+F.c.value,p:F.p.value,k:F.k.value,s:F.s.value,x:[],kap:Math.max(+F.kap.value||0,0),ind:Math.max(+F.ind.value||0,0)};
+ const w=cur&&cur.walk;bk.push(b);D.close();if(w&&f===0)act(b,'giris');else{draw();say(`${b.id} kaydedildi · ${r?'Oda '+r:TY[t][0]+', oda girişte atanacak'} · ${n} gece`)}});
+$('.otd-rs').addEventListener('click',()=>{seed();q='';qs='';draw();say('Örnek veriler yenilendi')});
 seed();draw();R.classList.add('on')})();
