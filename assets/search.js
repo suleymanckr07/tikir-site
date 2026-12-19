@@ -26,5 +26,5 @@ document.addEventListener('keydown',e=>{const k=(e.key||'').toLowerCase(),t=e.ta
  if(((e.ctrlKey||e.metaKey)&&k==='k')||(k==='/'&&!(t.closest&&t.closest('input,textarea,select,[contenteditable]')))){e.preventDefault();open()}});
 document.querySelectorAll('[data-ks]').forEach(b=>b.addEventListener('click',open));
 if(!/Mac|iP(hone|ad|od)/.test(navigator.platform||navigator.userAgent))document.querySelectorAll('.kbtn kbd').forEach(k=>k.textContent='Ctrl K');
-if('serviceWorker'in navigator&&location.protocol==='https:'&&!PV)addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
+if('serviceWorker'in navigator)navigator.serviceWorker.getRegistrations().then(r=>r.forEach(x=>x.unregister())).catch(()=>{});
 })();
