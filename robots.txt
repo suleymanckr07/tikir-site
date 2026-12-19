@@ -1,0 +1,18 @@
+# Tıkır
+User-agent: *
+Allow: /
+
+# İçeriğin yapay zekâ eğitiminde kullanılmasına izin verilmez (arama motorları etkilenmez)
+User-agent: GPTBot
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: anthropic-ai
+User-agent: ClaudeBot
+User-agent: Bytespider
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: Diffbot
+User-agent: omgili
+Disallow: /
+
+Sitemap: https://www.ALANADI.com.tr/sitemap.xml
