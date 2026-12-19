@@ -388,3 +388,89 @@ g.addEventListener('click',e=>{const b=e.target.closest('.rg-i');if(!b)return;sh
 d.querySelector('[data-p]').onclick=()=>show(cur-1);d.querySelector('[data-n]').onclick=()=>show(cur+1);d.querySelector('[data-x]').onclick=()=>d.close();
 d.addEventListener('click',e=>{if(e.target===d)d.close()});
 d.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});})();
+
+/* 16. tur: sekmeli gerçek ekran gezgini */
+(()=>{const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('[data-rsx]').forEach(x=>{
+ const bs=[...x.querySelectorAll('.rsx-b')],im=[...x.querySelectorAll('.rsx-i img')],lab=x.querySelector('.rsb span');
+ let k=0,t=0,auto=!RM,vis=false,hold=false,raf=0,last=0;const D=6500;
+ function go(n,user){bs[k].style.setProperty('--p',0);k=(n+bs.length)%bs.length;
+  bs.forEach((b,i)=>{const on=i===k;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1});
+  im.forEach((m,i)=>{if(i===k||i===(k+1)%im.length)m.loading='eager';m.classList.toggle('on',i===k)});
+  if(lab)lab.textContent='Tıkır · '+bs[k].dataset.l;t=0;if(user){auto=false;bs.forEach(b=>b.style.setProperty('--p',0))}
+  if(user&&matchMedia('(max-width:900px)').matches)bs[k].scrollIntoView({block:'nearest',inline:'center',behavior:RM?'auto':'smooth'})}
+ bs.forEach((b,i)=>{b.addEventListener('click',()=>go(i,1));
+  b.addEventListener('keydown',e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];
+   if(d){e.preventDefault();go(k+d,1);bs[k].focus()}else if(e.key==='Home'){e.preventDefault();go(0,1);bs[0].focus()}else if(e.key==='End'){e.preventDefault();go(bs.length-1,1);bs[k].focus()}})});
+ x.addEventListener('pointerenter',()=>hold=true);x.addEventListener('pointerleave',()=>hold=false);
+ x.addEventListener('focusin',()=>hold=true);x.addEventListener('focusout',()=>hold=false);
+ function loop(ts){raf=0;if(!vis||!auto)return;const dt=last?Math.min(ts-last,100):0;last=ts;
+  if(!hold&&!document.hidden){t+=dt/D;bs[k].style.setProperty('--p',Math.min(t,1).toFixed(3));if(t>=1)go(k+1)}
+  raf=requestAnimationFrame(loop)}
+ new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis&&auto&&!raf){last=0;raf=requestAnimationFrame(loop)}},{threshold:.35}).observe(x);
+});})();
+
+/* 16. tur: otel sayfasında denenebilir rezervasyon şeması (yalnız tarayıcıda, örnek veri) */
+(()=>{const R=document.querySelector('[data-otd]');if(!R)return;
+const N=14,TL=new Intl.NumberFormat('tr-TR',{maximumFractionDigits:0}),tl=v=>'₺'+TL.format(v);
+const TY={S:['Standart',2200],D:['Deniz Manzaralı',3200],A:['Aile Odası',4200]};
+const GUN=['Paz','Pzt','Sal','Çar','Per','Cum','Cmt'],AY=['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'];
+const T0=new Date();T0.setHours(12,0,0,0);const dt=i=>{const d=new Date(T0);d.setDate(d.getDate()+i);return d};
+const dtx=i=>{const d=dt(i);return d.getDate()+' '+AY[d.getMonth()]};
+const ST={ops:'Opsiyonlu',onay:'Onaylı',kon:'Konaklıyor',cikti:'Çıktı'},OD={kirli:'Kirli',temiz:'Temiz',kontrol:'Kontrol edildi'};
+const OK={kirli:'Kirli',temiz:'Temiz',kontrol:'Kontrol ✓'},NX={kirli:'temiz',temiz:'kontrol',kontrol:'kirli'};
+let rooms,bk,seq;
+function seed(){rooms=[['101','S','kontrol'],['102','S','kirli'],['103','S','temiz'],['104','S','temiz'],['201','D','temiz'],['202','D','kontrol'],['203','D','kirli'],['301','A','kontrol']].map(([no,t,s])=>({no,t,s}));
+ bk=[{r:'201',f:-1,n:3,ad:'Mehmet Kaya',s:'kon',x:[['Minibar',180]]},{r:'202',f:-2,n:3,ad:'John Smith',s:'kon',x:[]},
+  {r:'101',f:0,n:3,ad:'Ayşe Yılmaz',s:'onay',x:[]},{r:'301',f:0,n:4,ad:'Deniz Arslan',s:'onay',x:[]},{r:'103',f:2,n:2,ad:'Can Öztürk',s:'onay',x:[]},
+  {r:'203',f:3,n:3,ad:'Selin Aydın',s:'ops',x:[]},{r:'104',f:1,n:1,ad:'Zeynep Koç',s:'onay',x:[]},{r:'202',f:5,n:4,ad:'Elif Demir',s:'ops',x:[]}];bk.forEach((b,i)=>b.id='R-'+String(i+1).padStart(5,'0'));seq=bk.length}
+const g=R.querySelector('.otd-g'),kp=R.querySelector('.otd-k'),D=R.querySelector('.otd-d'),DB=D.querySelector('.otd-db'),msg=R.querySelector('.otd-m');
+const room=no=>rooms.find(r=>r.no===no),price=b=>TY[room(b.r).t][1];
+const live=b=>b.s!=='iptal';
+function clash(r,f,n,skip){return bk.some(b=>b!==skip&&live(b)&&b.s!=='cikti'&&b.r===r&&b.f<f+n&&f<b.f+b.n)}
+function folyo(b){const k=b.n*price(b),x=b.x.reduce((a,[,v])=>a+v,0),v=Math.round(k*.02);return{k,x,v,t:k+x+v}}
+function say(t){msg.textContent=t;msg.classList.remove('on');void msg.offsetWidth;msg.classList.add('on')}
+function draw(){
+ const head='<div class="otd-row otd-h"><div class="otd-rc">Oda</div>'+Array.from({length:N},(_,i)=>{const d=dt(i);return`<div class="otd-dc${i===0?' td':''}${d.getDay()%6===0?' we':''}"><b>${GUN[d.getDay()]}</b>${d.getDate()} ${AY[d.getMonth()]}</div>`}).join('')+'</div>';
+ let last='';const rows=rooms.map(r=>{let sec='';if(r.t!==last){last=r.t;const free=Array.from({length:N},(_,i)=>rooms.filter(o=>o.t===r.t&&!clash(o.no,i,1)).length);
+   sec=`<div class="otd-row otd-sec"><div class="otd-rc">${TY[r.t][0]} <span>${tl(TY[r.t][1])}</span></div>${free.map(v=>`<div class="otd-fr${v?'':' z'}">${v}</div>`).join('')}</div>`}
+  const cells=Array.from({length:N},(_,i)=>`<button type="button" class="otd-c${i===0?' td':''}" style="grid-column:${i+2}" data-r="${r.no}" data-i="${i}" aria-label="Oda ${r.no}, ${dtx(i)}: boş, rezervasyon ekle"></button>`).join('');
+  const bars=bk.filter(b=>b.r===r.no&&live(b)&&b.f+b.n>0&&b.f<N).map(b=>{const a=Math.max(b.f,0),e=Math.min(b.f+b.n,N);
+   return`<button type="button" class="otd-b ${b.s}${b.f<0?' cut':''}" style="grid-column:${a+2}/span ${e-a}" data-b="${b.id}" title="${b.ad} · ${ST[b.s]}"><span>${b.ad}</span></button>`}).join('');
+  return sec+`<div class="otd-row"><div class="otd-rc"><b>${r.no}</b><button type="button" class="otd-s ${r.s}" data-o="${r.no}" aria-label="Oda ${r.no} durumu: ${OD[r.s]}. Değiştir">${OK[r.s]}</button></div>${cells}${bars}</div>`}).join('');
+ g.innerHTML=head+rows;
+ const occ=rooms.filter(r=>bk.some(b=>b.r===r.no&&live(b)&&b.s!=='cikti'&&b.f<=0&&0<b.f+b.n)).length;
+ const gir=bk.filter(b=>b.f===0&&(b.s==='onay'||b.s==='ops')).length,cik=bk.filter(b=>b.s==='kon'&&b.f+b.n===1).length,kir=rooms.filter(r=>r.s==='kirli').length;
+ kp.innerHTML=`<div><small>Bu gece doluluk</small><b>%${Math.round(occ/rooms.length*100)}</b><span>${occ} / ${rooms.length} oda</span></div><div><small>Bugün giriş</small><b>${gir}</b><span>bekleyen</span></div><div><small>Yarın çıkış</small><b>${cik}</b><span>konaklayan</span></div><div><small>Kat hizmetleri</small><b>${kir}</b><span>kirli oda</span></div>`}
+let cur=null;
+function open(html){DB.innerHTML=html;if(!D.open)D.showModal();const f=DB.querySelector('input,select,button');f&&f.focus()}
+function newForm(r,i){cur={r,i};const t=TY[room(r).t];
+ open(`<h3>Yeni rezervasyon</h3><p class="otd-sub">Oda ${r} · ${t[0]} · ${dtx(i)} girişli</p><form class="otd-f" data-f="new">
+ <label>Ad soyad<input name="ad" value="Misafir" maxlength="40" required autocomplete="off"></label>
+ <div class="otd-2"><label>Gece<select name="n">${[1,2,3,4,5,7].map(v=>`<option${v===2?' selected':''}>${v}</option>`).join('')}</select></label>
+ <label>Durum<select name="s"><option value="onay">Onaylı</option><option value="ops">Opsiyonlu</option></select></label></div>
+ <p class="otd-er" hidden></p><div class="otd-a"><button type="button" class="btn b2" data-x>Vazgeç</button><button class="btn b1">Kaydet</button></div></form>`)}
+function card(id){const b=bk.find(x=>x.id===id);cur=b;const f=folyo(b),t=TY[room(b.r).t];
+ const act={ops:'<button class="btn b1" data-a="onay">Onayla</button><button class="btn b2" data-a="iptal">İptal et</button>',
+  onay:'<button class="btn b1" data-a="giris">Giriş yap</button><button class="btn b2" data-a="iptal">İptal et</button>',
+  kon:`<button class="btn b2" data-a="minibar">+ Minibar ₺180</button><button class="btn b2" data-a="rest">+ Restoran ₺600</button><button class="btn b1" data-a="cikis">Çıkış yap · ${tl(f.t)}</button>`,cikti:''}[b.s];
+ open(`<h3>${b.id} · ${b.ad}</h3><p class="otd-sub"><span class="otd-st ${b.s}">${ST[b.s]}</span> Oda ${b.r} · ${t[0]} · ${dtx(b.f)} → ${dtx(b.f+b.n)} · ${b.n} gece</p>
+ <div class="otd-fo"><b>Folyo</b><div><span>Konaklama (${b.n} gece × ${tl(price(b))})</span><span>${tl(f.k)}</span></div>${b.x.map(([a,v])=>`<div><span>${a}</span><span>${tl(v)}</span></div>`).join('')}
+ <div><span>Konaklama vergisi (%2)</span><span>${tl(f.v)}</span></div><div class="t"><span>Toplam</span><span>${tl(f.t)}</span></div></div>
+ <div class="otd-a">${act}<button type="button" class="btn b2" data-x>Kapat</button></div>`)}
+g.addEventListener('click',e=>{const c=e.target.closest('.otd-c'),b=e.target.closest('.otd-b'),s=e.target.closest('.otd-rc .otd-s');
+ if(s){const r=room(s.dataset.o);r.s=NX[r.s];draw();say(`Oda ${r.no}: ${OD[r.s]}`);g.querySelector(`[data-o="${r.no}"]`).focus()}
+ else if(b)card(b.dataset.b);else if(c)newForm(c.dataset.r,+c.dataset.i)});
+D.addEventListener('click',e=>{if(e.target===D||e.target.closest('[data-x]')){D.close();return}
+ const a=e.target.closest('[data-a]');if(!a||!cur)return;const b=cur,k=a.dataset.a;
+ if(k==='onay'){b.s='onay';say(`${b.id} onaylandı`)}
+ else if(k==='iptal'){b.s='iptal';say(`${b.id} iptal edildi, oda boşaldı`)}
+ else if(k==='giris'){b.s='kon';say(`${b.ad} giriş yaptı · Oda ${b.r}`)}
+ else if(k==='minibar'||k==='rest'){b.x.push(k==='rest'?['Restoran / bar',600]:['Minibar',180]);draw();card(b.id);say('Folyoya eklendi');return}
+ else if(k==='cikis'){const t=folyo(b).t;b.s='cikti';b.n=Math.max(-b.f,1);room(b.r).s='kirli';say(`Çıkış: ${tl(t)} kasaya. Oda ${b.r} kirli olarak işaretlendi`)}
+ D.close();draw()});
+D.addEventListener('submit',e=>{e.preventDefault();const f=e.target,n=+f.n.value,ad=f.ad.value.trim()||'Misafir';
+ if(clash(cur.r,cur.i,n)){const er=f.querySelector('.otd-er');er.hidden=false;er.textContent=`Oda ${cur.r} bu gecelerde dolu. Çakışan rezervasyon kaydedilmez; başka bir oda ya da tarih seçin.`;return}
+ const b={id:'R-'+String(++seq).padStart(5,'0'),r:cur.r,f:cur.i,n,ad,s:f.s.value,x:[]};bk.push(b);D.close();draw();say(`${b.id} kaydedildi · Oda ${b.r}, ${n} gece`)});
+R.querySelector('.otd-rs').addEventListener('click',()=>{seed();draw();say('Örnek veriler yenilendi')});
+seed();draw();R.classList.add('on')})();

@@ -8,7 +8,7 @@ const PAGE=document.documentElement.dataset.page||'';
 const NUL=document.createElement('div');
 const $=(s,r=document)=>r.querySelector(s)||(PAGE?NUL:null),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const IC={
+const IC={yatak:'<path d="M3 19V6M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="11.5" r="2"/>',
  catal:'<path d="M7 3v8M5 3v4a2 2 0 0 0 4 0V3M7 11v10M17 21V3c-2 1-3.5 4-3.5 8h3.5"/>',
  kahve:'<path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM16 10h2a2 2 0 0 1 0 4h-2M8 3v3M12 3v3"/>',
  bufe:'<path d="M3 9l2-5h14l2 5zM4 9v12h16V9M10 21v-6h4v6"/>',
@@ -53,7 +53,7 @@ const ic=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg
 const SEK=[
  {ad:'Restoran / dönerci',g:0,ic:'catal',p:'restoran'},{ad:'Kafe',g:0,ic:'kahve',p:'kafe'},{ad:'Büfe',g:0,ic:'bufe'},{ad:'Pastane',g:0,ic:'pasta',p:'pastane'},{ad:'Tekel',g:0,ic:'tekel'},
  {ad:'Market',g:1,ic:'sepet',p:'market'},{ad:'Giyim / butik / ayakkabı',g:1,ic:'giyim',p:'giyim'},{ad:'Teknoloji mağazası',g:1,ic:'tekno'},{ad:'Aksesuar mağazası',g:1,ic:'aksesuar'},{ad:'Kırtasiye / kitapçı',g:1,ic:'kitap'},{ad:'Pet shop',g:1,ic:'pati'},{ad:'Çiçekçi',g:1,ic:'cicek'},
- {ad:'Berber / kuaför',g:2,ic:'makas',p:'berber'},{ad:'Oto yıkama / oto servis',g:2,ic:'araba',p:'oto-yikama'},{ad:'Telefon teknik servisi',g:2,ic:'telefon',p:'teknik-servis'},{ad:'Kuru temizleme / terzi / ayakkabı tamiri',g:2,ic:'aski'},{ad:'Spor salonu / pilates / stüdyo',g:2,ic:'spor'},
+ {ad:'Berber / kuaför',g:2,ic:'makas',p:'berber'},{ad:'Oto yıkama / oto servis',g:2,ic:'araba',p:'oto-yikama'},{ad:'Telefon teknik servisi',g:2,ic:'telefon',p:'teknik-servis'},{ad:'Kuru temizleme / terzi / ayakkabı tamiri',g:2,ic:'aski'},{ad:'Spor salonu / pilates / stüdyo',g:2,ic:'spor'},{ad:'Otel / pansiyon',g:2,ic:'yatak',p:'otel'},
  {ad:'Diğer',g:3,ic:'kutu'}
 ];
 const GRUP=[['Yeme-içme','Masa, garson, mutfak, QR menü ve paket servis tek sistemde.'],['Perakende','Barkodlu hızlı kasa, stok ve varyantlar.'],['Hizmet','Randevu, iş takibi, müşteri kartı.'],['Diğer','Genel satış ve stok.']];
@@ -67,7 +67,7 @@ const F6=[
  ['ekip','Personel vardiyaları','Haftalık plan, günlük bölüm ataması, izin talepleri ve yoğun saat tahmini.',1]
 ];
 const NEDEN=[
- ['18 sektöre özel panel','Her sektör kendi ekranlarını görür; size gereksiz menü kalabalığı yok.'],
+ ['19 sektöre özel panel','Her sektör kendi ekranlarını görür; size gereksiz menü kalabalığı yok.'],
  ['Menü mühendisliği','Hangi yemeğin size para kazandırdığını görürsünüz.'],
  ['Yoğun saat tahmini','Cuma akşamı kaç garson lazım, geçmiş satışlarınıza bakıp program söyler.'],
  ['Personelin kendi uygulaması','Vardiya, bölüm, izin talebi ve kontrol listesi personelin telefonunda.'],
@@ -89,7 +89,7 @@ const SSS=[
  ['Kurulum gerekiyor mu?','Hayır. Program tarayıcıdan açılır. Yalnız fiş ve mutfak yazıcısı kullanacaksanız Windows bilgisayara küçük bir yazdırma aracı kurulur.','bas'],
  ['Ücretsiz deneme süresi ne kadar?','14 gün. Deneme süresince programı kendi ürünleriniz ve ekibinizle kullanırsınız; süre bitince size uygun paketi birlikte seçeriz.','ucret'],
  ['Eski programımdaki veriler taşınır mı?','Evet. Ürünlerinizi ve müşterilerinizi, veresiye bakiyeleriyle birlikte, Excel ya da CSV dosyasıyla tek seferde aktarabilirsiniz.','bas'],
- ['Hangi sektörlere uygun?','Restoran, kafe, market, berber ve oto yıkama başta olmak üzere 18 sektöre özel panel var. Her sektör kendi ekranlarını görür. Tamamı <a href="#sektorler">Sektörler</a> sayfasında.','bas'],
+ ['Hangi sektörlere uygun?','Restoran, kafe, market, berber ve oto yıkama başta olmak üzere 19 sektöre özel panel var. Her sektör kendi ekranlarını görür. Tamamı <a href="#sektorler">Sektörler</a> sayfasında.','bas'],
  ['Hangi cihazlarda çalışır?','Bilgisayar, tablet ve telefonda; güncel bir tarayıcı yeterli. Aynı hesapla her cihazdan girersiniz.','cihaz'],
  ['Fiş yazıcım çalışır mı?','Fiş ve mutfak yazıcılarına Windows yazdırma aracıyla doğrudan yazdırılır. Yazıcı modeliniz için bize <a href="#iletisim">sorabilirsiniz</a>.','cihaz'],
  ['Yazarkasa (ÖKC) ve e-Fatura desteği var mı?','Şu an yok. Yazarkasa bağlantısı ile e-Adisyon, e-Arşiv ve e-Fatura yol haritamızda.','cihaz'],
@@ -135,7 +135,7 @@ const VIEWS={
  iletisim:['Demo İste ve İletişim | Tıkır','Demo isteyin, işletmenize ve sektörünüze uygun adisyon, kasa ve yönetim ekranlarını size gösterelim.'],
  kvkk:['KVKK Aydınlatma Metni | Tıkır','Tıkır KVKK aydınlatma metni: hangi kişisel verilerin hangi amaçla işlendiği ve 6698 sayılı Kanun kapsamındaki haklarınız.'],cerez:['Çerez Politikası | Tıkır','Tıkır çerez politikası: sitede hangi çerezlerin kullanıldığı, ne amaçla kullanıldığı ve çerezleri nasıl yönetebileceğiniz.'],'kullanim-kosullari':['Kullanım Koşulları | Tıkır','Tıkır kullanım koşulları: web sitesinin ve programın kullanımına ilişkin şartlar, taraflar ve sorumluluklar.']
 };
-const EXTRA={kafe:1,pastane:1,giyim:1,'teknik-servis':1,rehber:1};
+const EXTRA={kafe:1,pastane:1,giyim:1,'teknik-servis':1,otel:1,rehber:1};
 if(PAGE&&!VIEWS[PAGE])VIEWS[PAGE]=[document.title,''];
 const BC={ozellikler:'Özellikler',sektorler:'Sektörler',restoran:'Restoran ve kafe',berber:'Berber ve kuaför','oto-yikama':'Oto yıkama',market:'Market','qr-menu':'QR menü',fiyatlar:'Fiyatlar',guvenlik:'Güvenlik',iletisim:'İletişim',kvkk:'KVKK',cerez:'Çerez politikası','kullanim-kosullari':'Kullanım koşulları'};
 
@@ -303,10 +303,10 @@ const QRT=[['dil','5 dilde menü','Türkçe, İngilizce, Almanca, Rusça ve Arap
  ['bulut','Komisyonsuz online sipariş sayfası','İşletmenizin kendi linkiyle online sipariş alırsınız.']];
 if($('#qrT'))$('#qrT').innerHTML=QRT.map((c,i)=>`<div class="rv" style="--d:${(i%3)*.06}s">${ic(c[0])}<h3>${c[1]}</h3><p>${c[2]}</p></div>`).join('');
 $('#cihazT').innerHTML=CIH.map((c,i)=>`<div class="rv" style="--d:${(i%3)*.06}s">${ic(c[0])}<h3>${c[1]}</h3><p>${c[2]}</p></div>`).join('');
-$('#side').innerHTML=FG.map(g=>`<button data-jump="fg-${g.id}">${g.ad}</button>`).join('');
+if(!$('#side').children.length)$('#side').innerHTML=FG.map(g=>`<button data-jump="fg-${g.id}">${g.ad}</button>`).join('');
 const mac=k=>`<div class="mac"><div class="lid"><canvas class="scr" data-k="${k}"></canvas></div><div class="base"></div></div>`;
 const iph=k=>`<div class="iph"><canvas class="scr" data-k="${k}"></canvas></div>`;
-$('#fgroups').innerHTML=FG.map(g=>`<div class="fb2" id="fg-${g.id}"><div class="rv"><div class="ico">${ic(g.ic)}</div><h2>${g.ad}</h2><ul class="list">${g.l.map(l=>`<li>${l}</li>`).join('')}</ul></div><div class="rv" style="--d:.08s">${PH.has(g.k)?`<div style="max-width:250px;margin:0 auto">${iph(g.k)}</div>`:mac(g.k)}<p class="shot">Örnek ekran, gerçek görüntüyle değiştirilecek.</p></div></div>`).join('');
+if(!$('#fgroups').children.length)$('#fgroups').innerHTML=FG.map(g=>`<div class="fb2" id="fg-${g.id}"><div class="rv"><div class="ico">${ic(g.ic)}</div><h2>${g.ad}</h2><ul class="list">${g.l.map(l=>`<li>${l}</li>`).join('')}</ul></div><div class="rv" style="--d:.08s">${PH.has(g.k)?`<div style="max-width:250px;margin:0 auto">${iph(g.k)}</div>`:mac(g.k)}<p class="shot">Örnek ekran, gerçek görüntüyle değiştirilecek.</p></div></div>`).join('');
 $('#big4').innerHTML=SK.map((id,i)=>{const s=SP[id];return `<a href="#${id}" class="card rv" style="--d:${i*.06}s"><div class="ico">${ic(s.ic)}</div><h3>${s.ad}</h3><p>${s.c[0]}.</p><span class="lnk">Sayfaya git ${arrow}</span></a>`}).join('');
 $('#groups').innerHTML=GRUP.map((g,gi)=>`<div class="grp"><h3 class="rv">${g[0]}</h3><p class="mut rv" style="margin:4px 0 0">${g[1]}</p><div class="g4">${SEK.filter(s=>s.g===gi).map((s,i)=>`<div class="card sc rv" style="--d:${(i%4)*.05}s"><div class="ico">${ic(s.ic)}</div><div><b>${s.ad}</b>${s.p?`<a href="#${s.p}">Ayrıntılı sayfa</a>`:`<span class="mut">Panel hazır</span>`}</div></div>`).join('')}</div></div>`).join('');
 $('#f-sek').insertAdjacentHTML('beforeend',SEK.map(s=>`<option>${s.ad}</option>`).join(''));

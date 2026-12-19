@@ -2,7 +2,7 @@
 
 > Tıkır, SC Mobile Studio tarafından Türkiye’de geliştirilen bulut tabanlı işletme programıdır.
 
-> Türkiye'deki küçük ve orta işletmeler için bulut tabanlı adisyon, hızlı satış ve işletme yönetimi programı. Restoran, kafe, market, berber, oto yıkama ve toplam 18 sektöre özel panel. Tarayıcıdan çalışır; bilgisayar, tablet ve telefonda aynı hesap kullanılır.
+> Türkiye'deki küçük ve orta işletmeler için bulut tabanlı adisyon, hızlı satış ve işletme yönetimi programı. Restoran, kafe, market, berber, oto yıkama ve toplam 19 sektöre özel panel. Tarayıcıdan çalışır; bilgisayar, tablet ve telefonda aynı hesap kullanılır.
 
 Önemli notlar:
 - Yazarkasa (ÖKC), e-Adisyon, e-Arşiv ve e-Fatura bağlantıları şu an yoktur; yol haritasındadır.
@@ -28,6 +28,7 @@
 - [Berber ve kuaför](https://www.ALANADI.com.tr/berber/): Usta ve koltuk bazlı randevu, sıra.
 - [Oto yıkama](https://www.ALANADI.com.tr/oto-yikama/): Bölme takibi, yıkamacı primleri.
 - [Telefon teknik servisi](https://www.ALANADI.com.tr/teknik-servis/): Cihaz kabul, IMEI, iş takibi.
+- [Otel ve pansiyon](https://www.ALANADI.com.tr/otel/): Rezervasyon şeması, ön büro, folyo ve kat hizmetleri.
 - [QR menü](https://www.ALANADI.com.tr/qr-menu/): 5 dilde menü, alerjen filtresi, masadan sipariş.
 
 ## Rehber
