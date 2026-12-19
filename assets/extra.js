@@ -350,3 +350,41 @@ document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',a
  try{await navigator.clipboard.writeText(v);ok=true}catch(_){try{const t=document.createElement('textarea');t.value=v;document.body.appendChild(t);t.select();ok=document.execCommand('copy');t.remove()}catch(_){}}
  const o=b.textContent;b.textContent=ok?'Kopyalandı':'Kopyalanamadı';setTimeout(()=>b.textContent=o,1600)}));
 })();
+/* 15. tur: masaüstü vitrin — açılışta cihazlar belirir ve büyür, kaydırdıkça ekran değişir */
+(()=>{const stage=document.getElementById('stage'),story=document.getElementById('story'),vt=stage&&stage.querySelector('.vt');
+if(!vt||!story||!matchMedia('(min-width:1024px) and (min-height:600px)').matches)return;
+document.documentElement.classList.add('vt-on');
+const M=[...vt.querySelectorAll('.vt-mon img')],T=[...vt.querySelectorAll('.vt-tab img')],P=[...stage.querySelectorAll('.vt-txt p')],B=[...stage.querySelectorAll('.vt-st button')],N=M.length;
+const scrM=vt.querySelector('.vt-mon .vt-scr'),scrT=vt.querySelector('.vt-tab .vt-scr'),hx=stage.querySelector('.htx');
+const HE=.14,OU=.9,cl=v=>Math.max(0,Math.min(1,v)),ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+let cur=-1,raf=0;
+function show(k){if(k===cur)return;const first=cur<0;cur=k;
+ M.forEach((m,i)=>m.classList.toggle('on',i===k));T.forEach((m,i)=>m.classList.toggle('on',i===k));
+ P.forEach((m,i)=>m.classList.toggle('on',i===k));B.forEach((b,i)=>{b.classList.toggle('on',i===k);b.setAttribute('aria-current',i===k?'step':'false')});
+ if(!first)[scrM,scrT].forEach(s=>{s.classList.remove('sw');void s.offsetWidth;s.classList.add('sw')});
+ // sıradaki ekranı önceden yükle
+ [M[k+1],T[k+1]].forEach(im=>{if(im&&im.loading==='lazy')im.loading='eager'})}
+function tick(){raf=0;const r=story.getBoundingClientRect(),tot=r.height-innerHeight,p=tot>0?cl(-r.top/tot):0;
+ const W=stage.clientWidth,H=stage.clientHeight,hh=hx?hx.offsetHeight:300,capH=150;
+ const s0=Math.max(.3,Math.min(W*.6/1000,(H-hh-110)/640)),s1=Math.max(.3,Math.min(W*.86/1000,(H-capH-40)/640));
+ const g=ease(cl(p/HE)),o=ease(cl((p-OU)/(1-OU))),s=(s0+(s1-s0)*g)*(1-.14*o),y0=Math.max(12,(H-hh-90-640*s0)/2),y1=Math.max(10,(H-capH-640*s1)/2),y=y0+(y1-y0)*g-24*o;
+ vt.style.setProperty('--s',s.toFixed(4));vt.style.setProperty('--y',y.toFixed(1)+'px');
+ const q=cl((p-HE)/(OU-HE))*N;show(Math.min(N-1,Math.floor(q)));
+ B.forEach((b,i)=>b.style.setProperty('--f',cl(q-i).toFixed(3)))}
+const req=()=>{if(!raf)raf=requestAnimationFrame(tick)};
+addEventListener('scroll',req,{passive:true});addEventListener('resize',req);
+B.forEach((b,i)=>b.addEventListener('click',()=>{const r=story.getBoundingClientRect(),tot=r.height-innerHeight,top=scrollY+r.top;
+ scrollTo({top:top+(HE+(i+.5)/N*(OU-HE))*tot,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}));
+tick();})();
+/* 15. tur: gerçek uygulama galerisi — süzgeç ve büyük görüntü */
+(()=>{const g=document.querySelector('.rg-g');if(!g)return;
+const C=[...g.querySelectorAll('.rg-c')],F=[...document.querySelectorAll('.rg-f button')];
+F.forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.k;F.forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));C.forEach(c=>{c.hidden=!(k==='hepsi'||c.dataset.k===k)})}));
+const d=document.querySelector('.rg-dlg');if(!d||!d.showModal)return;
+const im=d.querySelector('img'),cap=d.querySelector('.rg-bar span');let cur=0;
+const vis=()=>C.filter(c=>!c.hidden);
+const show=i=>{const v=vis();cur=(i+v.length)%v.length;const c=v[cur],s=c.querySelector('img');im.src=s.dataset.full||s.src;im.alt=s.alt;cap.textContent=c.querySelector('h3').textContent+' · '+(cur+1)+' / '+v.length};
+g.addEventListener('click',e=>{const b=e.target.closest('.rg-i');if(!b)return;show(vis().indexOf(b.closest('.rg-c')));d.showModal()});
+d.querySelector('[data-p]').onclick=()=>show(cur-1);d.querySelector('[data-n]').onclick=()=>show(cur+1);d.querySelector('[data-x]').onclick=()=>d.close();
+d.addEventListener('click',e=>{if(e.target===d)d.close()});
+d.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});})();

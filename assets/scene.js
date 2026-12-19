@@ -197,4 +197,4 @@ export function start(SC){
  stage.classList.add('gl');
 }
 
-if(window.SC)start(window.SC);
+if(window.SC&&!document.documentElement.classList.contains('vt-on'))start(window.SC);
