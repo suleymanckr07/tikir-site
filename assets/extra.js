@@ -357,7 +357,7 @@ document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',a
 })();
 /* 15. tur: masaüstü vitrin — açılışta cihazlar belirir ve büyür, kaydırdıkça ekran değişir */
 (()=>{const stage=document.getElementById('stage'),story=document.getElementById('story'),vt=stage&&stage.querySelector('.vt');
-if(!vt||!story||!matchMedia('(min-width:1024px) and (min-height:600px)').matches)return;
+if(!vt||!story)return; /* telefon dahil her ekranda aynı vitrin: monitör + tablet */
 document.documentElement.classList.add('vt-on');
 const M=[...vt.querySelectorAll('.vt-mon img')],T=[...vt.querySelectorAll('.vt-tab img')],P=[...stage.querySelectorAll('.vt-txt p')],B=[...stage.querySelectorAll('.vt-st button')],N=M.length;
 const scrM=vt.querySelector('.vt-mon .vt-scr'),scrT=vt.querySelector('.vt-tab .vt-scr'),hx=stage.querySelector('.htx');
@@ -370,9 +370,9 @@ function show(k){if(k===cur)return;const first=cur<0;cur=k;
  // sıradaki ekranı önceden yükle
  [M[k+1],T[k+1]].forEach(im=>{if(im&&im.loading==='lazy')im.loading='eager'})}
 function tick(){raf=0;const r=story.getBoundingClientRect(),tot=r.height-innerHeight,p=tot>0?cl(-r.top/tot):0;
- const W=stage.clientWidth,H=stage.clientHeight,hh=hx?hx.offsetHeight:300,capH=150;
- const s0=Math.max(.3,Math.min(W*.6/1000,(H-hh-110)/640)),s1=Math.max(.3,Math.min(W*.86/1000,(H-capH-40)/640));
- const g=ease(cl(p/HE)),o=ease(cl((p-OU)/(1-OU))),s=(s0+(s1-s0)*g)*(1-.14*o),y0=Math.max(12,(H-hh-90-640*s0)/2),y1=Math.max(10,(H-capH-640*s1)/2),y=y0+(y1-y0)*g-24*o;
+ const W=stage.clientWidth,H=stage.clientHeight,hh=hx?hx.offsetHeight:300,capH=W<760?230:150;
+ const nar=W<760,s0=nar?Math.max(.26,Math.min(W*.92/1000,(H-hh-70)/640)):Math.max(.3,Math.min(W*.6/1000,(H-hh-110)/640)),s1=nar?Math.max(.26,Math.min(W*.94/1000,(H-capH-60)/640)):Math.max(.3,Math.min(W*.86/1000,(H-capH-40)/640));
+ const g=ease(cl(p/HE)),o=ease(cl((p-OU)/(1-OU))),s=(s0+(s1-s0)*g)*(1-.14*o),y0=nar?Math.max(64,(H-hh-640*s0)/2+20):Math.max(12,(H-hh-90-640*s0)/2),y1=Math.max(10,(H-capH-640*s1)/2),y=y0+(y1-y0)*g-24*o;
  vt.style.setProperty('--s',s.toFixed(4));vt.style.setProperty('--y',y.toFixed(1)+'px');
  const q=cl((p-HE)/(OU-HE))*N;show(Math.min(N-1,Math.floor(q)));
  B.forEach((b,i)=>b.style.setProperty('--f',cl(q-i).toFixed(3)))}
