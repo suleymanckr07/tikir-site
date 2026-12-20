@@ -1085,3 +1085,6 @@ html.anim .hubw:not(.in) .hn{opacity:0;scale:.6}
 @media (max-width:380px){
  .hub-o{grid-template-columns:minmax(0,1fr)}
 }
+/* Açılış sakin: yedek laptop görseli yalnız 3B açılamazsa ve yerine oturduktan sonra görünür */
+.stage:not(.nogl) .fb{opacity:0}
+.stage.nogl .fb{opacity:1;transition:opacity .6s ease}

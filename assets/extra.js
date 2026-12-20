@@ -102,7 +102,9 @@ set(cur,false);
 if(st){const fb=st.querySelector('.fb'),hx=st.querySelector('.htx');
  const fit=()=>{if(!fb||!hx||st.classList.contains('gl'))return;fb.style.width='';const a=fb.getBoundingClientRect(),t=hx.querySelector('.hh')||hx,tb=t.getBoundingClientRect();
   const room=tb.top-a.top-24;if(a.height>room&&room>80)fb.style.width=Math.floor(a.width*room/a.height)+'px'};
- fit();addEventListener('load',fit);addEventListener('resize',fit);setTimeout(fit,1200)}
+ fit();addEventListener('load',fit);addEventListener('resize',fit);setTimeout(fit,1200);
+ // 3B gelmezse yedek görsel bir kez, yerine oturmuş hâliyle belirir
+ setTimeout(()=>{if(!st.classList.contains('gl')){fit();st.classList.add('nogl')}},3200)}
 })();
 
 ;(()=>{// 8. tur
@@ -375,7 +377,7 @@ const req=()=>{if(!raf)raf=requestAnimationFrame(tick)};
 addEventListener('scroll',req,{passive:true});addEventListener('resize',req);
 B.forEach((b,i)=>b.addEventListener('click',()=>{const r=story.getBoundingClientRect(),tot=r.height-innerHeight,top=scrollY+r.top;
  scrollTo({top:top+(HE+(i+.5)/N*(OU-HE))*tot,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}));
-tick();})();
+tick();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(req);addEventListener('load',req);})();
 /* 15. tur: gerçek uygulama galerisi — süzgeç ve büyük görüntü */
 (()=>{const g=document.querySelector('.rg-g');if(!g)return;
 const C=[...g.querySelectorAll('.rg-c')],F=[...document.querySelectorAll('.rg-f button')];

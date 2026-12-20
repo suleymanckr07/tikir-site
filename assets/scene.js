@@ -113,8 +113,9 @@ export function keysFor(aspect,ft){
 
 export function start(SC){
  const cv=document.getElementById('g3d'),stage=document.getElementById('stage');
- let R;try{R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true,powerPreference:'high-performance'})}catch(e){return}
- if(!R.getContext())return;
+ const nogl=()=>{if(stage)stage.classList.add('nogl')};
+ let R;try{R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true,powerPreference:'high-performance'})}catch(e){nogl();return}
+ if(!R.getContext()){nogl();return}
  const small=Math.min(innerWidth,innerHeight)<700;
  R.setPixelRatio(Math.min(devicePixelRatio||1,2));
  ANI=Math.min(16,R.capabilities.getMaxAnisotropy()||8);TS=small?1.28:1.6;TP=small?1.25:1.5;
@@ -129,7 +130,7 @@ export function start(SC){
  let poses=[],cur=null,last=performance.now(),run=false,mx=0,my=0,tmx=0,tmy=0;
  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const t0=performance.now()+250;
- function size(){const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;R.setSize(w,h,false);cam.aspect=w/h;const hx=stage&&stage.querySelector('.htx');const ft=hx&&stage.clientHeight?hx.offsetTop/stage.clientHeight:0;poses=keysFor(cam.aspect,ft).map(k=>Wd.fit(cam,k));if(!cur)cur={...target()};kick()}
+ function size(){const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;R.setSize(w,h,false);cam.aspect=w/h;const hx=stage&&stage.querySelector('.htx');const ft=hx&&stage.clientHeight?hx.offsetTop/stage.clientHeight:0;poses=keysFor(cam.aspect,ft).map(k=>Wd.fit(cam,k));if(!cur||(performance.now()<t0+2600&&!((SC.p||0)>.002)))cur={...target()};kick()}
  const sm=(a,b,x)=>{const t=Math.min(1,Math.max(0,(x-a)/(b-a)));return t*t*(3-2*t)};
  function target(){const p=SC.p||0,s=SC.step||0;if(!poses.length)return null;
   if(p<SC.heroEnd){const t=sm(SC.heroEnd*.15,SC.heroEnd,p),A=poses[0],B=poses[1];const o={};for(const k in A)o[k]=A[k]+(B[k]-A[k])*t;return o}
@@ -193,7 +194,7 @@ export function start(SC){
  new ResizeObserver(size).observe(cv);size();
  stage.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||reduce)return;const b=stage.getBoundingClientRect();tmx=(e.clientX-b.left)/b.width-.5;tmy=(e.clientY-b.top)/b.height-.5;kick()},{passive:true});
  stage.addEventListener('pointerleave',()=>{tmx=0;tmy=0;kick()});
- if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{Wd.scrL.redraw();Wd.scrP.redraw();if(OL.s)osize(OL,OL.s);if(OP.s)osize(OP,OP.s);kick()});
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{size();Wd.scrL.redraw();Wd.scrP.redraw();if(OL.s)osize(OL,OL.s);if(OP.s)osize(OP,OP.s);kick()});
  stage.classList.add('gl');
 }
 

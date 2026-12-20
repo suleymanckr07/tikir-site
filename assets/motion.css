@@ -1290,3 +1290,10 @@ html[dir=rtl] .kbtn{margin-left:0;margin-right:6px}
 @media(max-width:640px){.kp-f{display:none}}
 /* uzak bölümler ekrana gelene kadar çizilmesin */
 footer{content-visibility:auto;contain-intrinsic-size:auto 420px}
+/* Masaüstü vitrin açılışı: iki cihaz birlikte, tek ve yumuşak bir hareketle belirir */
+.vt-mon{animation:vtCalm .9s .1s cubic-bezier(.22,.7,.2,1) both}
+.vt-tab{animation:vtCalmTab .9s .1s cubic-bezier(.22,.7,.2,1) both}
+.vt-boot{animation:vtBoot 1s .35s ease both}.vt-tab .vt-boot{animation-delay:.35s}
+@keyframes vtCalm{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes vtCalmTab{from{opacity:0;transform:perspective(1400px) rotateY(-9deg) rotateX(3deg) translateY(16px)}to{opacity:1;transform:perspective(1400px) rotateY(-9deg) rotateX(3deg)}}
+@media (prefers-reduced-motion:reduce){.vt-mon,.vt-tab,.vt-boot{animation:none}}
