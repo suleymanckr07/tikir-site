@@ -596,3 +596,83 @@ L.forEach((l,i)=>{const a=l.querySelector('.hn');
 if('IntersectionObserver' in window)new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis)loop();else clearTimeout(t)},{threshold:.35}).observe(w);
 wide.addEventListener&&wide.addEventListener('change',()=>{if(!wide.matches){clearTimeout(t);set(-1)}else loop()});
 })();
+/* 23. tur: telefonda modern menü — tek üst çubuk, tam ekran menü paneli */
+(()=>{const lnav=document.getElementById('lnav'),hdr=document.getElementById('hdr');if(!lnav||!hdr||document.querySelector('.mm'))return;
+const L=(document.documentElement.lang||'tr').slice(0,2);
+const T={tr:['Menü','Menüyü kapat','Sektörler','Dil','Ara'],en:['Menu','Close menu','Industries','Language','Search'],de:['Menü','Menü schließen','Branchen','Sprache','Suche'],ru:['Меню','Закрыть меню','Отрасли','Язык','Поиск'],ar:['القائمة','إغلاق القائمة','القطاعات','اللغة','بحث']}[L]||['Menu','Close','Industries','Language','Search'];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const main=[...hdr.querySelectorAll('nav.main a')],langs=[...hdr.querySelectorAll('.langm a')],cta=lnav.querySelector('[data-cta="kayit"]'),
+ contact=document.querySelector('[data-contact]'),giris=hdr.querySelector('[data-cta="giris"]'),logo=hdr.querySelector('.logo');
+let sek=[];document.querySelectorAll('footer h4').forEach(h=>{if(h.nextElementSibling&&h.parentNode.querySelectorAll('a').length>4&&!sek.length&&/Sekt|Indust|Branch|Отрасл|القطاع/.test(h.textContent))sek=[...h.parentNode.querySelectorAll('a')]});
+const here=location.pathname.replace(/index\.html$/,'');
+const isCur=a=>{try{return new URL(a.href).pathname.replace(/index\.html$/,'')===here}catch(_){return false}};
+// üst çubuk düğmeleri
+const bar=document.createElement('div');bar.className='mbar';
+bar.innerHTML=(logo?`<a class="mlogo" href="${esc(logo.getAttribute('href'))}" aria-label="${esc(logo.getAttribute('aria-label')||'Tıkır')}"><span class="mark">T</span></a>`:'')+
+ `<button type="button" class="mico ms" aria-label="${T[4]}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>`+
+ `<button type="button" class="mico mb" aria-expanded="false" aria-controls="mm" aria-label="${T[0]}"><i></i><i></i></button>`;
+lnav.querySelector('.lnav-in').appendChild(bar);
+// panel
+const p=document.createElement('div');p.className='mm';p.id='mm';p.setAttribute('role','dialog');p.setAttribute('aria-modal','true');p.setAttribute('aria-label',T[0]);p.hidden=true;
+p.innerHTML=`<div class="mm-in"><nav class="mm-l">${main.map((a,i)=>`<a href="${esc(a.getAttribute('href'))}" style="--i:${i}"${isCur(a)?' aria-current="page"':''}><span>${esc(a.textContent)}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>`).join('')}</nav>`+
+ (sek.length?`<p class="mm-h">${T[2]}</p><div class="mm-s">${sek.map(a=>`<a href="${esc(a.getAttribute('href'))}">${esc(a.textContent)}</a>`).join('')}</div>`:'')+
+ (langs.length?`<p class="mm-h">${T[3]}</p><div class="mm-g">${langs.map(a=>`<a href="${esc(a.getAttribute('href'))}" lang="${esc(a.lang)}"${a.hasAttribute('aria-current')?' aria-current="true"':''}>${esc(a.textContent)}</a>`).join('')}</div>`:'')+
+ `<div class="mm-c">${cta?`<a class="btn b1" href="${esc(cta.getAttribute('href'))}" data-cta="kayit">${esc(cta.textContent)}</a>`:''}${contact?`<a class="btn b2" href="${esc(contact.getAttribute('href'))}">${esc(contact.textContent)}</a>`:''}${giris?`<a class="mm-gi" href="${esc(giris.getAttribute('href'))}" data-cta="giris">${esc(giris.textContent)}</a>`:''}</div></div>`;
+document.body.appendChild(p);
+// demo düğmesinin adı: sayfadaki ilk "Demo" bağlantısından
+const demoA=[...document.querySelectorAll('main a.btn.b2, main a.more')].find(a=>/demo|Demo|демо|عرض/.test(a.textContent));
+const b2=p.querySelector('.mm-c .btn.b2');if(b2&&demoA){b2.textContent=demoA.textContent.replace(/[›»]/g,'').trim();b2.href=demoA.href}
+const mb=bar.querySelector('.mb');let last=null;
+const set=o=>{p.hidden=!o;requestAnimationFrame(()=>p.classList.toggle('on',o));document.documentElement.classList.toggle('mm-open',o);mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?T[1]:T[0]);
+ if(o){last=document.activeElement;const f=p.querySelector('a');f&&f.focus({preventScroll:true})}else if(last)last.focus({preventScroll:true})};
+mb.addEventListener('click',()=>set(p.hidden));
+p.addEventListener('click',e=>{if(e.target===p||e.target.closest('a'))set(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden)set(false);
+ if(e.key==='Tab'&&!p.hidden){const f=[...p.querySelectorAll('a'),mb];const i=f.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus()}}});
+bar.querySelector('.ms').addEventListener('click',()=>{const k=hdr.querySelector('[data-ks]');if(k)k.click()});
+matchMedia('(min-width:834px)').addEventListener('change',e=>{if(e.matches&&!p.hidden)set(false)});
+})();
+/* 24. tur: video bölüm kartlarında ilerleme çubuğu, oynayan bölüm şeritte görünür kalır */
+(()=>{const v=document.getElementById('tvid'),strip=document.querySelector('.vch');if(!v||!strip)return;
+const B=[...strip.querySelectorAll('button')],ts=B.map(b=>+b.dataset.t);let last=-1;
+v.addEventListener('timeupdate',()=>{const t=v.currentTime,d=v.duration||ts[ts.length-1]+10;let k=-1;ts.forEach((x,i)=>{if(t>=x-.05)k=i});
+ B.forEach((b,i)=>{const a=ts[i],e=i+1<ts.length?ts[i+1]:d;b.style.setProperty('--p',i<k?1:i===k?Math.min(1,Math.max(0,(t-a)/(e-a))).toFixed(3):0)});
+ if(k!==last&&k>=0&&!v.paused){last=k;const b=B[k];const l=b.offsetLeft-strip.clientWidth/2+b.clientWidth/2;strip.scrollTo({left:Math.max(0,l),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}});
+})();
+/* 25. tur: sesli dinle. Sektör sayfaları ve rehber yazıları tarayıcının kendi sesiyle okunur (ücretsiz, hesap gerektirmez). */
+(()=>{const S=window.speechSynthesis;if(!S||!window.SpeechSynthesisUtterance)return;
+const seg=location.pathname.replace(/\/index\.html$/,'').replace(/\/$/,'').split('/');const slug=seg[seg.length-1];
+const OK=['restoran','kafe','pastane','market','giyim','berber','oto-yikama','teknik-servis','otel','qr-menu','restaurant','retail','barber','car-wash'];
+const art=document.querySelector('main article');const head=document.querySelector('.phead');
+if(!head||!(OK.includes(slug)||art))return;
+const lang=(document.documentElement.lang||'tr').toLowerCase();const L=lang.startsWith('en')?{p:'Listen to this page',ps:'Pause',r:'Resume',st:'Stop',now:'Reading',m:'min'}:{p:'Bu sayfayı sesli dinle',ps:'Duraklat',r:'Devam et',st:'Bitir',now:'Okunuyor',m:'dk'};
+const root=document.querySelector('main')||document.body;
+const pick=()=>[...root.querySelectorAll('h1,h2,h3,p,li,blockquote,td,summary')].filter(e=>{if(e.closest('.ctaS,figure,nav,footer,form,.shot,.crumb,.ameta,a,.rsb,.ra-bar,button,[aria-hidden="true"],.tkr,.sr-only'))return false;if(e.matches('p,li,td')&&e.parentElement.closest('p,li,td'))return false;const t=e.textContent.replace(/\s+/g,' ').trim();return t.length>2&&e.offsetParent!==null});
+let items=[],i=0,st='idle',vo=null;
+const voice=()=>{const v=S.getVoices(),b=lang.split('-')[0];return v.find(x=>x.lang.toLowerCase().replace('_','-').startsWith(lang))||v.find(x=>x.lang.toLowerCase().startsWith(b))||null};
+S.addEventListener&&S.addEventListener('voiceschanged',()=>{vo=voice()});vo=voice();
+const words=pick().reduce((n,e)=>n+e.textContent.split(/\s+/).length,0),min=Math.max(1,Math.round(words/150));
+const btn=document.createElement('button');btn.type='button';btn.className='ra-btn';btn.setAttribute('aria-pressed','false');
+btn.innerHTML='<i class="ra-ic" aria-hidden="true"><b></b><b></b><b></b><b></b></i><span class="ra-t"></span><small>~'+min+' '+L.m+'</small>';
+const bar=document.createElement('div');bar.className='ra-bar';bar.setAttribute('role','region');bar.setAttribute('aria-label',L.p);bar.hidden=true;
+bar.innerHTML='<i class="ra-ic on" aria-hidden="true"><b></b><b></b><b></b><b></b></i><span class="ra-n"><small>'+L.now+'</small><b></b></span><button type="button" class="ra-pp"></button><button type="button" class="ra-x" aria-label="'+L.st+'">✕</button><i class="ra-pg"></i>';
+document.body.appendChild(bar);
+const lead=head.querySelector('.lead')||head.querySelector('h1');lead.insertAdjacentElement('afterend',btn);
+const sec=e=>{let s=e.closest('section,article');const h=s&&s.querySelector('h1,h2');return(h?h.textContent:e.textContent).replace(/\s+/g,' ').trim().slice(0,70)};
+const ui=()=>{const on=st!=='idle';btn.querySelector('.ra-t').textContent=st==='play'?L.ps:st==='pause'?L.r:L.p;btn.setAttribute('aria-pressed',on);btn.classList.toggle('on',st==='play');
+ bar.hidden=!on;bar.querySelector('.ra-pp').textContent=st==='play'?L.ps:L.r;bar.querySelector('.ra-ic').classList.toggle('on',st==='play');
+ if(items[i])bar.querySelector('.ra-n b').textContent=sec(items[i]);bar.style.setProperty('--p',items.length?(i/items.length).toFixed(3):0)};
+const mark=()=>{document.querySelectorAll('.ra-on').forEach(e=>e.classList.remove('ra-on'));const e=items[i];if(!e)return;e.classList.add('ra-on');
+ const r=e.getBoundingClientRect();if(r.top<90||r.bottom>innerHeight-110)e.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
+let tok=0;const say=()=>{if(i>=items.length){stop();return}const my=++tok;const u=new SpeechSynthesisUtterance(items[i].textContent.replace(/\s+/g,' ').trim());
+ u.lang=vo?vo.lang:(lang.startsWith('en')?'en-US':'tr-TR');if(vo)u.voice=vo;u.rate=1;
+ u.onend=()=>{if(my!==tok||st!=='play')return;i++;mark();ui();say()};u.onerror=u.onend;mark();ui();S.speak(u)};
+const play=()=>{if(st==='idle'){items=pick();i=0}st='play';S.cancel();vo=vo||voice();say()};
+const pause=()=>{st='pause';tok++;S.cancel();ui()};
+const stop=()=>{st='idle';tok++;S.cancel();document.querySelectorAll('.ra-on').forEach(e=>e.classList.remove('ra-on'));i=0;ui()};
+btn.addEventListener('click',()=>st==='play'?pause():play());
+bar.querySelector('.ra-pp').addEventListener('click',()=>st==='play'?pause():play());
+bar.querySelector('.ra-x').addEventListener('click',stop);
+root.addEventListener('dblclick',e=>{if(st==='idle')return;const t=e.target.closest('h1,h2,h3,p,li,blockquote,td');const k=items.indexOf(t);if(k>-1){i=k;st='play';tok++;S.cancel();say()}});
+addEventListener('pagehide',()=>S.cancel());ui();
+})();
