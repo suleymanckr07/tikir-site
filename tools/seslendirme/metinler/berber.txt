@@ -1,0 +1,54 @@
+Berber ve kuaförler için randevu ve kasa programı || paragraf
+Randevular defterde, telefon çalarken koltuktaki müşteri bekler.
+Hangi ustanın ne kadar iş yaptığı ay sonunda hesaplanır, uzun süredir gelmeyen müşteriyi kimse hatırlamaz. || paragraf
+Telefon çaldığında boş saat hazır.
+Müşterinin geçen seferki kesimi not edilmiş.
+Uzun süredir gelmeyen, tek dokunuşla hatırlanır. || paragraf
+Çözüm || normal
+Berber ve kuaför için neler var? || normal
+Usta ve koltuk bazlı randevu || normal
+Her ustanın ve koltuğun günü ayrı sütunda görünür.
+Boş saat bir bakışta bulunur, çakışan randevu verilmez. || paragraf
+Randevusuz gelenler için sıra || normal
+Kapıdan gelen müşteri sıraya yazılır; hangi ustanın ne zaman boşalacağı görünür. || paragraf
+Müşteri notları || normal
+Hangi kesim, hangi numara, hangi boya.
+Müşteri bir sonraki gelişinde aynı şeyi anlatmak zorunda kalmaz. || paragraf
+Geri çağırma mesajı || normal
+Uzun süredir gelmeyen müşteriler listelenir; personel tek dokunuşla vatsap üzerinden hatırlatma gönderir. || paragraf
+Usta performansı ve prim || normal
+Her ustanın yaptığı iş ve ciro kayıtlıdır; puantaj ve prim hesabı ay sonunda tartışma çıkarmaz. || paragraf
+Hızlı satış ve gün sonu || normal
+Hizmet ve ürün satışı aynı fişte; nakit, kart ve karma ödeme.
+Gün sonu özeti hazırdır. || paragraf
+Hediye kartı || normal
+Hediye kartı satarsınız; kart kısmen kullanılabilir, bakiyesi takip edilir. || paragraf
+Sadakat puanı || normal
+Düzenli gelen müşteriye puan ve kampanya tanımlarsınız. || paragraf
+Gerçek ekranlar || normal
+Ekranlar arasında gezinin. || normal
+Görüntüler Tıkırın test ortamından alındı; işletme adları, kişiler ve tutarlar örnektir.
+Kendiniz denemek için canlı demoyu açın. || paragraf
+Bir gününüz || normal
+Sabahtan gün sonuna. || normal
+Sabah || normal
+Gün içi || normal
+Koltukta || normal
+Akşam || normal
+Sık sorulan sorular || normal
+Müşteriye randevu hatırlatması otomatik mi gider? || paragraf
+Hayır.
+Mesajlar vatsap bağlantısıyla gider; her birini personeliniz tek dokunuşla kendisi gönderir. || paragraf
+Birden fazla ustam var, her biri kendi takvimini görebilir mi? || paragraf
+Evet.
+Her usta kendi telefonundan kendi yetkisiyle girer ve kendi randevularını görür. || paragraf
+Kuaför salonunda da kullanılır mı? || normal
+Evet.
+Berber ve kuaför aynı paneli kullanır: usta ve koltuk bazlı randevu, sıra, müşteri notları. || paragraf
+Ürün satışı da yapabilir miyim? || normal
+Evet.
+Şampuan, wax gibi ürünleri hizmetle aynı fişte satarsınız; stok kendiliğinden düşer. || paragraf
+Başka sorunuz mu var?
+Bize yazın || normal
+İlgili sayfalar || normal
+Rehberden || normal

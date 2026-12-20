@@ -1,0 +1,151 @@
+Otel ve pansiyonlar için ön büro ve rezervasyon programı || paragraf
+Rezervasyonlar defterde, telefonda ve mesajlarda dağınık.
+Aynı oda iki misafire verilir, çıkışta minibar unutulur, resepsiyon hangi odanın temizlendiğini bilmez. || paragraf
+Rezervasyon şeması || normal
+Ön büro || normal
+Folyo || normal
+Kat hizmetleri || normal
+Onlayn talep sayfası || normal
+a de ar ya da rev par || normal
+Kimlik bildirimi listesi || normal
+Hangi oda boş, hangisi kirli, kim bugün çıkıyor: tek ekranda.
+Aynı oda iki misafire verilmez.
+Minibar da restoran da çıkışta aynı folyoda. || paragraf
+Otel ve pansiyon için altmış dokuz özellik || normal
+Rezervasyondan çıkışa, aynı ekranda. || normal
+Rezervasyon || normal
+Telefonda konuşurken bir dakikada kaydedin. || paragraf
+Giriş ve çıkış tarihi, yetişkin ve çocuk sayısı || paragraf
+Oda tipi kartlarında toplam fiyat ve boş oda sayısı || paragraf
+Dolu oda tipi seçilemez || normal
+Oda baştan seçilir ya da girişte otomatik atansın || paragraf
+Pansiyon tipi: yalnız oda, oda artı kahvaltı, yarım pansiyon || paragraf
+Opsiyonlu ya da onaylı kayıt, tahmini geliş saati || paragraf
+Kapora ve indirim rezervasyonda || normal
+Özel istek ve not alanı || normal
+En az gece kuralı || normal
+Çakışmasız kayıt: aynı oda aynı geceye bir kez || paragraf
+Rezervasyon şeması || normal
+Hangi oda hangi gece dolu, tek bakışta. || normal
+Odalar satırda, günler sütunda || normal
+on dört ya da otuz bir günlük görünüm, tarih seçici ve Bugün || paragraf
+Opsiyonlu, onaylı, konaklıyor ve çıktı ayrı renkte || paragraf
+Her oda tipi için o gece kaç boş oda kaldığı || paragraf
+Oda numarasının altında temizlik durumu || normal
+Arızalı ya da satış dışı oda işaretli || normal
+Ön büro || normal
+Resepsiyonun günü bu ekranla başlar. || normal
+Bu gece doluluk yüzdesi || normal
+Ortalama oda fiyatı ve oda başı gelir || normal
+Konaklayan oda ve misafir sayısı || normal
+Bugün girişler: tek dokunuşla Giriş yap || paragraf
+Bugün çıkışlar ve konaklayanlar listesi || normal
+Kapıdan gelen misafir için hızlı kayıt || paragraf
+Oda durumu özeti: hazır, kirli, arızalı || normal
+Folyo ve ödeme || normal
+Çıkışta hiçbir harcama unutulmaz. || normal
+Konaklama ve pansiyon satırları || normal
+Minibar, restoran ya da bar ve diğer harcamalar odaya || paragraf
+Yanlış satır tek dokunuşla iptal || normal
+Konaklama vergisi folyoda ayrı satır || normal
+Kapora ve ara ödemeler düşülür, kalan tutar görünür || paragraf
+Çıkışta kalan tutar normal kasadan alınır || paragraf
+Folyoyu yazdır || normal
+Konaklama sırasında oda değiştir || normal
+Kat hizmetleri || normal
+Resepsiyon hangi odanın hazır olduğunu bilir. || paragraf
+Kirli, Temizlendi, Kontrol edildi || normal
+Yapılacaklar, kirli, temiz, kontrol edildi, arızalı süzgeçleri || paragraf
+Bugün giriş olan oda saatiyle işaretli || normal
+Dolu odada konaklayan misafirin adı || normal
+Arızalı oda satış dışı; nedeni ve tarihi notta || paragraf
+Satışa aç ile oda yeniden satılır || normal
+Oda tipleri ve fiyatlar || normal
+Fiyat kuralını bir kez girin, hesap kendiliğinden. || paragraf
+Gecelik fiyat ve hafta sonu (Cuma, Cumartesi gecesi) fiyatı || paragraf
+Sezon fiyatı || normal
+Fiyata dahil kişi; ek yetişkin ve çocuk ücreti gece başına || paragraf
+En fazla yetişkin ve çocuk sayısı || normal
+Yatak tipi ve oda büyüklüğü (metrekare) || normal
+Olanaklar: klima, vay fay, televizyon, minibar, kasa, balkon, deniz ya da bahçe manzarası || paragraf
+Onlayn rezervasyon talep sayfası || normal
+Misafir tarih ve odayı kendisi seçer. || normal
+Tarih, kişi sayısı ve pansiyon seçimi || normal
+Oda kartlarında kapasite, metrekare ve olanaklar || paragraf
+Dolu oda Bu tarihlerde dolu olarak görünür || paragraf
+Az kalan odada Son iki oda! uyarısı || normal
+Fiyatta konaklama vergisi gösterilir || normal
+Giriş ve çıkış saati, kahvaltı saati, iletişim ve ka ve ka ka metni || paragraf
+Ödeme girişte alınır (sayfada onlayn ödeme yok) || paragraf
+Gelen talep listede Onlayn sayfa kaynağıyla görünür || paragraf
+Raporlar ve kimlik bildirimi || normal
+Ay sonunda tahmin değil, rakam. || normal
+Doluluk ve oda geliri, tarih aralığıyla || normal
+Ortalama oda fiyatı (a de ar) ve oda başı gelir (rev par) || paragraf
+Ortalama kalış, iptal ve gelmedi sayısı || normal
+Günlük doluluk grafiği || normal
+Kaynağa göre rezervasyon, gece ve gelir || normal
+Kimlik bildirimi için konaklayanlar listesi (bildirimi siz yaparsınız) || paragraf
+Misafir kartı || normal
+Kim geldi, ne istedi, daha önce kaldı mı? || paragraf
+Ad soyad, telefon, e-posta || normal
+te ce kimlik ya da pasaport no, uyruk || normal
+Misafir geçmişi kartta (örneğin İlk konaklama) || paragraf
+Rezervasyon kaynağı: telefon, doğrudan, kapıdan, onlayn sayfa, acente, Buking nokta kom, Ekspedia || paragraf
+Listede ad, telefon, rezervasyon no ya da oda ile arama || paragraf
+Tarih aralığı ve duruma göre süzme || normal
+vatsap onay mesajı tek dokunuşla hazırlanır; gönderen sizsiniz || paragraf
+Otelin restoranı ve fazlası || normal
+Tek programda otel, restoran ve ekip. || normal
+Otelin restoranı, kafesi ya da barı Tıkırın restoran ekranlarıyla çalışır || paragraf
+Restoran ve bar harcaması misafirin folyosuna eklenir || paragraf
+Personel hesapları ve yetkiler || normal
+Bilgisayar, tablet ve telefonda aynı hesap || paragraf
+Geçiş sihirbazı: müşteri, ürün ve tedarikçi listelerini aktarın; on dört gün içinde geri alın || paragraf
+Ekranlar Tıkırın test ortamından alındı; otel adı, misafirler ve tutarlar örnektir. || paragraf
+Kendiniz deneyin || normal
+Küçük bir otel, tarayıcınızda. || normal
+Mavi Koy Otel, dokuz oda || normal
+Deneyin: girişi bekleyen misafiri içeri alın, folyoya minibar ekleyip çıkış yapın, şemada boş bir hücreye rezervasyon girin, dolu odaya ikinci rezervasyonu deneyin, kat hizmetlerinde odayı Temizlendi yapın.
+Bu küçük deneme yalnız sizin tarayıcınızda çalışır, sayfa yenilenince sıfırlanır ve programın tamamı değildir; tam programı görmek için demo isteyin. || paragraf
+Bir rezervasyonun yolculuğu || normal
+Talepten rapora, aynı kayıt. || normal
+Talep.
+Telefon, kapı, acente ya da onlayn talep sayfası. || paragraf
+Opsiyon ya da onay.
+Kapora alınır, durum onaylı olur. || paragraf
+Giriş.
+Oda atanır, misafir konaklıyora geçer. || paragraf
+Konaklama.
+Minibar, restoran ve bar folyoya yazılır. || paragraf
+Çıkış.
+Kalan tutar kasadan, folyo yazdırılır. || paragraf
+Oda hazır.
+Kat hizmetleri: temizlendi, kontrol edildi. || paragraf
+Rapor.
+Doluluk, a de ar, rev par, kaynak. || normal
+Sık sorulan sorular || normal
+Aynı odaya iki rezervasyon girilebilir mi? || paragraf
+Hayır.
+Program çakışan geceyi kabul etmez; aynı anda gelen istekler arasında da yalnız biri kaydedilir. || paragraf
+Restoran ve minibar harcamaları odaya yazılır mı? || paragraf
+Evet.
+Minibar, restoran ve bar harcamaları folyoya eklenir; çıkışta tek hesapta görünür ve kalan tutar normal kasadan alınır. || paragraf
+Onlayn rezervasyonda ödeme alınıyor mu? || normal
+Hayır.
+Onlayn sayfa bir rezervasyon talebidir; ödeme girişte alınır. || paragraf
+Rezervasyonun nereden geldiğini görebilir miyim? || paragraf
+Evet.
+Her rezervasyona kaynak yazılır (telefon, kapıdan, onlayn sayfa, acente gibi).
+Raporda kaynak bazında rezervasyon, gece ve gelir görünür. || paragraf
+Kimlik bildirimini program mı gönderir? || normal
+Program, konaklayanların kimlik bildirimi için gereken listeyi hazırlar; bildirimi siz yaparsınız. || paragraf
+Otelde restoran ya da kafe de var, ayrı program gerekir mi? || paragraf
+Hayır.
+Masa, mutfak ve hızlı satış ekranları aynı hesapta; harcamayı odaya yazabilirsiniz. || paragraf
+Eski programımdaki bilgileri aktarabilir miyim? || paragraf
+Evet.
+Geçiş sihirbazı müşteri, ürün ve tedarikçileri aktarır; önce kontrol eder, yarıda kalırsa kaldığı yerden sürer, on dört gün içinde geri alınabilir. || paragraf
+Başka sorunuz mu var?
+Bize yazın || normal
+İlgili sayfalar || normal

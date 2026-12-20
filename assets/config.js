@@ -1,6 +1,6 @@
 /* Tıkır — site ayarları
    Bu dosyayı doldurmanız yeterli: site her yerde bu bilgileri kullanır.
-   Boş bırakılan alanlar sitede gizlenir; "Ücretsiz dene" ve "Giriş yap" o zaman iletişim formuna gider. */
+   Boş bırakılan alanlar sitede gizlenir; "İletişime geç" ve "Giriş yap" o zaman iletişim formuna gider. */
 window.SITE_CFG = {
   ad: 'Tıkır',   // marka adı
   unvan: '',                  // şirket unvanı, ör. 'Örnek Yazılım Ltd. Şti.'

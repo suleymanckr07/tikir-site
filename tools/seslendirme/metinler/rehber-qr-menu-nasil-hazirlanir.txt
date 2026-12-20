@@ -1,0 +1,68 @@
+kü ar menü nasıl hazırlanır, alerjen bilgisi neden önemli? || paragraf
+İyi bir kü ar menü misafirin beklemesini kısaltır, garsonun yükünü azaltır ve yabancı misafire kendi dilinde hizmet eder.
+Kötü hazırlanmış bir kü ar menü ise telefonda açılmayan bir pe de eften ibarettir. || paragraf
+kü ar menü nedir, pe de ef menüden farkı ne? || normal
+Masadaki karekod okutulduğunda telefonda açılan menüye kü ar menü denir.
+En basit hâli, basılı menünün pe de efidir.
+Ancak pe de ef telefonda küçük görünür, yakınlaştırmak gerekir ve fiyat değiştiğinde dosyayı yeniden hazırlamak gerekir.
+Adisyon programına bağlı bir kü ar menüde ise fiyatı bir kez değiştirirsiniz; kasada, garsonun telefonunda ve menüde aynı anda güncellenir. || paragraf
+Adım adım kü ar menü hazırlama || normal
+Kategorileri belirleyin.
+Çorbalar, ana yemekler, tatlılar, içecekler.
+Misafirin aradığını üç dokunuşta bulması hedeftir. || paragraf
+Her ürüne kısa bir açıklama yazın.
+Izgara köfte, közlenmiş biber ve pilav ile gibi bir cümle yeter.
+Gramaj ve porsiyon bilgisi soru sayısını azaltır. || paragraf
+Fotoğraf ekleyin.
+Gün ışığında, sade bir zeminde çekilmiş gerçek fotoğraflar en iyi sonucu verir.
+Bütün fotoğrafları aynı açıdan çekmeye çalışın. || paragraf
+Alerjen ve diyet etiketlerini işaretleyin.
+Aşağıda ayrıntısı var. || paragraf
+Çevirileri ekleyin.
+Yabancı misafiriniz çoksa menüyü onların dilinde sunun. || paragraf
+Masa kodlarını basın.
+Her masaya o masaya ait kod koyun; böylece sipariş ve garson çağrısı doğru masaya gelir. || paragraf
+Deneyin.
+Farklı telefonlarla, mobil veriyle okutun; menünün birkaç saniyede açıldığından emin olun. || paragraf
+Alerjen bilgisi neden önemli? || normal
+Gıda alerjisi olan bir misafir için yanlış bilgi ciddi sağlık sorunlarına yol açabilir.
+Avrupa Birliği ve Türk Gıda Kodeksi düzenlemeleri, tüketicinin bilgilendirilmesi gereken on dört alerjen grubunu tanımlar: || paragraf
+Gluten içeren tahıllar || normal
+Kabuklular || normal
+Yumurta || normal
+Balık || normal
+Yer fıstığı || normal
+Soya || normal
+Süt (laktoz dahil) || normal
+Sert kabuklu meyveler || normal
+Kereviz || normal
+Hardal || normal
+Susam || normal
+Kükürt dioksit ve sülfitler || normal
+Acı bakla (lupin) || normal
+Yumuşakçalar || normal
+Menünüzde bu bilgiyi açıkça göstermek hem misafiri korur hem de garsonun her masada aynı soruyu cevaplamasını önler.
+Yükümlülükleriniz için güncel mevzuatı ve gerekirse uzman görüşünü esas alın. || paragraf
+Diyet etiketleri de (vegan, vejetaryen, glütensiz, acı, helal, laktozsuz) misafirin seçim yapmasını kolaylaştırır.
+En kullanışlısı, misafirin şunları içermesin diye menüyü süzebilmesidir. || paragraf
+Kaç dilde menü gerekir? || normal
+Bu, misafirlerinize bağlıdır.
+Turistik bölgelerde İngilizcenin yanında Almanca, Rusça ve Arapça sık ihtiyaç duyulan dillerdir.
+Çeviriyi otomatik araçlara bırakırsanız yemek adlarını mutlaka kontrol edin; İskender ya da lahmacun gibi adlar çevrilmez, kısaca açıklanır. || paragraf
+Masadan sipariş açılmalı mı? || normal
+Masadan kü ar sipariş, yoğun saatlerde garsonun masaya gelmesini beklemeden siparişin mutfağa ulaşmasını sağlar.
+Bazı işletmeler yalnız menüyü göstermeyi, siparişi yine garsonun almasını tercih eder.
+İkisini de deneyip misafirlerinize uygun olanı seçin.
+Garson çağırma ve hesap isteme düğmeleri ise her iki durumda da işe yarar. || paragraf
+Sık yapılan hatalar || normal
+Telefonda okunmayan, yakınlaştırma gerektiren pe de ef menü. || paragraf
+Kasadaki fiyatla menüdeki fiyatın farklı olması. || paragraf
+Biten ürünün menüde görünmeye devam etmesi. || paragraf
+Bütün masalarda aynı kodun olması; çağrının hangi masadan geldiği anlaşılmaz. || paragraf
+Alerjen bilgisinin hiç olmaması ya da güncellenmemesi. || paragraf
+Tıkırta kü ar menü; adisyon, garson ve mutfak ekranıyla aynı sistemdedir, beş dilde açılır ve on dört alerjen etiketini destekler.
+Ayrıntılar kü ar menü sayfasında. || paragraf
+Kurulum yok; tarayıcıdan açılır.
+Sektörünüzü seçin, panel ona göre hazırlansın. || paragraf
+İlgili sektörler || normal
+Diğer yazılar || normal

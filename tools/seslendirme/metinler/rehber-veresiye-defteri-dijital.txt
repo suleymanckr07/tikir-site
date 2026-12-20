@@ -1,0 +1,57 @@
+Veresiye defterini dijitale taşımak: adım adım || paragraf
+Veresiye defteri mahalle esnafının vazgeçilmezidir; ama kaybolabilir, ıslanabilir, okunmaz hâle gelebilir.
+Defteri programa taşımak, kimin ne kadar borcu olduğunu her an doğru bilmenizi sağlar. || paragraf
+on dokuz sektöre özel panel || normal
+Her sektör kendi ekranlarını görür; size gereksiz menü kalabalığı yok. || paragraf
+Menü mühendisliği || normal
+Hangi yemeğin size para kazandırdığını görürsünüz. || paragraf
+Yoğun saat tahmini || normal
+Cuma akşamı kaç garson lazım, geçmiş satışlarınıza bakıp program söyler. || paragraf
+Personelin kendi uygulaması || normal
+Vardiya, bölüm, izin talebi ve kontrol listesi personelin telefonunda. || paragraf
+Çok dilli kü ar menü ve alerjen filtresi || normal
+Turistik bölgeler için beş dil; misafir şunları içermesin diye süzer. || paragraf
+Bekleme listesi ve sıra sayfası || normal
+Kapıdaki kalabalığı müşteri kaybetmeden yönetirsiniz; misafir sırasını telefondan izler. || paragraf
+Hediye kartı || normal
+Yeni bir gelir kapısı; kodla her kasada, kısmen de kullanılır. || paragraf
+Kolay geçiş || normal
+Eski programınızdaki ürün ve müşterileri, veresiye bakiyeleriyle, Eksel ile tek seferde taşırsınız. || paragraf
+Kurulum yok || normal
+Tarayıcıdan açılır; her cihazda aynı hesap. || paragraf
+Kaybolmaz: Bilgiler sunucuda durur; defter kaybolsa da kayıt kaybolmaz. || paragraf
+Hesap karışmaz: Her alışveriş ve her ödeme tarihiyle müşteri kartına işlenir. || paragraf
+Satışla birlikte işlenir: Kasada veresiye seçildiğinde tutar müşterinin bakiyesine kendiliğinden eklenir. || paragraf
+Toplamı bilirsiniz: Piyasada ne kadar alacağınız olduğunu tek ekranda görürsünüz. || paragraf
+Birinci: Müşteri listesini çıkarın || normal
+Defterdeki her müşteri için ad, soyad ve telefon numarasını bir Eksel dosyasına yazın.
+Aynı kişinin farklı yazılışlarını (örneğin Ali amca ve Ali Yılmaz) birleştirin.
+Telefon numarası, ileride hatırlatma yapmak ve aynı adlı müşterileri ayırmak için önemlidir. || paragraf
+Ikinci: Bakiyeleri doğrulayın || normal
+Her müşterinin güncel borcunu tek bir sayı olarak hesaplayın.
+Emin olmadığınız bakiyeleri müşteriyle bir sonraki gelişinde birlikte kontrol edin.
+Programa doğru bir başlangıç bakiyesiyle geçmek, sonraki bütün hesapların temelidir. || paragraf
+Üçüncü: Eksel ile programa aktarın || normal
+Müşteri listesini ve bakiyeleri programa tek seferde aktarın.
+Tıkırta müşteriler, veresiye bakiyeleriyle birlikte Eksel ya da se ve dosyasıyla aktarılır; yüzlerce müşteriyi elle girmeniz gerekmez. || paragraf
+Dördüncü: Geçiş gününü belirleyin || normal
+Belirli bir günden itibaren bütün veresiye satışları programa girin ve defteri kapatın.
+İki sistemi birlikte uzun süre yürütmek hatalara yol açar.
+Eski defteri bir süre saklayın. || paragraf
+Beşinci: Tahsilatı takip edin || normal
+Müşteri ödeme yaptığında tutarı kartına işleyin; kısmi ödemeler de kaydedilir.
+Belirli aralıklarla bakiyesi yüksek ve uzun süredir ödeme yapmayan müşterilere bakın. || paragraf
+Müşteriye nazikçe hatırlatma || normal
+Hatırlatma, müşteriyi kırmadan yapılmalıdır.
+Kısa ve kibar bir mesaj yeterlidir: Merhaba, hesabınızda dört yüz elli lira bakiye bulunuyor.
+Uygun olduğunuzda uğrayabilirsiniz.
+İyi günler.
+Tıkırta mesajlar vatsap bağlantısıyla gider; her birini personeliniz tek dokunuşla kendisi gönderir. || paragraf
+Kişisel verilere dikkat || normal
+Müşteri adı ve telefonu kişisel veridir.
+Müşterilerinizi bilgilendirin, bu bilgileri yalnız gerekli amaçla kullanın ve yetkisi olmayan personelin görmesini engelleyin.
+Tıkırta kişisel veriler şifreli saklanır ve her personel yalnız yetkisi kadarını görür. || paragraf
+Kurulum yok; tarayıcıdan açılır.
+Sektörünüzü seçin, panel ona göre hazırlansın. || paragraf
+İlgili sektörler || normal
+Diğer yazılar || normal

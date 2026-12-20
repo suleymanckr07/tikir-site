@@ -1,0 +1,44 @@
+Oto yıkama ve oto servisler için iş takip programı || paragraf
+Hangi araç hangi bölmede, ne zaman biter belli değil; müşteri sürekli sorar.
+Yıkamacı primleri ay sonunda tartışma olur, bir kez gelen müşteri bir daha dönmez. || paragraf
+Hangi araç hangi bölmede, tek bakışta.
+Kim hangi aracı yıkadı, kayıtta.
+Prim hesabı ay sonunda tartışma çıkarmaz. || paragraf
+Çözüm || normal
+Oto yıkama ve oto servis için neler var? || paragraf
+Bölme (bay) takibi || normal
+Hangi araç hangi bölmede, hangi aşamada; ekranda görünür.
+Müşteri sorduğunda cevap hazırdır. || paragraf
+Yıkamacı primleri || normal
+Kim hangi aracı yıkadı kayıtlıdır; primler otomatik hesaplanır, ay sonunda tartışma çıkmaz. || paragraf
+Yıkama kartı || normal
+Peşin paket satarsınız; müşteri kartındaki yıkama hakkı her gelişte düşer. || paragraf
+Müşteriyi geri kazanma || normal
+Uzun süredir gelmeyen müşteriler listelenir; personel tek dokunuşla vatsap üzerinden mesaj gönderir. || paragraf
+Hızlı satış ve gün sonu || normal
+Yıkama, ek hizmet ve ürün aynı fişte; nakit, kart ve karma ödeme. || paragraf
+İşlem kaydı || normal
+Silinen, değiştirilen ve iade edilen her işlem, kimin yaptığıyla kayıtlıdır. || paragraf
+Bir gününüz || normal
+Sabahtan gün sonuna. || normal
+Araç girişi || normal
+Yıkama || normal
+Teslim || normal
+Gün sonu || normal
+Sık sorulan sorular || normal
+Yıkamacı primleri nasıl hesaplanır? || normal
+Her aracın hangi yıkamacıya yazıldığı kayıtlıdır; prim kurallarınıza göre ay sonunda toplanır.
+Ayrıntılar için bize sorabilirsiniz. || paragraf
+Yıkama kartı nasıl çalışır? || normal
+Müşteriye peşin bir paket satarsınız.
+Her gelişte kartındaki haktan düşülür, kalan hak müşteri kartında görünür. || paragraf
+Oto servisler de kullanabilir mi? || normal
+Evet.
+Oto yıkama ve oto servis aynı paneli kullanır: bölme takibi, iş takibi, müşteri kartı ve kasa. || paragraf
+Müşteriye mesajlar otomatik mi gider? || normal
+Hayır.
+Mesajlar vatsap bağlantısıyla gider; her birini personeliniz tek dokunuşla kendisi gönderir. || paragraf
+Başka sorunuz mu var?
+Bize yazın || normal
+İlgili sayfalar || normal
+Rehberden || normal

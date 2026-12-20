@@ -1,0 +1,61 @@
+Restoran ve kafeler için adisyon programı || paragraf
+Yoğun saatte garson mutfakla salon arasında koşar, sipariş karışır, hesap kâğıtta kalır.
+Kapıda bekleyen misafir sıkılıp gider; gün sonunda hangi yemeğin gerçekten kazandırdığını kimse bilmez. || paragraf
+Sipariş masada alınır, mutfağa anında düşer.
+Hesap kendiliğinden toplanır.
+Gün sonunda hangi yemeğin kazandırdığını bilirsiniz. || paragraf
+Çözüm || normal
+Restoran ve kafe için neler var? || normal
+Sürükle-bırak masa planı || normal
+Salon, bahçe ve terası ayrı bölümler olarak çizin.
+Hangi masa dolu, hangisinde hesap açık, tek bakışta görünür. || paragraf
+Garson telefondan sipariş alır || normal
+Garson yalnız kendi bölümünün masalarını görür.
+Sipariş mutfak ekranına ve mutfak yazıcısına anında düşer; kâğıt adisyon kaybolmaz. || paragraf
+Mutfak ekranı || normal
+Mutfak, gelen siparişleri sırasıyla ekranda görür ve hazır olanı işaretler.
+Yazıcı tercih edenler için mutfak fişi de çıkar. || paragraf
+kü ar menü ve masadan sipariş || normal
+Misafir masadaki kodu okutur, menüyü beş dilde açar, sipariş verir, garson çağırır ya da hesabı ister. || paragraf
+Rezervasyon ve bekleme listesi || normal
+Kapıda bekleyen misafire tahmini süre verilir; masa hazır olunca mesaj gider, misafir sırasını kendi telefonundan izler. || paragraf
+Paket servis ve gel-al || normal
+Paket ve gel-al siparişleri, kurye takibi ve arayanı tanıma aynı ekranda.
+Komisyonsuz onlayn sipariş sayfanız da olur. || paragraf
+Menü mühendisliği || normal
+Hangi yemeğin çok satıp az kazandırdığını, hangisinin hem çok satıp hem kazandırdığını görürsünüz. || paragraf
+Yoğun saat tahmini || normal
+Program geçmiş satışlarınıza bakar ve yoğun saatlerde kaç garson gerektiğini tahmin eder. || paragraf
+Reçete ve stok || normal
+Satılan her porsiyon, reçetesindeki hammaddeyi stoktan düşer; reçete maliyetini de görürsünüz. || paragraf
+Gerçek ekranlar || normal
+Ekranlar arasında gezinin. || normal
+Görüntüler Tıkırın test ortamından alındı; işletme adları, kişiler ve tutarlar örnektir.
+Kendiniz denemek için canlı demoyu açın. || paragraf
+Bir gününüz || normal
+Sabahtan gün sonuna. || normal
+Açılış || normal
+Öğle servisi || normal
+Akşam yoğunluğu || normal
+Gün sonu || normal
+Sık sorulan sorular || normal
+Garsonlar kendi telefonlarını kullanabilir mi? || paragraf
+Evet.
+Her garson kendi telefonundan, kendi yetkisiyle girer ve yalnız kendi bölümünün masalarını görür. || paragraf
+Mutfak yazıcısı ve fiş yazıcısı çalışır mı? || paragraf
+Evet.
+Windows bilgisayara kurulan küçük yazdırma aracıyla fiş ve mutfak yazıcılarına doğrudan yazdırılır.
+Yazıcı modeliniz için bize sorabilirsiniz. || paragraf
+Hesap bölünebiliyor mu? || normal
+Evet.
+Hesap kişilere ya da ürünlere göre bölünür; nakit, kart, havale ve karma ödeme alınır. || paragraf
+Yemek platformlarından gelen siparişler ekrana düşer mi? || paragraf
+Bunun için entegrasyon altyapısı var.
+Siparişlerin gelmesi için her platformda işletmenizin iş ortağı hesabı olması gerekir. || paragraf
+Kafe ve restoran için ayrı panel mi var? || paragraf
+Kayıtta sektörünüzü seçersiniz; kafe ve restoran aynı yeme-içme ekranlarını kullanır.
+Kafeye özel ayrıntılar Kafe sayfasında. || paragraf
+Başka sorunuz mu var?
+Bize yazın || normal
+İlgili sayfalar || normal
+Rehberden || normal

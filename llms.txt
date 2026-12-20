@@ -49,7 +49,7 @@
 - [Barbers and hairdressers](https://suleymanckr07.github.io/tikir-site/en/barber/): Appointment and checkout software for barbers and hair salons: per-staff and per-chair booking, walk-in queue, customer notes and commission tracking.
 - [Car wash and car service](https://suleymanckr07.github.io/tikir-site/en/car-wash/): Car wash and car service software: bay tracking, washer commission, prepaid wash cards, customer cards, fast checkout and an action log.
 - [QR menu](https://suleymanckr07.github.io/tikir-site/en/qr-menu/): QR menu in Turkish, English, German, Russian and Arabic with 14 allergen and diet labels. Guests order from the table; orders reach the kitchen display.
-- [Pricing](https://suleymanckr07.github.io/tikir-site/en/pricing/): Plans; custom quote, 14-day free trial
+- [Pricing](https://suleymanckr07.github.io/tikir-site/en/pricing/): Plans; custom quote
 - [Contact](https://suleymanckr07.github.io/tikir-site/en/contact/)
 
 ## Deutsch

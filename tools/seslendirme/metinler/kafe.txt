@@ -1,0 +1,53 @@
+Kafeler için adisyon ve kü ar menü programı || paragraf
+Sabah tezgâhta kahve kuyruğu, öğleden sonra dolan masalar.
+Yabancı misafir menüyü anlamaz, garson masaya yetişemez; ay sonunda hangi içeceğin gerçekten kazandırdığını bilmezsiniz. || paragraf
+Tezgâhta kuyruk kısalır.
+Masadaki misafir kendi dilinde sipariş verir.
+Her latte, reçetesindeki sütü stoktan kendisi düşer. || paragraf
+Çözüm || normal
+Kafe için neler var? || normal
+Tezgâhta hızlı satış || normal
+Al-götür siparişler hızlı satış ekranından saniyeler içinde girilir; nakit, kart ve karma ödeme. || paragraf
+Masadan kü ar sipariş || normal
+Misafir masadaki kodu okutur, siparişini kendisi verir, garson çağırır ya da hesabı ister. || paragraf
+beş dilde menü ve alerjenler || normal
+Türkçe, İngilizce, Almanca, Rusça ve Arapça. on dört alerjen ve diyet etiketiyle misafir menüyü süzebilir. || paragraf
+Masa planı || normal
+Salon ve bahçe ayrı bölümler; hangi masada hesap açık, tek bakışta. || paragraf
+Reçeteyle stok || normal
+Her latte kendi reçetesindeki sütü ve kahveyi stoktan düşer; reçete maliyetini görürsünüz. || paragraf
+Sadakat puanı ve kampanyalar || normal
+Düzenli gelen misafire puan ve kampanya tanımlarsınız. || paragraf
+Hediye kartı || normal
+Hediye kartı satarsınız; kısmen kullanılabilir, bakiyesi takip edilir. || paragraf
+Menü mühendisliği || normal
+Hangi içecek ve tatlının çok satıp az kazandırdığını görür, menünüzü ona göre düzenlersiniz. || paragraf
+Gerçek ekranlar || normal
+Ekranlar arasında gezinin. || normal
+Görüntüler Tıkırın test ortamından alındı; işletme adları, kişiler ve tutarlar örnektir.
+Kendiniz denemek için canlı demoyu açın. || paragraf
+Bir gününüz || normal
+Sabahtan gün sonuna. || normal
+Açılış || normal
+Sabah kuyruğu || normal
+Öğleden sonra || normal
+Gün sonu || normal
+Sık sorulan sorular || normal
+Tezgâhta satış ve masa servisi birlikte kullanılabilir mi? || paragraf
+Evet.
+Hızlı satış ekranı ve masa planı aynı programdadır; ikisini aynı gün içinde kullanırsınız. || paragraf
+kü ar menü hangi dillerde? || normal
+Türkçe, İngilizce, Almanca, Rusça ve Arapça.
+Menüde on dört alerjen ve diyet etiketi var. || paragraf
+Reçeteyle stok düşümü nasıl çalışır? || normal
+Ürüne reçete tanımlarsınız; her satışta reçetedeki hammaddeler stoktan düşer ve ürünün maliyeti hesaplanır. || paragraf
+Sadakat kartı var mı? || normal
+Sadakat puanı ve kampanyalar tanımlanır; ayrıca hediye kartı satılır ve kısmen kullanılabilir. || paragraf
+Kurulum gerekiyor mu? || normal
+Hayır.
+Program tarayıcıdan açılır.
+Fiş yazıcısı kullanacaksanız Windows bilgisayara küçük bir yazdırma aracı kurulur. || paragraf
+Başka sorunuz mu var?
+Bize yazın || normal
+İlgili sayfalar || normal
+Rehberden || normal

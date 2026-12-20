@@ -1,0 +1,42 @@
+Telefon teknik servisleri için iş takip programı || paragraf
+Teslim alınan cihazlar kâğıt fişle rafa konur, müşteri gün boyu arayıp telefonum hazır mı diye sorar.
+Hangi cihazın kimde, hangi aşamada olduğu dağınık kalır. || paragraf
+Cihaz imei numarasıyla kayda girer.
+Müşteri durumunu kendi bağlantısından izler.
+Hazır olduğunda tek dokunuşla haber verilir. || paragraf
+Çözüm || normal
+Teknik servis için neler var? || normal
+Cihaz kabul ve imei || normal
+Cihaz, imei numarası ve arıza bilgisiyle kayda alınır. || paragraf
+İş takibi || normal
+Her cihazın hangi aşamada olduğu ekranda görünür; hiçbir iş rafta unutulmaz. || paragraf
+Müşteriye durum bağlantısı || normal
+Müşteri, kendisine verilen bağlantıdan cihazının durumunu izler; sizi aramasına gerek kalmaz. || paragraf
+Aksesuar ve cihaz satışı || normal
+Kılıf, şarj aleti gibi ürünler barkodla satılır; imeili cihaz satışı da aynı kasada. || paragraf
+Müşteri kartı || normal
+Müşterinin geçmiş cihazları ve işlemleri kartında. || paragraf
+vatsap ile haber verme || normal
+Cihaz hazır olunca personel tek dokunuşla vatsap üzerinden müşteriye yazar. || paragraf
+Bir gününüz || normal
+Sabahtan gün sonuna. || normal
+Kabul || normal
+Onarım || normal
+Hazır || normal
+Teslim || normal
+Sık sorulan sorular || normal
+Müşteri cihazının durumunu nasıl görür? || normal
+Kabulde müşteriye bir durum bağlantısı verilir; cihazın hangi aşamada olduğunu oradan izler. || paragraf
+imei kaydı tutuluyor mu? || normal
+Evet.
+Hem servise gelen cihazlarda hem de satılan imeili cihazlarda imei kaydedilir. || paragraf
+Aksesuar stokunu da takip edebilir miyim? || paragraf
+Evet.
+Ürün kataloğu, stok hareketleri, tedarikçiler ve barkod etiketi aynı programda. || paragraf
+Müşteriye mesajlar otomatik mi gider? || normal
+Hayır.
+Mesajlar vatsap bağlantısıyla gider; her birini personeliniz tek dokunuşla kendisi gönderir. || paragraf
+Başka sorunuz mu var?
+Bize yazın || normal
+İlgili sayfalar || normal
+Rehberden || normal

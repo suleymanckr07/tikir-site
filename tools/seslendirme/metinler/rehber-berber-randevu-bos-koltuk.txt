@@ -1,0 +1,38 @@
+Berberde boş koltuğu azaltmak için randevu ve geri çağırma || paragraf
+Berberde gelir, koltukların dolu geçen saatlerinden gelir.
+Gelmeyen bir randevu, boş geçen bir öğleden sonra ya da bir daha dönmeyen müşteri doğrudan kayıptır.
+Bu rehberde boş koltuğu azaltmanın pratik yollarını topladık. || paragraf
+Birinci: Randevuları usta usta görün || normal
+Tek bir defterde bütün ustaların randevularını takip etmek zordur.
+Her ustanın ve koltuğun gününü ayrı sütunda görmek, boş saatleri ilk bakışta gösterir.
+Telefon çaldığında koltuktaki müşteriyi bekletmeden en yakın boş saati söyleyebilirsiniz. || paragraf
+Ikinci: Randevusuz gelenleri sıraya alın || normal
+Her müşteri randevu almaz.
+Kapıdan gelen müşteriyi sıraya yazmak ve hangi ustanın ne zaman boşalacağını görmek, randevular arasındaki boşlukları doldurur.
+Müşteri ne kadar bekleyeceğini bildiğinde gitmek yerine beklemeyi seçer. || paragraf
+Üçüncü: Randevudan önce hatırlatın || normal
+Unutulan randevu, boş koltuktur.
+Randevudan bir gün önce ya da aynı sabah gönderilen kısa bir mesaj, gelmeme oranını düşürür.
+Mesajda saat, usta adı ve iptal için ne yapılacağı yazsın; böylece gelemeyecek müşteri haber verir, siz de saati başkasına verirsiniz. || paragraf
+Dördüncü: Müşteri notları tutun || normal
+Geçen sefer üç numara, yanlar açık bilgisini hatırlamak müşteriyi mutlu eder.
+Kesim, boya ve tercihleri müşteri kartına not almak, hangi usta karşılarsa karşılasın aynı hizmeti verir ve müşterinin geri dönme isteğini artırır. || paragraf
+Beşinci: Uzun süredir gelmeyeni geri çağırın || normal
+Düzenli müşteriniz üç haftada bir geliyordu ve iki aydır gelmiyorsa, büyük ihtimalle başka bir yere gidiyor.
+Bu müşterileri listeleyip kısa bir mesajla hatırlamak, yeni müşteri bulmaktan çok daha ucuzdur.
+Tıkırta uzun süredir gelmeyen müşteriler listelenir; personel vatsap bağlantısıyla tek dokunuşla mesaj gönderir. || paragraf
+Altıncı: Ölçün: hangi saatler boş? || normal
+Haftanın hangi günleri ve saatleri boş geçiyor?
+Bu bilgiyle o saatlere özel kampanya yapabilir, ustaların vardiyasını yoğun saatlere kaydırabilirsiniz.
+Usta bazında iş ve ciro raporu, prim hesabını da adil kılar. || paragraf
+Özet || normal
+Randevuları usta ve koltuk bazında görün. || paragraf
+Randevusuz gelenleri sıraya alın. || normal
+Randevudan önce hatırlatın. || normal
+Müşteri notları tutun. || normal
+Uzun süredir gelmeyeni geri çağırın. || normal
+Boş saatleri ölçün ve değerlendirin. || normal
+Kurulum yok; tarayıcıdan açılır.
+Sektörünüzü seçin, panel ona göre hazırlansın. || paragraf
+İlgili sektörler || normal
+Diğer yazılar || normal

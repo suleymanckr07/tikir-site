@@ -1,0 +1,43 @@
+Giyim, butik ve ayakkabı mağazaları için satış ve stok programı || paragraf
+Aynı modelin beş bedeni, üç rengi var; hangisinin kaldığını rafa bakmadan bilemezsiniz.
+Değişime gelen müşteri, sezon indiriminde tek tek değişen fiyatlar işi yavaşlatır. || paragraf
+Her bedenin, her rengin stoku ayrı.
+Etiket basılır, kasada okutulur.
+Değişim kayda geçer, hesap karışmaz. || paragraf
+Çözüm || normal
+Giyim mağazası için neler var? || normal
+Beden ve renk varyantları || normal
+Bir ürünün her bedeni ve rengi ayrı stokla izlenir; hangi bedenin kaldığı ekranda. || paragraf
+Barkod etiketi ve hızlı kasa || normal
+Her varyant için barkod etiketi basılır; kasada okutulur, fiş çıkar. || paragraf
+İade ve değişim || normal
+İade ve değişim kayda geçer; istenirse tutar müşteriye bakiye olarak yazılır. || paragraf
+Toplu fiyat güncelleme || normal
+Sezon indiriminde bir kategorinin fiyatını tek seferde değiştirirsiniz. || paragraf
+Hediye kartı ve sadakat || normal
+Hediye kartı satılır, kısmen kullanılabilir; düzenli müşteriye puan ve kampanya. || paragraf
+Çoklu şube || normal
+Şubeleri tek hesaptan yönetir, şube bazında yetki verir ve şubeleri karşılaştırırsınız. || paragraf
+Bir gününüz || normal
+Sabahtan gün sonuna. || normal
+Mal kabul || normal
+Satış || normal
+Değişim || normal
+Gün sonu || normal
+Sık sorulan sorular || normal
+Beden ve renk takibi yapılabiliyor mu? || normal
+Evet.
+Ürünlere beden ve renk varyantları tanımlanır; her varyantın stoku ayrı izlenir. || paragraf
+İade edilen tutarı müşteriye bakiye olarak verebilir miyim? || paragraf
+Evet.
+İade fişi ile tutar müşterinin kartına bakiye olarak yazılabilir. || paragraf
+Ayakkabı mağazası da kullanabilir mi? || normal
+Evet.
+Giyim, butik ve ayakkabı aynı paneli kullanır: numara ve renk varyantları, barkod ve stok. || paragraf
+Birden fazla mağazam var, stoklarını ayrı görebilir miyim? || paragraf
+Evet.
+Şubelerinizi tek hesaptan yönetir, şube bazında yetki verir ve şubeleri karşılaştırırsınız. || paragraf
+Başka sorunuz mu var?
+Bize yazın || normal
+İlgili sayfalar || normal
+Rehberden || normal

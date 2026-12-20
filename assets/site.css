@@ -1065,3 +1065,23 @@ html.anim .hubw:not(.in) .hn{opacity:0;scale:.6}
 .ra-pg{position:absolute;left:0;bottom:0;height:3px;width:calc(var(--p,0)*100%);background:linear-gradient(90deg,#14a3a0,#2e9bf0);transition:width .4s}
 .wa-fab~.ra-bar:not([hidden]),.ra-bar:not([hidden])~.wa-fab{bottom:86px}
 @media (prefers-reduced-motion:reduce){.ra-ic b{animation:none!important}.ra-bar{animation:none}}
+/* ===== Telefon düzeltmeleri (20 Ara): modül kartları, merkez daire, video şeridi, alt çubuk ===== */
+@media (max-width:833px){
+ .hub-c{width:176px;padding:0 10px}
+ .hub-c small{font-size:11px;white-space:nowrap}
+ .hub-o{grid-auto-rows:1fr}
+ .hub-o li{display:grid}
+ .hub-o .hn{height:100%;box-sizing:border-box;align-content:start;grid-template-columns:34px minmax(0,1fr);grid-template-rows:auto auto;column-gap:10px;row-gap:6px;padding:12px}
+ .hub-o .hn i{grid-row:1;width:34px;height:34px;border-radius:10px}
+ .hub-o .hn .i{width:18px;height:18px}
+ .hub-o .hn b{grid-column:2;align-self:center;font-size:13.5px;line-height:1.25;overflow-wrap:anywhere}
+ .hub-o .hd{grid-column:1/-1;font-size:12.5px;line-height:1.4;overflow-wrap:anywhere}
+ .vidS .vch{margin-inline:calc(-1*22px);padding-inline:22px;scroll-padding-inline:22px;grid-auto-columns:minmax(150px,62vw);max-width:none}
+ .sbar{background:color-mix(in srgb,var(--card,#12171c) 97%,transparent)}
+ body:has(.sbar){padding-bottom:84px}
+ .wrap,.wx,main{min-width:0}
+ img,video,svg,canvas,iframe{max-width:100%}
+}
+@media (max-width:380px){
+ .hub-o{grid-template-columns:minmax(0,1fr)}
+}

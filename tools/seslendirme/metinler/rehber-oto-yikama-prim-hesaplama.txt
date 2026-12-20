@@ -1,0 +1,39 @@
+Oto yıkamada yıkamacı primi nasıl adil hesaplanır? || paragraf
+Prim, yıkamacıyı motive eder; ama hesap belirsizse ay sonunda tartışmaya dönüşür.
+Adil bir prim sistemi iki şeye dayanır: herkesin önceden bildiği net bir kural ve kimin hangi aracı yıkadığının doğru kaydı. || paragraf
+Sık kullanılan prim yöntemleri || normal
+Araç başı sabit || normal
+Her yıkanan araç için sabit tutar || normal
+Anlaşılması en kolay || normal
+Hızlı ama özensiz yıkamayı ödüllendirebilir || paragraf
+Ciro yüzdesi || normal
+Yıkamacının yaptığı işlerin cirosundan yüzde || paragraf
+Pahalı hizmetleri satmayı teşvik eder || normal
+Fiyatlar değişince prim de değişir || normal
+Hizmete göre || normal
+İç-dış yıkama, detaylı temizlik gibi her hizmete ayrı tutar || paragraf
+Emeği en iyi yansıtır || normal
+Kayıt tutmadan hesaplanamaz || normal
+Ekip havuzu || normal
+Günlük prim toplanır, ekipte paylaştırılır || paragraf
+Ekip çalışmasını destekler || normal
+Çok çalışanla az çalışan aynı alabilir || normal
+Kuralı yazılı ve önceden belirleyin || normal
+Hangi yöntemi seçerseniz seçin, kuralı işe başlarken yazılı olarak paylaşın.
+Detaylı iç temizlikte prim ne kadar?, İki kişi birlikte yıkarsa nasıl bölünür?, Müşteri şikâyet ederse ne olur? gibi soruların cevabı önceden belli olsun. || paragraf
+Kayıt olmadan adalet olmaz || normal
+Prim tartışmalarının çoğu kurala değil, kayda itirazdan çıkar: O aracı ben yıkadım.
+Her aracın girişte bir bölmeye alınması, yıkayan kişinin kayda geçmesi ve aracın aşama aşama ilerlemesi bu tartışmayı bitirir.
+Yıkamacı da gün içinde kaç araç yıkadığını görebildiğinde ay sonunu beklemeden ne kazanacağını bilir. || paragraf
+Kaliteyi de hesaba katın || normal
+Yalnız adede dayalı prim, hızı ödüllendirir.
+Şikâyet gelen işlerde primin düşmesi ya da müşteri memnuniyetine bağlı küçük bir ek, kaliteyi korur.
+Bu kuralları da önceden yazın. || paragraf
+Programla hesaplamak || normal
+Tıkırta bölme takibi sayesinde hangi aracın hangi yıkamacıya yazıldığı kayıtlıdır ve yıkamacı primleri otomatik hesaplanır.
+Gün sonunda kasa, ay sonunda prim raporu hazırdır.
+Ayrıntılar oto yıkama sayfasında. || paragraf
+Kurulum yok; tarayıcıdan açılır.
+Sektörünüzü seçin, panel ona göre hazırlansın. || paragraf
+İlgili sektörler || normal
+Diğer yazılar || normal

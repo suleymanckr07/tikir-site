@@ -1,0 +1,47 @@
+Pastaneler için sipariş, üretim ve kasa programı || paragraf
+Doğum günü pastası siparişleri deftere yazılır, hangi gün kaç pasta çıkacağı mutfakta kâğıtta kalır.
+Vitrin satışı, kiloyla satılan kurabiye ve maliyet hesabı ayrı ayrı yürür. || paragraf
+Pasta siparişi deftere değil, plana yazılır.
+Vitrin satışı saniyeler sürer.
+Her ürünün maliyetini bilirsiniz. || paragraf
+Çözüm || normal
+Pastane için neler var? || normal
+Pasta siparişi ve üretim planı || normal
+Özel siparişler teslim tarihiyle kaydedilir; hangi gün ne üretileceği planda görünür. || paragraf
+Vitrin satışında hızlı kasa || normal
+Tezgâhtaki satışlar hızlı satış ekranından girilir; nakit, kart ve karma ödeme. || paragraf
+Tartılı ürün || normal
+Kurabiye, baklava gibi kiloyla satılan ürünler aynı fişe eklenir. || paragraf
+Reçete maliyeti ve stok || normal
+Ürüne reçete tanımlarsınız; her satışta hammadde stoktan düşer, ürünün maliyeti hesaplanır. || paragraf
+Müşteri kartları || normal
+Sipariş veren müşterinin bilgileri ve geçmiş siparişleri kartında. || paragraf
+kü ar menü || normal
+Oturma alanı olan pastanelerde misafir masadan menüyü açar ve sipariş verir. || paragraf
+Gerçek ekranlar || normal
+Ekranlar arasında gezinin. || normal
+Görüntüler Tıkırın test ortamından alındı; işletme adları, kişiler ve tutarlar örnektir.
+Kendiniz denemek için canlı demoyu açın. || paragraf
+Bir gününüz || normal
+Sabahtan gün sonuna. || normal
+Sabah || normal
+Vitrin || normal
+Sipariş || normal
+Gün sonu || normal
+Sık sorulan sorular || normal
+Özel pasta siparişlerini takip edebilir miyim? || paragraf
+Evet.
+Pasta siparişleri teslim tarihiyle kaydedilir ve üretim planında görünür. || paragraf
+Kiloyla satış yapılabiliyor mu? || normal
+Evet.
+Tartılı ürünler kiloyla satış fişine eklenir. || paragraf
+Ürün maliyetini görebilir miyim? || normal
+Evet.
+Reçete tanımlanan ürünlerin reçete maliyeti hesaplanır. || paragraf
+Oturma alanım var, masa servisi yapabilir miyim? || paragraf
+Evet.
+Pastane yeme-içme ekranlarını kullanır: masa planı, kü ar menü ve sipariş aynı sistemde. || paragraf
+Başka sorunuz mu var?
+Bize yazın || normal
+İlgili sayfalar || normal
+Rehberden || normal

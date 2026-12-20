@@ -17,7 +17,7 @@ Settings → Pages → Build and deployment → Source: "Deploy from a branch", 
 
 Bunlar boşken demo ve ihtiyaç analizi formları gönderilemez.
 
-`kayit` ve `giris` doluysa "Ücretsiz dene" ve "Giriş yap" programın kendi sayfalarına gider; boşken iletişim sayfasına gider.
+`kayit` ve `giris` doluysa "İletişime geç" ve "Giriş yap" programın kendi sayfalarına gider; boşken iletişim sayfasına gider.
 
 ## 2. Kendi alan adınıza geçiş
 

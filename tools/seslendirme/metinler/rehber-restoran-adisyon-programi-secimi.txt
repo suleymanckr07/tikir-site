@@ -1,0 +1,69 @@
+Restoran için adisyon programı seçerken nelere bakılır? || paragraf
+Yanlış seçilen bir adisyon programı yoğun saatte siparişleri karıştırır, personeli yorar ve sizi yıllarca bir sisteme bağlar.
+Bu rehberde, karar vermeden önce sormanız gereken soruları sırayla topladık. || paragraf
+Birinci: Kurulum mu, tarayıcı mı? || normal
+Klasik adisyon programları bir bilgisayara kurulur; veriler o bilgisayarda durur.
+Bulut tabanlı programlar ise tarayıcıdan açılır, veriler sunucuda tutulur.
+Bulut tabanlı bir programda: || paragraf
+Evden ya da tatildeyken telefonunuzdan satışlara bakabilirsiniz. || paragraf
+Bilgisayar bozulursa veriler kaybolmaz; başka bir cihazdan girip devam edersiniz. || paragraf
+Güncellemeler için kimsenin işletmeye gelmesi gerekmez. || paragraf
+Sorulacak soru: Programı kullanmak için neyi kurmam gerekiyor?
+Çoğu bulut programda yalnız yazıcılar için küçük bir yardımcı araç kurulur. || paragraf
+Ikinci: Hangi cihazlarda çalışıyor? || normal
+Kasada bilgisayar, garsonun elinde telefon, mutfakta tablet olabilir.
+Programın bu cihazların hepsinde aynı hesapla çalışıp çalışmadığını sorun.
+Ayrı cihaz için ayrı lisans istenip istenmediğini de öğrenin. || paragraf
+Üçüncü: Garson siparişi nereden alacak? || normal
+Garsonun siparişi kâğıda yazıp kasaya girmesi hem zaman kaybıdır hem hata kaynağıdır.
+İyi bir program garsonun siparişi masada, kendi telefonundan almasına izin verir.
+Şuna da bakın: garson yalnız kendi bölümünün masalarını görebiliyor mu?
+Kalabalık bir salonda bu, yanlış masaya sipariş yazılmasını önler. || paragraf
+Dördüncü: Sipariş mutfağa nasıl ulaşıyor? || normal
+İki yol vardır: mutfak yazıcısı ve mutfak ekranı.
+Yazıcı alışılmış yöntemdir; ekran ise siparişleri sırayla gösterir, hazır olanı işaretletir ve kâğıt kaybını önler.
+Programın ikisini birden destekleyip desteklemediğini sorun; işletmeniz büyüdükçe ekrana geçmek isteyebilirsiniz. || paragraf
+Beşinci: kü ar menü ve masadan sipariş || normal
+kü ar menü artık bir pe de ef bağlantısından fazlası olmalı.
+Bakılacaklar: || paragraf
+Menü adisyonla aynı sistemde mi?
+Fiyatı bir yerde değiştirdiğinizde her yerde değişmeli. || paragraf
+Kaç dilde?
+Turistik bölgedeyseniz İngilizce yetmeyebilir. || paragraf
+Alerjen bilgisi gösterilebiliyor mu? || normal
+Misafir masadan sipariş verebiliyor, garson çağırabiliyor mu? || paragraf
+Ayrıntılar için kü ar menü nasıl hazırlanır yazımıza bakabilirsiniz. || paragraf
+Altıncı: Yazıcı, barkod okuyucu ve diğer donanım || paragraf
+Elinizdeki fiş yazıcısının, mutfak yazıcısının ve varsa barkod okuyucunun programla çalışıp çalışmadığını satın almadan önce sorun.
+Yeni donanım almanız gerekiyorsa bunu toplam maliyete ekleyin. || paragraf
+Yedinci: Yazarkasa (ö ka ce) ve e-belge ihtiyacınız || paragraf
+İşletmenizin vergi durumuna göre yazarkasa bağlantısı ya da e-Arşiv, e-Fatura gibi e-belgeler gerekebilir.
+Bu konuda mali müşavirinize danışın ve programın bu bağlantıları bugün sunup sunmadığını açıkça sorun.
+Not: Tıkırda yazarkasa ve e-belge bağlantıları şu an yoktur; yol haritamızdadır. || paragraf
+Sekizinci: Eski verilerinizi taşıyabilecek misiniz? || paragraf
+Yüzlerce ürünü ve müşteriyi elle girmek günler sürer.
+Programın Eksel ya da se ve dosyasıyla toplu aktarım sunup sunmadığını, veresiye bakiyelerinin de taşınıp taşınmadığını sorun. || paragraf
+Dokuzuncu: Raporlar size karar verdiriyor mu? || normal
+Gün sonu toplamı her programda vardır.
+Fark yaratan raporlar şunlardır: hangi ürünün gerçekten kazandırdığı (menü mühendisliği), hangi saatlerde kaç personel gerektiği, hangi garsonun ne sattığı.
+Bu raporlar menünüzü ve vardiyalarınızı değiştirmenizi sağlar. || paragraf
+Onuncu: Güvenlik, yetki ve işlem kaydı || normal
+Garson kasayı, kasiyer raporları görmemeli: rol ve yetki tanımlanabiliyor mu? || paragraf
+Silinen ve iade edilen her işlem kimin yaptığıyla kayıtlı mı? || paragraf
+Müşteri bilgileri ka ve ka kaya uygun saklanıyor mu, sunucu nerede? || paragraf
+Kısa kontrol listesi || normal
+Kurulum ne gerektiriyor? || normal
+Hangi cihazlarda, kaç cihazda çalışıyor? || paragraf
+Garson telefondan sipariş alabiliyor mu? || paragraf
+Mutfak ekranı ve mutfak yazıcısı var mı? || paragraf
+kü ar menü kaç dilde, alerjen gösteriyor mu? || paragraf
+Donanımım çalışıyor mu? || normal
+Yazarkasa ve e-belge ihtiyacım karşılanıyor mu? || paragraf
+Verilerimi Eksel ile taşıyabilir miyim? || normal
+Hangi ürünün kazandırdığını görebiliyor muyum? || paragraf
+Yetki, işlem kaydı ve ka ve ka ka nasıl? || normal
+Bir programı seçmeden önce mutlaka canlı olarak görün ve yoğun bir saatinizi düşünerek gerçek bir sipariş akışını baştan sona deneyin. || paragraf
+Kurulum yok; tarayıcıdan açılır.
+Sektörünüzü seçin, panel ona göre hazırlansın. || paragraf
+İlgili sektörler || normal
+Diğer yazılar || normal

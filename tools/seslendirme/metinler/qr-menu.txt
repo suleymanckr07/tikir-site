@@ -1,0 +1,53 @@
+Çok dilli kü ar menü ve masadan sipariş || normal
+Misafiriniz masadaki kü ar kodu okutur, menünüzü kendi dilinde açar.
+Siparişini verir, garson çağırır ya da hesabı ister. kü ar menü; adisyon, garson ve mutfak ekranıyla aynı sistemde çalışır. || paragraf
+Misafir kodu okutur, menü kendi dilinde açılır.
+İstemediği içerikleri süzer, siparişini verir, hesabı ister. || paragraf
+Telefonunuzda açın || normal
+Kameranızla okutun; bu sayfa telefonunuzda açılsın. kü ar menünün telefonda nasıl göründüğünü kendiniz görün. || paragraf
+kü ar menüde neler var || normal
+Turistik bölgeler için beş dil. || normal
+beş dilde menü || normal
+Türkçe, İngilizce, Almanca, Rusça ve Arapça.
+Misafir menüyü kendi dilinde açar. || paragraf
+on dört alerjen ve diyet etiketi || normal
+Vegan, vejetaryen, glütensiz, acı, helal ve laktozsuz etiketleri. || paragraf
+Şunları içermesin süzgeci || normal
+Alerjisi olan misafir istemediği içerikleri menüden süzer. || paragraf
+Masadan kü ar sipariş || normal
+Misafir siparişini masadaki kü ar koddan verir. || paragraf
+Garson çağırma ve hesap isteme || normal
+Misafir tek dokunuşla garsonu çağırır ya da hesabı ister. || paragraf
+Komisyonsuz onlayn sipariş sayfası || normal
+İşletmenizin kendi linkiyle onlayn sipariş alırsınız. || paragraf
+kü ar menü kimler için || normal
+Restoran ve dönerci, kafe, büfe ve pastane gibi yeme-içme işletmeleri için.
+Yabancı misafiri çok olan işletmeler menüyü Türkçe, İngilizce, Almanca, Rusça ve Arapça sunar; alerjisi olan misafir istemediği içerikleri süzer. || paragraf
+Restoran ve kafe adisyon programı Tüm özellikler || paragraf
+Nasıl çalışır || normal
+Misafir okutur, mutfak hazırlar. || normal
+Misafir oturur || normal
+Masadaki kü ar kodu okutur; menü telefonunun dilinde açılır. || paragraf
+Süzer ve seçer || normal
+Alerjisi varsa istemediği içerikleri süzer, siparişini verir. || paragraf
+Mutfağa düşer || normal
+Sipariş adisyona ve mutfak ekranına düşer; garson ayrıca yazmaz. || paragraf
+Hesap || normal
+Misafir tek dokunuşla hesabı ister ya da garsonu çağırır. || paragraf
+Sık sorulan sorular || normal
+kü ar menü hangi dillerde? || normal
+Türkçe, İngilizce, Almanca, Rusça ve Arapça. || paragraf
+Alerjen bilgisi nasıl gösterilir? || normal
+Her ürüne on dört alerjen ve diyet etiketinden (vegan, vejetaryen, glütensiz, acı, helal, laktozsuz) uygun olanlar eklenir; misafir istemediği içerikleri süzebilir. || paragraf
+Misafir kü ar menüden sipariş verebilir mi? || paragraf
+Evet.
+İsterseniz masadan kü ar sipariş açık olur; sipariş adisyona ve mutfak ekranına düşer. || paragraf
+kü ar menü için ayrı bir program gerekir mi? || paragraf
+Hayır. kü ar menü adisyon, garson ve mutfak ekranıyla aynı programın parçasıdır. || paragraf
+Onlayn sipariş sayfası komisyonlu mu? || normal
+Hayır.
+Onlayn sipariş sayfası işletmenizin kendi linkidir; platform komisyonu yoktur. || paragraf
+Başka sorunuz mu var?
+Bize yazın || normal
+İlgili sayfalar || normal
+Rehberden || normal

@@ -1,0 +1,53 @@
+Marketler için barkodlu kasa ve stok programı || paragraf
+Kasada kuyruk uzar, tartılı ürün ve veresiye defteri işi yavaşlatır.
+Stok sayımı bir gün sürer, hangi ürünün bittiğini raf boşalınca öğrenirsiniz. || paragraf
+Barkod okutulur, fiş çıkar.
+Veresiye defteri kaybolmaz.
+Hangi ürünün bittiğini raf boşalmadan görürsünüz. || paragraf
+Çözüm || normal
+Market için neler var? || normal
+Barkodlu hızlı kasa || normal
+Ürün okutulur, fiş çıkar.
+Kasadaki kuyruk kısalır. || paragraf
+Tartılı ürün || normal
+Meyve, sebze ve şarküteri ürünleri kiloyla aynı fişe eklenir. || paragraf
+Nakit, kart, veresiye ve karma ödeme || normal
+Tek fişte birden fazla ödeme yöntemi; veresiye müşteri kartına işlenir. || paragraf
+Stok, tedarikçi ve barkod etiketi || normal
+Stok hareketleri, tedarikçiler ve raf için barkod etiketi aynı programda. || paragraf
+Toplu fiyat güncelleme || normal
+Bir kategorideki ya da bir tedarikçinin ürünlerinin fiyatını tek seferde güncellersiniz. || paragraf
+Müşteri ekranı || normal
+Kasadaki ikinci ekranda müşteri sepeti ve tutarı görür. || paragraf
+Veresiye takibi || normal
+Her müşterinin bakiyesi ve hareketleri kartında.
+Defter kaybolmaz, hesap karışmaz. || paragraf
+Kolay geçiş || normal
+Eski programınızdaki ürünleri ve müşterileri, veresiye bakiyeleriyle, Eksel ile tek seferde aktarın. || paragraf
+Gerçek ekranlar || normal
+Ekranlar arasında gezinin. || normal
+Görüntüler Tıkırın test ortamından alındı; işletme adları, kişiler ve tutarlar örnektir.
+Kendiniz denemek için canlı demoyu açın. || paragraf
+Bir gününüz || normal
+Sabahtan gün sonuna. || normal
+Açılış || normal
+Satış || normal
+Veresiye || normal
+Gün sonu || normal
+Sık sorulan sorular || normal
+Barkod okuyucum çalışır mı? || normal
+Klavye gibi çalışan barkod okuyucular tarayıcıda doğrudan çalışır.
+Modeliniz için bize sorabilirsiniz. || paragraf
+Eski programımdaki veresiye bakiyeleri taşınır mı? || paragraf
+Evet.
+Müşterilerinizi bakiyeleriyle birlikte Eksel ya da se ve dosyasıyla aktarabilirsiniz. || paragraf
+Yazarkasa (ö ka ce) bağlantısı var mı? || normal
+Şu an yok.
+Yazarkasa bağlantısı ile e-Adisyon, e-Arşiv ve e-Fatura yol haritamızda. || paragraf
+Birden fazla kasa kullanabilir miyim? || normal
+Evet.
+Aynı hesapla birden fazla cihazdan girilir; kasa hareketleri ve gün sonu raporlarda görünür. || paragraf
+Başka sorunuz mu var?
+Bize yazın || normal
+İlgili sayfalar || normal
+Rehberden || normal

@@ -1,0 +1,63 @@
+Menü mühendisliği nedir, hangi yemek kazandırır nasıl anlaşılır? || paragraf
+Çok satan yemek her zaman çok kazandıran yemek değildir.
+Menü mühendisliği, her ürünün ne kadar satıldığını ve size ne kadar kazandırdığını birlikte değerlendirerek menünüzü bilinçli düzenlemenizi sağlar. || paragraf
+Menü mühendisliği ne demek? || normal
+Menü mühendisliği, menüdeki her ürünü iki soruya göre değerlendirir: Ne kadar satılıyor? ve Her satışta ne kadar kazandırıyor?
+Bu yöntem bin dokuz yüz seksenlerde restoran işletmeciliği için geliştirildi ve bugün hâlâ menü kararlarının temelidir. || paragraf
+Önce kâr katkısını hesaplayın || normal
+Bir ürünün kâr katkısı, satış fiyatından reçete maliyetinin çıkarılmasıyla bulunur: || paragraf
+Kâr katkısı eşittir Satış fiyatı eksi Reçete maliyeti || paragraf
+Örneğin satış fiyatı üç yüz yirmi lira, reçete maliyeti yüz kırk lira olan ızgara köftenin kâr katkısı yüz seksen liradir.
+Reçete maliyetini doğru bilmek için her ürünün reçetesini ve hammadde fiyatlarını güncel tutmanız gerekir. || paragraf
+Dört grup: yıldız, emektar, bilmece, zayıf || paragraf
+Ürünler, menünün ortalama satış adedi ve ortalama kâr katkısıyla karşılaştırılarak dört gruba ayrılır: || paragraf
+Yıldız || normal
+Yüksek || normal
+Yüksek || normal
+Koruyun.
+Menüde göze çarpan yerde tutun, kalitesini değiştirmeyin. || paragraf
+Emektar || normal
+Yüksek || normal
+Düşük || normal
+Maliyeti düşürmenin yolunu arayın, porsiyonu gözden geçirin ya da fiyatı dikkatlice artırın. || paragraf
+Bilmece || normal
+Düşük || normal
+Yüksek || normal
+Görünür kılın: menüde yerini değiştirin, garsonlara önermesini söyleyin, açıklamasını güçlendirin. || paragraf
+Zayıf || normal
+Düşük || normal
+Düşük || normal
+Menüden çıkarmayı ya da yeniden tasarlamayı düşünün. || paragraf
+Basit bir örnek || normal
+Son otuz günde lahmacun çok satılmış ama kâr katkısı düşük: bir emektar.
+Sütlaç az satılmış ama kâr katkısı yüksek: bir bilmece.
+Izgara köfte hem çok satılmış hem çok kazandırmış: bir yıldız.
+Salata ise hem az satılmış hem az kazandırmış: bir zayıf. || paragraf
+Bu tabloya bakarak sütlacı tatlı bölümünün en üstüne taşıyabilir, garsonlara hesap öncesi önermesini söyleyebilirsiniz.
+Lahmacunda ise hamur ve kıyma maliyetini gözden geçirebilirsiniz. || paragraf
+Dikkat edilmesi gerekenler || normal
+Dönemi doğru seçin.
+Mevsimlik ürünleri ayrı değerlendirin; yazın soğuk içecekler, kışın çorbalar öne çıkar. || paragraf
+Reçeteleri güncel tutun.
+Hammadde fiyatı değiştiğinde kâr katkısı da değişir. || paragraf
+Tek başına karar vermeyin.
+Zayıf görünen bir ürün, başka ürünlerin satışını getiriyor olabilir (örneğin çocuk menüsü). || paragraf
+Düzenli tekrarlayın.
+Ayda bir bakmak, değişiklikleri zamanında görmenizi sağlar. || paragraf
+Kendi menünüzü deneyin || normal
+Ürünlerinizi, son dönemdeki satış adetlerini, fiyatlarını ve reçete maliyetlerini yazın; her ürünün hangi gruba girdiğini anında görün.
+Hesap tarayıcınızda yapılır, hiçbir yere gönderilmez.
+Örnek değerleri silip kendi ürünlerinizi yazabilirsiniz. || paragraf
+Emektar || normal
+Bilmece || normal
+Yıldız || normal
+Zayıf || normal
+Emektar || normal
+Ortalama satış iki yüz elli adet, ağırlıklı ortalama kâr katkısı seksen beş lira. bir yıldız, iki emektar, bir bilmece, bir zayıf. || paragraf
+Elle mi, programla mı? || normal
+Menü mühendisliğini bir hesap tablosuyla da yapabilirsiniz; ancak her ay satış adetlerini ve maliyetleri yeniden toplamak zaman alır.
+Tıkırta reçeteler ve satışlar zaten kayıtlı olduğu için ürünleriniz bu dört gruba kendiliğinden yerleşir; hangi yemeğin kazandırdığını tek ekranda görürsünüz. || paragraf
+Kurulum yok; tarayıcıdan açılır.
+Sektörünüzü seçin, panel ona göre hazırlansın. || paragraf
+İlgili sektörler || normal
+Diğer yazılar || normal
