@@ -113,7 +113,7 @@ export function keysFor(aspect,ft){
 
 export function start(SC){
  const cv=document.getElementById('g3d'),stage=document.getElementById('stage');
- const nogl=()=>{if(stage)stage.classList.add('nogl')};
+ const nogl=()=>{if(stage)stage.dataset.nogl='1'};
  let R;try{R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true,powerPreference:'high-performance'})}catch(e){nogl();return}
  if(!R.getContext()){nogl();return}
  const small=Math.min(innerWidth,innerHeight)<700;

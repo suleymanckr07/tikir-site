@@ -99,12 +99,15 @@ document.querySelectorAll('.phead .devs').forEach(d=>{const p=d.parentNode,s=p.q
   z.addEventListener('pointerleave',()=>{d.style.setProperty('--try','0deg');d.style.setProperty('--trx','0deg')})}});
 set(cur,false);
 // 3B açılamazsa yedek laptop görseli yazının üstüne binmesin
-if(st){const fb=st.querySelector('.fb'),hx=st.querySelector('.htx');
+if(st){const fb=st.querySelector('.fb'),hx=st.querySelector('.htx');let shown=false;
  const fit=()=>{if(!fb||!hx||st.classList.contains('gl'))return;fb.style.width='';const a=fb.getBoundingClientRect(),t=hx.querySelector('.hh')||hx,tb=t.getBoundingClientRect();
   const room=tb.top-a.top-24;if(a.height>room&&room>80)fb.style.width=Math.floor(a.width*room/a.height)+'px'};
- fit();addEventListener('load',fit);addEventListener('resize',fit);setTimeout(fit,1200);
- // 3B gelmezse yedek görsel bir kez, yerine oturmuş hâliyle belirir
- setTimeout(()=>{if(!st.classList.contains('gl')){fit();st.classList.add('nogl')}},3200)}
+ // 3B gelmezse yedek görsel, yazı tipleri yüklenip boyutu oturduktan sonra bir kez belirir; sonra yalnız pencere boyu değişince ayarlanır
+ const ready=document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve();
+ const reveal=()=>{if(shown||st.classList.contains('gl'))return;shown=true;fit();requestAnimationFrame(()=>st.classList.add('nogl'))};
+ new MutationObserver(()=>{if(st.dataset.nogl)ready.then(reveal)}).observe(st,{attributes:true,attributeFilter:['data-nogl']});
+ if(st.dataset.nogl)ready.then(reveal);
+ addEventListener('resize',()=>{if(shown)fit()});setTimeout(()=>ready.then(reveal),3200)}
 })();
 
 ;(()=>{// 8. tur
