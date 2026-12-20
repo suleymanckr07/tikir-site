@@ -866,7 +866,7 @@ a.mw,.mw{color:#fff}
 .hub-c b{font-size:22px;letter-spacing:-.02em}.hub-c small{font-size:12px;color:var(--mut)}
 @keyframes hubGlow{0%,100%{box-shadow:0 0 0 0 #14a3a055,0 0 60px -10px #14a3a088}50%{box-shadow:0 0 0 18px #14a3a000,0 0 90px 0 #14a3a0aa}}
 .hub-o{list-style:none;margin:0;padding:0;position:absolute;inset:0;z-index:1}
-.hub-o li{--a:calc(var(--i)*30deg - 90deg);position:absolute;left:50%;top:50%;width:0;height:0;rotate:var(--a)}
+.hub-o li{margin:0;padding:0;border:0;min-height:0;--a:calc(var(--i)*30deg - 90deg);position:absolute;left:50%;top:50%;width:0;height:0;rotate:var(--a)}
 .hub-o .hs{position:absolute;left:92px;top:-1px;width:calc(var(--R) - 128px);height:2px;transform-origin:0 50%;border-radius:2px;
  background:linear-gradient(90deg,color-mix(in srgb,var(--tl,#14a3a0) 70%,transparent),color-mix(in srgb,var(--tl,#14a3a0) 15%,transparent));transition:transform .8s cubic-bezier(.2,.8,.2,1) calc(.3s + var(--i)*.06s)}
 .hub-o .hs::after{content:"";position:absolute;top:-2px;width:6px;height:6px;border-radius:50%;background:#9ffaf2;box-shadow:0 0 10px #2ed3c6;animation:hubFlow 2.6s linear infinite;animation-delay:calc(var(--i)*-.37s)}
@@ -896,7 +896,7 @@ html.anim .hubw:not(.in) .hn{opacity:0;scale:.6}
  .hub-r{display:none}
  .hub-c{position:relative;left:auto;top:auto;translate:none;justify-self:center;width:150px}
  .hub-o{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
- .hub-o li{position:static;width:auto;height:auto;rotate:none}
+ .hub-o li{position:static;width:auto;height:auto;rotate:none;display:block}
  .hub-o .hs{display:none}
  .hub-o .hn{position:static;width:auto;translate:none;rotate:none;grid-template-columns:auto 1fr;justify-items:start;align-items:center;text-align:left;gap:10px;padding:10px;border-radius:14px;background:color-mix(in srgb,var(--ink,#fff) 4%,transparent);border:1px solid color-mix(in srgb,var(--ink,#fff) 10%,transparent);transition-delay:calc(.1s + var(--i)*.05s)}
  .hub-o .hn i{width:40px;height:40px;border-radius:12px}
