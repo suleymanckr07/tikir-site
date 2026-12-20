@@ -911,3 +911,21 @@ html.anim .hubw:not(.in) .hn{opacity:0;scale:.6}
  .tkr-t{animation:none;flex-wrap:wrap;justify-content:center;width:auto}
  .tkr-t span:nth-child(n+13){display:none}
 }
+/* yörüngede seçili modül: merkezde adı ve kısa açıklaması */
+.hub-o .hd{display:none}
+.hub-c{width:190px}
+.hub-c0,.hub-c1{grid-area:1/1;display:grid;justify-items:center;gap:6px;transition:opacity .35s,transform .45s cubic-bezier(.2,.8,.2,1)}
+.hub-c{grid-template-areas:"a"}
+.hub-c1{opacity:0;transform:scale(.92);padding:0 18px}
+.hub-c1 b{font-size:15px;line-height:1.2}.hub-c1 small{font-size:12px;line-height:1.35;color:var(--mut)}
+.hubw.act .hub-c0{opacity:0;transform:scale(.92)}
+.hubw.act .hub-c1{opacity:1;transform:none}
+.hub-o li.on .hn i{border-color:var(--tl,#14a3a0);background:color-mix(in srgb,var(--tl,#14a3a0) 24%,#0e1418);box-shadow:0 0 0 6px #14a3a022,0 14px 34px -10px #14a3a0bb;transform:scale(1.08)}
+.hub-o li.on .hs{background:linear-gradient(90deg,#2ed3c6,#14a3a0aa);height:3px;top:-1.5px}
+.hub-o li.on .hn b{color:#fff}
+@media (max-width:760px){
+ .hub-c{width:150px}.hub-c1{display:none}.hubw.act .hub-c0{opacity:1;transform:none}
+ .hub-o .hn{grid-template-columns:auto 1fr;grid-template-rows:auto auto}
+ .hub-o .hn i{grid-row:span 2}
+ .hub-o .hd{display:block;font-size:12px;line-height:1.35;color:var(--mut);font-weight:400}
+}

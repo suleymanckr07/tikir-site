@@ -582,3 +582,17 @@ const T={tr:['WhatsApp’tan yazın','Merhaba, Tıkır hakkında bilgi almak ist
 const a=document.createElement('a');a.className='wa-fab';a.href='https://wa.me/'+n+'?text='+encodeURIComponent(T[1]);a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label',T[0]);
 a.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M8.6 8.4c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.6 1 1.4 1.8 2.4 2.4.2.1.4.1.5 0l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.3.3.5 0 .7-.4 1.3-1 1.6-.6.3-1.4.3-2.3 0-2.2-.8-4-2.6-4.8-4.8-.3-.9-.3-1.6 0-2.1z"/></svg><span>'+T[0]+'</span>';
 document.body.appendChild(a)})();
+/* 22. tur: "Bir arada" yörüngesi — modüller sırayla öne çıkar, merkezde adı ve açıklaması görünür; üzerine gelince o modül kalır */
+(()=>{const w=document.querySelector('.hubw');if(!w)return;
+const L=[...w.querySelectorAll('.hub-o li')],cb=w.querySelector('.hub-c1 b'),cs=w.querySelector('.hub-c1 small');if(!L.length||!cb)return;
+const wide=matchMedia('(min-width:761px)'),RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let k=-1,t=0,vis=false,hold=false;
+function set(i){k=i;L.forEach((l,j)=>l.classList.toggle('on',j===i));if(i<0){w.classList.remove('act');return}
+ cb.textContent=L[i].querySelector('.hn b').textContent;cs.textContent=L[i].querySelector('.hd').textContent;w.classList.add('act')}
+function loop(){clearTimeout(t);if(!vis||hold||RM||!wide.matches)return;t=setTimeout(()=>{set((k+1)%L.length);loop()},k<0?1400:2600)}
+L.forEach((l,i)=>{const a=l.querySelector('.hn');
+ const on=()=>{if(!wide.matches)return;hold=true;clearTimeout(t);set(i)},off=()=>{hold=false;loop()};
+ a.addEventListener('pointerenter',on);a.addEventListener('pointerleave',off);a.addEventListener('focus',on);a.addEventListener('blur',off)});
+if('IntersectionObserver' in window)new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis)loop();else clearTimeout(t)},{threshold:.35}).observe(w);
+wide.addEventListener&&wide.addEventListener('change',()=>{if(!wide.matches){clearTimeout(t);set(-1)}else loop()});
+})();
