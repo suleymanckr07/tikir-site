@@ -1,7 +1,7 @@
 # Tıkır — güvenlik açığı bildirimi
-# Yayından önce: ALANADI ve e-posta adresini kendi bilgilerinizle değiştirin, Expires tarihini her yıl yenileyin.
+# Yayından önce: Contact satırına kendi güvenlik e-posta adresinizi yazın, Expires tarihini her yıl yenileyin.
 Contact: mailto:guvenlik@ALANADI.com.tr
 Expires: 2027-12-19T00:00:00.000Z
 Preferred-Languages: tr, en
-Canonical: https://www.ALANADI.com.tr/.well-known/security.txt
-Policy: https://www.ALANADI.com.tr/guvenlik/
+Canonical: https://suleymanckr07.github.io/tikir-site/.well-known/security.txt
+Policy: https://suleymanckr07.github.io/tikir-site/guvenlik/

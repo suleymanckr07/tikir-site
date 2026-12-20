@@ -10,68 +10,68 @@
 - QR menü 5 dilde (Türkçe, İngilizce, Almanca, Rusça, Arapça) ve 14 alerjen etiketiyle çalışır.
 
 ## Ürün
-- [Ana sayfa](https://www.ALANADI.com.tr/): Genel tanıtım ve sık sorulan sorular
-- [Özellikler](https://www.ALANADI.com.tr/ozellikler/): Satış ve kasa, restoran, QR menü, hizmet sektörleri, stok, müşteri, personel, raporlar
-- [Fiyatlar](https://www.ALANADI.com.tr/fiyatlar/): Paketler
-- [Canlı demo](https://www.ALANADI.com.tr/canli-demo/): Kayıt olmadan açılan, örnek verilerle çalışan demo; restoran, market, tekel ve kuaför hesapları
-- [İhtiyaç analizi](https://www.ALANADI.com.tr/ihtiyac-analizi/): Altı adımlık sihirbaz; programın hangi ihtiyacı karşıladığını, önerilen paketi ve ilk hafta kurulum planını gösterir
-- [Yenilikler](https://www.ALANADI.com.tr/yenilikler/): Menü mühendisliği ve yoğun saat tahmini, örnek verili deneme araçları
-- [Güvenlik](https://www.ALANADI.com.tr/guvenlik/): Veri ayrımı, yetki, şifreleme, işlem kaydı
+- [Ana sayfa](https://suleymanckr07.github.io/tikir-site/): Genel tanıtım ve sık sorulan sorular
+- [Özellikler](https://suleymanckr07.github.io/tikir-site/ozellikler/): Satış ve kasa, restoran, QR menü, hizmet sektörleri, stok, müşteri, personel, raporlar
+- [Fiyatlar](https://suleymanckr07.github.io/tikir-site/fiyatlar/): Paketler
+- [Canlı demo](https://suleymanckr07.github.io/tikir-site/canli-demo/): Kayıt olmadan açılan, örnek verilerle çalışan demo; restoran, market, tekel ve kuaför hesapları
+- [İhtiyaç analizi](https://suleymanckr07.github.io/tikir-site/ihtiyac-analizi/): Altı adımlık sihirbaz; programın hangi ihtiyacı karşıladığını, önerilen paketi ve ilk hafta kurulum planını gösterir
+- [Yenilikler](https://suleymanckr07.github.io/tikir-site/yenilikler/): Menü mühendisliği ve yoğun saat tahmini, örnek verili deneme araçları
+- [Güvenlik](https://suleymanckr07.github.io/tikir-site/guvenlik/): Veri ayrımı, yetki, şifreleme, işlem kaydı
 
 ## Sektörler
-- [Tüm sektörler](https://www.ALANADI.com.tr/sektorler/)
-- [Restoran ve kafe](https://www.ALANADI.com.tr/restoran/): Masa planı, garson uygulaması ve mutfak ekranı.
-- [Kafe](https://www.ALANADI.com.tr/kafe/): Tezgâhta hızlı satış, masadan QR sipariş.
-- [Pastane](https://www.ALANADI.com.tr/pastane/): Pasta siparişi, üretim planı ve vitrin satışı.
-- [Market](https://www.ALANADI.com.tr/market/): Barkodlu kasa, tartılı ürün ve veresiye.
-- [Giyim, butik ve ayakkabı](https://www.ALANADI.com.tr/giyim/): Beden ve renk varyantları, iade ve değişim.
-- [Berber ve kuaför](https://www.ALANADI.com.tr/berber/): Usta ve koltuk bazlı randevu, sıra.
-- [Oto yıkama](https://www.ALANADI.com.tr/oto-yikama/): Bölme takibi, yıkamacı primleri.
-- [Telefon teknik servisi](https://www.ALANADI.com.tr/teknik-servis/): Cihaz kabul, IMEI, iş takibi.
-- [Otel ve pansiyon](https://www.ALANADI.com.tr/otel/): Rezervasyon şeması, ön büro, folyo ve kat hizmetleri.
-- [QR menü](https://www.ALANADI.com.tr/qr-menu/): 5 dilde menü, alerjen filtresi, masadan sipariş.
+- [Tüm sektörler](https://suleymanckr07.github.io/tikir-site/sektorler/)
+- [Restoran ve kafe](https://suleymanckr07.github.io/tikir-site/restoran/): Masa planı, garson uygulaması ve mutfak ekranı.
+- [Kafe](https://suleymanckr07.github.io/tikir-site/kafe/): Tezgâhta hızlı satış, masadan QR sipariş.
+- [Pastane](https://suleymanckr07.github.io/tikir-site/pastane/): Pasta siparişi, üretim planı ve vitrin satışı.
+- [Market](https://suleymanckr07.github.io/tikir-site/market/): Barkodlu kasa, tartılı ürün ve veresiye.
+- [Giyim, butik ve ayakkabı](https://suleymanckr07.github.io/tikir-site/giyim/): Beden ve renk varyantları, iade ve değişim.
+- [Berber ve kuaför](https://suleymanckr07.github.io/tikir-site/berber/): Usta ve koltuk bazlı randevu, sıra.
+- [Oto yıkama](https://suleymanckr07.github.io/tikir-site/oto-yikama/): Bölme takibi, yıkamacı primleri.
+- [Telefon teknik servisi](https://suleymanckr07.github.io/tikir-site/teknik-servis/): Cihaz kabul, IMEI, iş takibi.
+- [Otel ve pansiyon](https://suleymanckr07.github.io/tikir-site/otel/): Rezervasyon şeması, ön büro, folyo ve kat hizmetleri.
+- [QR menü](https://suleymanckr07.github.io/tikir-site/qr-menu/): 5 dilde menü, alerjen filtresi, masadan sipariş.
 
 ## Rehber
-- [Restoran için adisyon programı seçerken nelere bakılır?](https://www.ALANADI.com.tr/rehber/restoran-adisyon-programi-secimi/): Restoran ve kafe için adisyon programı seçerken bakılacak 10 nokta: kurulum, cihaz, garson uygulaması, mutfak ekranı, QR menü, yazıcı, veri taşıma ve güvenlik.
-- [QR menü nasıl hazırlanır, alerjen bilgisi neden önemli?](https://www.ALANADI.com.tr/rehber/qr-menu-nasil-hazirlanir/): QR menüyü adım adım hazırlayın: ürün açıklaması, fotoğraf, çok dilli menü, 14 alerjen etiketi, masa kodları ve masadan sipariş. Sık yapılan hatalar da burada.
-- [Menü mühendisliği nedir, hangi yemek kazandırır nasıl anlaşılır?](https://www.ALANADI.com.tr/rehber/menu-muhendisligi-nedir/): Menü mühendisliği; her ürünü satış adedi ve kâr katkısına göre yıldız, emektar, bilmece ve zayıf olarak ayırır. Hesaplama adımları, örnek ve her gruba ne yapılacağı.
-- [Veresiye defterini dijitale taşımak: adım adım](https://www.ALANADI.com.tr/rehber/veresiye-defteri-dijital/): Kâğıt veresiye defterini programa taşımanın adımları: müşteri listesi, bakiyelerin doğrulanması, Excel ile aktarım, tahsilat takibi ve müşteriye hatırlatma.
-- [Berberde boş koltuğu azaltmak için randevu ve geri çağırma](https://www.ALANADI.com.tr/rehber/berber-randevu-bos-koltuk/): Berber ve kuaförde boş saatleri azaltmanın yolları: usta bazlı randevu, randevusuz gelenler için sıra, hatırlatma, müşteri notları ve geri çağırma.
-- [Oto yıkamada yıkamacı primi nasıl adil hesaplanır?](https://www.ALANADI.com.tr/rehber/oto-yikama-prim-hesaplama/): Oto yıkamada yıkamacı primi için 4 yöntem: araç başı sabit prim, ciro yüzdesi, hizmete göre prim ve ekip havuzu. Artıları, eksileri ve kaydın önemi.
+- [Restoran için adisyon programı seçerken nelere bakılır?](https://suleymanckr07.github.io/tikir-site/rehber/restoran-adisyon-programi-secimi/): Restoran ve kafe için adisyon programı seçerken bakılacak 10 nokta: kurulum, cihaz, garson uygulaması, mutfak ekranı, QR menü, yazıcı, veri taşıma ve güvenlik.
+- [QR menü nasıl hazırlanır, alerjen bilgisi neden önemli?](https://suleymanckr07.github.io/tikir-site/rehber/qr-menu-nasil-hazirlanir/): QR menüyü adım adım hazırlayın: ürün açıklaması, fotoğraf, çok dilli menü, 14 alerjen etiketi, masa kodları ve masadan sipariş. Sık yapılan hatalar da burada.
+- [Menü mühendisliği nedir, hangi yemek kazandırır nasıl anlaşılır?](https://suleymanckr07.github.io/tikir-site/rehber/menu-muhendisligi-nedir/): Menü mühendisliği; her ürünü satış adedi ve kâr katkısına göre yıldız, emektar, bilmece ve zayıf olarak ayırır. Hesaplama adımları, örnek ve her gruba ne yapılacağı.
+- [Veresiye defterini dijitale taşımak: adım adım](https://suleymanckr07.github.io/tikir-site/rehber/veresiye-defteri-dijital/): Kâğıt veresiye defterini programa taşımanın adımları: müşteri listesi, bakiyelerin doğrulanması, Excel ile aktarım, tahsilat takibi ve müşteriye hatırlatma.
+- [Berberde boş koltuğu azaltmak için randevu ve geri çağırma](https://suleymanckr07.github.io/tikir-site/rehber/berber-randevu-bos-koltuk/): Berber ve kuaförde boş saatleri azaltmanın yolları: usta bazlı randevu, randevusuz gelenler için sıra, hatırlatma, müşteri notları ve geri çağırma.
+- [Oto yıkamada yıkamacı primi nasıl adil hesaplanır?](https://suleymanckr07.github.io/tikir-site/rehber/oto-yikama-prim-hesaplama/): Oto yıkamada yıkamacı primi için 4 yöntem: araç başı sabit prim, ciro yüzdesi, hizmete göre prim ve ekip havuzu. Artıları, eksileri ve kaydın önemi.
 
 ## İletişim
-- [Demo iste ve iletişim](https://www.ALANADI.com.tr/iletisim/)
+- [Demo iste ve iletişim](https://suleymanckr07.github.io/tikir-site/iletisim/)
 
 ## English
-- [Overview](https://www.ALANADI.com.tr/en/): Cloud POS and business management software for small businesses
-- [Restaurants and cafés](https://www.ALANADI.com.tr/en/restaurant/): Restaurant and café POS: drag-and-drop floor plan, waiter app, kitchen display, QR menu in 5 languages, reservations and menu engineering.
-- [Grocery and retail](https://www.ALANADI.com.tr/en/retail/): Barcode checkout for grocery stores and shops: weighed items, store credit, split payments, stock, suppliers, barcode labels and a customer display.
-- [Barbers and hairdressers](https://www.ALANADI.com.tr/en/barber/): Appointment and checkout software for barbers and hair salons: per-staff and per-chair booking, walk-in queue, customer notes and commission tracking.
-- [Car wash and car service](https://www.ALANADI.com.tr/en/car-wash/): Car wash and car service software: bay tracking, washer commission, prepaid wash cards, customer cards, fast checkout and an action log.
-- [QR menu](https://www.ALANADI.com.tr/en/qr-menu/): QR menu in Turkish, English, German, Russian and Arabic with 14 allergen and diet labels. Guests order from the table; orders reach the kitchen display.
-- [Pricing](https://www.ALANADI.com.tr/en/pricing/): Plans; custom quote, 14-day free trial
-- [Contact](https://www.ALANADI.com.tr/en/contact/)
+- [Overview](https://suleymanckr07.github.io/tikir-site/en/): Cloud POS and business management software for small businesses
+- [Restaurants and cafés](https://suleymanckr07.github.io/tikir-site/en/restaurant/): Restaurant and café POS: drag-and-drop floor plan, waiter app, kitchen display, QR menu in 5 languages, reservations and menu engineering.
+- [Grocery and retail](https://suleymanckr07.github.io/tikir-site/en/retail/): Barcode checkout for grocery stores and shops: weighed items, store credit, split payments, stock, suppliers, barcode labels and a customer display.
+- [Barbers and hairdressers](https://suleymanckr07.github.io/tikir-site/en/barber/): Appointment and checkout software for barbers and hair salons: per-staff and per-chair booking, walk-in queue, customer notes and commission tracking.
+- [Car wash and car service](https://suleymanckr07.github.io/tikir-site/en/car-wash/): Car wash and car service software: bay tracking, washer commission, prepaid wash cards, customer cards, fast checkout and an action log.
+- [QR menu](https://suleymanckr07.github.io/tikir-site/en/qr-menu/): QR menu in Turkish, English, German, Russian and Arabic with 14 allergen and diet labels. Guests order from the table; orders reach the kitchen display.
+- [Pricing](https://suleymanckr07.github.io/tikir-site/en/pricing/): Plans; custom quote, 14-day free trial
+- [Contact](https://suleymanckr07.github.io/tikir-site/en/contact/)
 
 ## Deutsch
-- [Überblick](https://www.ALANADI.com.tr/de/)
-- [Preise](https://www.ALANADI.com.tr/de/preise/)
-- [QR-Menü](https://www.ALANADI.com.tr/de/qr-menue/)
-- [Kontakt](https://www.ALANADI.com.tr/de/kontakt/)
+- [Überblick](https://suleymanckr07.github.io/tikir-site/de/)
+- [Preise](https://suleymanckr07.github.io/tikir-site/de/preise/)
+- [QR-Menü](https://suleymanckr07.github.io/tikir-site/de/qr-menue/)
+- [Kontakt](https://suleymanckr07.github.io/tikir-site/de/kontakt/)
 
 ## Русский
-- [Обзор](https://www.ALANADI.com.tr/ru/)
-- [Цены](https://www.ALANADI.com.tr/ru/ceny/)
-- [QR-меню](https://www.ALANADI.com.tr/ru/qr-menyu/)
-- [Контакты](https://www.ALANADI.com.tr/ru/kontakty/)
+- [Обзор](https://suleymanckr07.github.io/tikir-site/ru/)
+- [Цены](https://suleymanckr07.github.io/tikir-site/ru/ceny/)
+- [QR-меню](https://suleymanckr07.github.io/tikir-site/ru/qr-menyu/)
+- [Контакты](https://suleymanckr07.github.io/tikir-site/ru/kontakty/)
 
 ## العربية
-- [نظرة عامة](https://www.ALANADI.com.tr/ar/)
-- [الأسعار](https://www.ALANADI.com.tr/ar/pricing/)
-- [قائمة QR](https://www.ALANADI.com.tr/ar/qr-menu/)
-- [اتصل بنا](https://www.ALANADI.com.tr/ar/contact/)
+- [نظرة عامة](https://suleymanckr07.github.io/tikir-site/ar/)
+- [الأسعار](https://suleymanckr07.github.io/tikir-site/ar/pricing/)
+- [قائمة QR](https://suleymanckr07.github.io/tikir-site/ar/qr-menu/)
+- [اتصل بنا](https://suleymanckr07.github.io/tikir-site/ar/contact/)
 
-- [Tanıtım videosu: kısa sesli ürün tanıtımı (altyazılı)](https://www.ALANADI.com.tr/#tanitim)
-- [Product video (English): short narrated tour with captions](https://www.ALANADI.com.tr/en/#tanitim)
-- [Produktvideo (Deutsch): kurze vertonte Tour mit Untertiteln](https://www.ALANADI.com.tr/de/#tanitim)
-- [Видеообзор (русский): короткий обзор с озвучкой и субтитрами](https://www.ALANADI.com.tr/ru/#tanitim)
-- [Video (Arabic): short narrated tour with captions](https://www.ALANADI.com.tr/ar/#tanitim)
+- [Tanıtım videosu: kısa sesli ürün tanıtımı (altyazılı)](https://suleymanckr07.github.io/tikir-site/#tanitim)
+- [Product video (English): short narrated tour with captions](https://suleymanckr07.github.io/tikir-site/en/#tanitim)
+- [Produktvideo (Deutsch): kurze vertonte Tour mit Untertiteln](https://suleymanckr07.github.io/tikir-site/de/#tanitim)
+- [Видеообзор (русский): короткий обзор с озвучкой и субтитрами](https://suleymanckr07.github.io/tikir-site/ru/#tanitim)
+- [Video (Arabic): short narrated tour with captions](https://suleymanckr07.github.io/tikir-site/ar/#tanitim)

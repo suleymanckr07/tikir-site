@@ -124,7 +124,7 @@ const VIEWS={
  yok:['Sayfa bulunamadı | Tıkır',''],
  ana:['Adisyon ve İşletme Yönetimi Programı | Tıkır','Restoran, kafe, market, berber ve oto yıkama için bulut adisyon ve hızlı satış programı. QR menü, barkodlu kasa, stok, personel ve raporlar tek ekranda. Kurulum yok.'],
  ozellikler:['Özellikler: Adisyon, QR Menü, Stok, Personel | Tıkır','Adisyon ve hızlı satış, masa planı, garson uygulaması, QR menü, randevu, barkodlu kasa, stok, veresiye, personel vardiyası ve raporlar: tüm özellikler tek sayfada.'],
- sektorler:['18 Sektöre Özel İşletme Programı | Tıkır','Restoran, kafe, pastane, market, butik, pet shop, çiçekçi, berber, oto yıkama ve teknik servis için hazır panel. Sektörünüzü seçin, program ona göre açılsın.'],
+ sektorler:['19 Sektöre Özel İşletme Programı | Tıkır','Restoran, kafe, pastane, market, butik, pet shop, çiçekçi, berber, oto yıkama ve teknik servis için hazır panel. Sektörünüzü seçin, program ona göre açılsın.'],
  restoran:['Restoran ve Kafe Adisyon Programı | Tıkır','Restoran ve kafeler için bulut adisyon programı: masa planı, garson telefondan sipariş, mutfak ekranı, QR menü, rezervasyon ve paket servis tek sistemde.'],
  berber:['Berber ve Kuaför Randevu Programı | Tıkır','Berber ve kuaförler için randevu ve kasa programı: koltuk ve usta takibi, sıra, müşteri notları ve uzun süredir gelmeyen müşteriyi geri çağırma.'],
  'oto-yikama':['Oto Yıkama Programı ve İş Takibi | Tıkır','Oto yıkama ve oto servisler için iş takip programı: bölme takibi, yıkamacı primleri, yıkama kartı, müşteriyi geri kazanma ve kasa tek ekranda.'],

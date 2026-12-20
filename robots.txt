@@ -15,4 +15,4 @@ User-agent: Diffbot
 User-agent: omgili
 Disallow: /
 
-Sitemap: https://www.ALANADI.com.tr/sitemap.xml
+Sitemap: https://suleymanckr07.github.io/tikir-site/sitemap.xml

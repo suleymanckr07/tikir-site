@@ -575,3 +575,10 @@ D.addEventListener('submit',ev=>{ev.preventDefault();const F=ev.target,f=+F.f.va
  const w=cur&&cur.walk;bk.push(b);D.close();if(w&&f===0)act(b,'giris');else{draw();say(`${b.id} kaydedildi · ${r?'Oda '+r:TY[t][0]+', oda girişte atanacak'} · ${n} gece`)}});
 $('.otd-rs').addEventListener('click',()=>{seed();q='';qs='';draw();say('Örnek veriler yenilendi')});
 seed();draw();R.classList.add('on')})();
+/* 21. tur: WhatsApp düğmesi — assets/config.js içinde whatsapp numarası doluysa her sayfada sol altta görünür */
+(()=>{const C=window.__cfg||window.SITE_CFG||{},n=(C.whatsapp||'').replace(/\D/g,'');if(!n||document.querySelector('.wa-fab'))return;
+const L=(document.documentElement.lang||'tr').slice(0,2);
+const T={tr:['WhatsApp’tan yazın','Merhaba, Tıkır hakkında bilgi almak istiyorum.'],en:['Chat on WhatsApp','Hello, I would like to learn more about Tıkır.'],de:['Per WhatsApp schreiben','Hallo, ich möchte mehr über Tıkır erfahren.'],ru:['Написать в WhatsApp','Здравствуйте, хочу узнать больше о Tıkır.'],ar:['راسلنا على واتساب','مرحباً، أود معرفة المزيد عن Tıkır.']}[L]||['WhatsApp','Tıkır'];
+const a=document.createElement('a');a.className='wa-fab';a.href='https://wa.me/'+n+'?text='+encodeURIComponent(T[1]);a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label',T[0]);
+a.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M8.6 8.4c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.6 1 1.4 1.8 2.4 2.4.2.1.4.1.5 0l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.3.3.5 0 .7-.4 1.3-1 1.6-.6.3-1.4.3-2.3 0-2.2-.8-4-2.6-4.8-4.8-.3-.9-.3-1.6 0-2.1z"/></svg><span>'+T[0]+'</span>';
+document.body.appendChild(a)})();
