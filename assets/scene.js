@@ -117,6 +117,10 @@ export function start(SC){
  let R;try{R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true,powerPreference:'high-performance'})}catch(e){nogl();return}
  if(!R.getContext()){nogl();return}
  const small=Math.min(innerWidth,innerHeight)<700;
+ /* dokunmatik cihazlarda (iPhone vb.) açılış sade: kapak açık başlar, keskin HTML katmanı yok, tuval ilk kare çizildikten sonra tek seferde belirir */
+ const touch=small||matchMedia('(pointer:coarse)').matches;
+ let dead=false,shown=false;
+ cv.addEventListener('webglcontextlost',e=>{dead=true;run=false;stage.classList.remove('gl');nogl()},false);
  R.setPixelRatio(Math.min(devicePixelRatio||1,2));
  ANI=Math.min(16,R.capabilities.getMaxAnisotropy()||8);TS=small?1.28:1.6;TP=small?1.25:1.5;
  R.outputColorSpace=THREE.SRGBColorSpace;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.08;
@@ -130,23 +134,24 @@ export function start(SC){
  let poses=[],cur=null,last=performance.now(),run=false,mx=0,my=0,tmx=0,tmy=0;
  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const t0=performance.now()+250;
- function size(){const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;R.setSize(w,h,false);cam.aspect=w/h;const hx=stage&&stage.querySelector('.htx');const ft=hx&&stage.clientHeight?hx.offsetTop/stage.clientHeight:0;poses=keysFor(cam.aspect,ft).map(k=>Wd.fit(cam,k));if(!cur||(performance.now()<t0+2600&&!((SC.p||0)>.002)))cur={...target()};kick()}
+ function size(){if(dead)return;const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;R.setSize(w,h,false);cam.aspect=w/h;const hx=stage&&stage.querySelector('.htx');const ft=hx&&stage.clientHeight?hx.offsetTop/stage.clientHeight:0;poses=keysFor(cam.aspect,ft).map(k=>Wd.fit(cam,k));if(!cur||(performance.now()<t0+2600&&!((SC.p||0)>.002)))cur={...target()};if(cur&&shown){Wd.apply(cam,{...cur,az:cur.az+mx*.07,el:cur.el+my*.035});R.render(Wd.scene,cam)}kick()}
  const sm=(a,b,x)=>{const t=Math.min(1,Math.max(0,(x-a)/(b-a)));return t*t*(3-2*t)};
  function target(){const p=SC.p||0,s=SC.step||0;if(!poses.length)return null;
   if(p<SC.heroEnd){const t=sm(SC.heroEnd*.15,SC.heroEnd,p),A=poses[0],B=poses[1];const o={};for(const k in A)o[k]=A[k]+(B[k]-A[k])*t;return o}
   if(SC.outro&&p>SC.outro&&poses[5]){const t=sm(SC.outro,SC.outro+(1-SC.outro)*.75,p),A=poses[4],B=poses[5];const o={};for(const k in A)o[k]=A[k]+(B[k]-A[k])*t;return o}
   return poses[1+s]}
  function frame(now){
+  if(dead)return false;
   const dt=Math.min(.05,(now-last)/1000);last=now;let busy=false;
   const tg=target();if(!tg)return false;
   const f=reduce?1:1-Math.exp(-dt*4.2);
   for(const k in tg){const d=tg[k]-cur[k];cur[k]+=d*f;if(Math.abs(d)>.0004)busy=true}
   mx+=(tmx-mx)*(reduce?1:1-Math.exp(-dt*3));my+=(tmy-my)*(reduce?1:1-Math.exp(-dt*3));if(Math.abs(tmx-mx)+Math.abs(tmy-my)>.001)busy=true;
   Wd.apply(cam,{...cur,az:cur.az+mx*.07,el:cur.el+my*.035});
-  const lt=reduce?1:Math.min(1,Math.max(0,(now-t0)/1900)),e=lt<.5?4*lt*lt*lt:1-Math.pow(-2*lt+2,3)/2;
+  const lt=(reduce||touch)?1:Math.min(1,Math.max(0,(now-t0)/1900)),e=lt<.5?4*lt*lt*lt:1-Math.pow(-2*lt+2,3)/2;
   Wd.lid.rotation.x=Wd.CLOSED+(Wd.OPEN-Wd.CLOSED)*e;if(lt<1)busy=true;
   if(Wd.scrL.tick(now))busy=true;if(Wd.scrP.tick(now))busy=true;
-  R.render(Wd.scene,cam);placeChips();oplace(OL,lt>=.985);oplace(OP,true);return busy}
+  R.render(Wd.scene,cam);if(!shown){shown=true;requestAnimationFrame(()=>stage.classList.add('gl'))}placeChips();if(OL){oplace(OL,lt>=.985);oplace(OP,true)}return busy}
  const chA=document.getElementById('chipA'),chB=document.getElementById('chipB'),pv=new THREE.Vector3();
  function px(o){o.getWorldPosition(pv).project(cam);return [(pv.x+1)/2*cv.clientWidth,(1-pv.y)/2*cv.clientHeight]}
  function placeChips(){if(!chA)return;const W=cv.clientWidth,H=cv.clientHeight,m=12,top=72;
@@ -154,7 +159,7 @@ export function start(SC){
   if(chB.offsetWidth){const [x,y]=px(Wd.aB),w=chB.offsetWidth,h=chB.offsetHeight;const X=Math.min(W-w-m,Math.max(m,x-w/2)),Y=Math.min(H-h-m,Math.max(top,y-h-14));chB.style.transform=`translate3d(${X.toFixed(1)}px,${Y.toFixed(1)}px,0)`}}
 
  /* ---- keskin ekran katmanı: içerik tarayıcının kendi çizdiği tuvallerde; 3B ekranın dört köşesine perspektif dönüşümle birebir oturur ---- */
- const ovl=document.createElement('div');ovl.className='sov';ovl.setAttribute('aria-hidden','true');cv.after(ovl);
+ let ovl=null;if(!touch){ovl=document.createElement('div');ovl.className='sov';ovl.setAttribute('aria-hidden','true');cv.after(ovl)}
  const DPR=()=>Math.min(window.devicePixelRatio||1,3);
  function mkO(scr,cw,ch,isPh){const w=document.createElement('div');w.className='sq'+(isPh?' sqp':'');w.style.width=cw+'px';w.style.height=ch+'px';
   const a=document.createElement('canvas'),b=document.createElement('canvas');b.className='sb';const sh=document.createElement('i');w.append(a,b,sh);ovl.appendChild(w);
@@ -169,7 +174,7 @@ export function start(SC){
   if(k===o.k&&!o.nk)return;
   o.nk=k;odraw(o,o.b,k);o.b.style.transition='opacity .56s';o.b.style.opacity=1;
   o.tm=setTimeout(()=>{o.k=o.nk;o.nk=null;odraw(o,o.a,o.k);o.b.style.transition='none';o.b.style.opacity=0},640)}
- const OL=mkO(Wd.scrL,640,400,false),OP=mkO(Wd.scrP,200,420,true);
+ const OL=ovl?mkO(Wd.scrL,640,400,false):null,OP=ovl?mkO(Wd.scrP,200,420,true):null;
  const CN=[[-1,1],[1,1],[1,-1],[-1,-1]],tv=new THREE.Vector3();
  function oplace(o,show){const W=cv.clientWidth,H=cv.clientHeight;o.g.updateMatrixWorld();const P=[];
   for(const [sx,sy] of CN){tv.set(sx*o.hw,sy*o.hh,0).applyMatrix4(o.g.matrixWorld).project(cam);if(!(tv.z>-1&&tv.z<1))show=false;P.push((tv.x+1)/2*W,(1-tv.y)/2*H)}
@@ -189,13 +194,12 @@ export function start(SC){
  function loop(now){if(frame(now))requestAnimationFrame(loop);else run=false}
  function kick(){if(run)return;run=true;last=performance.now();requestAnimationFrame(loop)}
  SC.kick=kick;
- SC.setStep=(i,inst)=>{const s=SC.STEPS[i];const n=inst?null:performance.now();Wd.scrL.set(s[0],n);Wd.scrP.set(s[1],n);oset(OL,s[0],!inst);oset(OP,s[1],!inst);kick()};
+ SC.setStep=(i,inst)=>{const s=SC.STEPS[i];const n=inst?null:performance.now();Wd.scrL.set(s[0],n);Wd.scrP.set(s[1],n);if(OL){oset(OL,s[0],!inst);oset(OP,s[1],!inst)}kick()};
  SC.setStep(SC.step||0,true);
  new ResizeObserver(size).observe(cv);size();
  stage.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||reduce)return;const b=stage.getBoundingClientRect();tmx=(e.clientX-b.left)/b.width-.5;tmy=(e.clientY-b.top)/b.height-.5;kick()},{passive:true});
  stage.addEventListener('pointerleave',()=>{tmx=0;tmy=0;kick()});
- if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{size();Wd.scrL.redraw();Wd.scrP.redraw();if(OL.s)osize(OL,OL.s);if(OP.s)osize(OP,OP.s);kick()});
- stage.classList.add('gl');
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{size();Wd.scrL.redraw();Wd.scrP.redraw();if(OL&&OL.s)osize(OL,OL.s);if(OP&&OP.s)osize(OP,OP.s);kick()});
 }
 
 if(window.SC&&!document.documentElement.classList.contains('vt-on'))start(window.SC);
