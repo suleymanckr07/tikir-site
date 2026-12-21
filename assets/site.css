@@ -1088,3 +1088,10 @@ html.anim .hubw:not(.in) .hn{opacity:0;scale:.6}
 /* Açılış sakin: yedek laptop görseli yalnız 3B açılamazsa ve yerine oturduktan sonra görünür */
 .stage:not(.nogl) .fb{opacity:0}
 .stage.nogl .fb{opacity:1;transition:opacity .6s ease}
+/* Telefonda "Rehberden" listesi sayfayı genişletiyordu: başlık ve okuma süresi alt alta sığar; sayfa hiçbir zaman ekrandan geniş açılmaz */
+.rlist li{flex-wrap:wrap;gap:4px 16px}
+.rlist a{flex:1 1 200px;min-width:0;overflow-wrap:anywhere}
+html{overflow-x:clip}
+/* Telefonda üst çubukta marka adı kısalmasın */
+@media (max-width:345px){.lnav-in .lnav-t{font-size:0}}
+@media (max-width:360px){.lnav-r .btn.sm{padding:0 10px;font-size:12.5px}}

@@ -674,7 +674,7 @@ const mark=()=>{document.querySelectorAll('.ra-on').forEach(e=>e.classList.remov
  const r=e.getBoundingClientRect();if(r.top<90||r.bottom>innerHeight-110)e.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
 let tok=0;const say=()=>{if(i>=items.length){stop();return}const my=++tok;const u=new SpeechSynthesisUtterance(txt(items[i]));
  u.lang=vo?vo.lang:(lang.startsWith('en')?'en-US':'tr-TR');if(vo)u.voice=vo;u.rate=1;
- u.onend=()=>{if(my!==tok||st!=='play')return;i++;mark();ui();say()};u.onerror=u.onend;mark();ui();S.speak(u)};
+ let ok=0;u.onstart=()=>{ok=1;fail=0};u.onend=()=>{if(my!==tok||st!=='play')return;if(!ok&&++fail>1){nov();return}i++;mark();ui();say()};u.onerror=ev=>{if(my!==tok||st!=='play')return;const er=ev&&ev.error;if(er==='interrupted'||er==='canceled')return;if(ok&&!/not-allowed|synthesis|voice|language|audio/.test(er||'')){u.onend();return}nov()};mark();ui();S.speak(u)};let fail=0;const nov=()=>{stop();const sm=btn.querySelector('small');sm.textContent=lang.startsWith('en')?'Speech is not available on this device':'Bu cihazda sesli okuma kullanılamıyor';btn.classList.add('ra-no')};
 const base=(document.querySelector('script[src*="extra.js"]')||{}).src||location.href,sslug=(art?'rehber-':'')+slug;let man=null,au=null,hmap=[];
 const dj=t=>{let h=5381;for(let k=0;k<t.length;k++)h=(Math.imul(h,33)^t.charCodeAt(k))>>>0;return h.toString(16).padStart(8,'0')};
 window.fetch&&fetch(new URL('ses/'+sslug+'.json',base)).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.src&&Array.isArray(j.items)&&j.items.length){man=j;btn.querySelector('small').textContent='~'+Math.max(1,Math.round(j.sure/60))+' '+L.m}}).catch(()=>{});
