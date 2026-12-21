@@ -1299,3 +1299,6 @@ footer{content-visibility:auto;contain-intrinsic-size:auto 420px}
 @media (prefers-reduced-motion:reduce){.vt-mon,.vt-tab,.vt-boot{animation:none}}
 /* Telefonda vitrin alt yazısı taşmasın */
 @media (max-width:759px){.vt-note{flex-wrap:wrap;justify-content:center;text-align:center;font-size:11px;max-width:100%}.vt-st button{padding:8px 12px}.vt-cap{gap:10px}}
+/* Telefonda açıklama 3 satıra çıkınca sekmelerin üstüne binmesin: yazılar üst üste aynı hücrede, kutu en uzun yazı kadar */
+.vt-txt{display:grid;min-height:0}
+.vt-txt p{position:relative;inset:auto;grid-area:1/1}

@@ -646,11 +646,18 @@ v.addEventListener('timeupdate',()=>{const t=v.currentTime,d=v.duration||ts[ts.l
 })();
 /* 25. tur: sesli dinle. Sektör sayfaları ve rehber yazıları tarayıcının kendi sesiyle okunur (ücretsiz, hesap gerektirmez). */
 (()=>{const S=window.speechSynthesis;if(!S||!window.SpeechSynthesisUtterance)return;
-const seg=location.pathname.replace(/\/index\.html$/,'').replace(/\/$/,'').split('/');const slug=seg[seg.length-1];
-const OK=['restoran','kafe','pastane','market','giyim','berber','oto-yikama','teknik-servis','otel','qr-menu','restaurant','retail','barber','car-wash'];
-const art=document.querySelector('main article');const head=document.querySelector('.phead');
-if(!head||!(OK.includes(slug)||art))return;
-const lang=(document.documentElement.lang||'tr').toLowerCase();const L=lang.startsWith('en')?{p:'Listen to this page',ps:'Pause',r:'Resume',st:'Stop',now:'Reading',m:'min'}:{p:'Bu sayfayı sesli dinle',ps:'Duraklat',r:'Devam et',st:'Bitir',now:'Okunuyor',m:'dk'};
+/* 5 dil, tüm sayfalar. Ses dosyasının adı sayfanın yolundan: restoran, rehber-x, en-pricing, de, ana-sayfa */
+const sroot=new URL((document.querySelector('script[src*="extra.js"]')||{}).src||location.href,location.href).pathname.replace(/assets\/extra\.js$/,'');
+let rel=location.pathname.startsWith(sroot)?location.pathname.slice(sroot.length):location.pathname.replace(/^\//,'');rel=rel.replace(/(^|\/)index\.html$/,'').replace(/\/$/,'');
+const slug=rel?rel.replace(/\//g,'-'):'ana-sayfa';
+const art=document.querySelector('main article');const head=document.querySelector('.phead')||document.getElementById('htx');
+if(!head||document.querySelector('.dapp,[data-demo-app]'))return;
+const lang=(document.documentElement.lang||'tr').toLowerCase();const LL={tr:{p:'Bu sayfayı sesli dinle',ps:'Duraklat',r:'Devam et',st:'Bitir',now:'Okunuyor',m:'dk',ai:'Yapay ses',no:'Bu cihazda sesli okuma kullanılamıyor'},
+ en:{p:'Listen to this page',ps:'Pause',r:'Resume',st:'Stop',now:'Reading',m:'min',ai:'AI voice',no:'Speech is not available on this device'},
+ de:{p:'Diese Seite anhören',ps:'Pause',r:'Weiter',st:'Beenden',now:'Wird gelesen',m:'Min.',ai:'KI-Stimme',no:'Vorlesen ist auf diesem Gerät nicht verfügbar'},
+ ru:{p:'Прослушать страницу',ps:'Пауза',r:'Продолжить',st:'Стоп',now:'Читается',m:'мин',ai:'Синтезированный голос',no:'Озвучивание недоступно на этом устройстве'},
+ ar:{p:'استمع إلى هذه الصفحة',ps:'إيقاف مؤقت',r:'متابعة',st:'إنهاء',now:'تتم القراءة',m:'د',ai:'صوت اصطناعي',no:'القراءة الصوتية غير متاحة على هذا الجهاز'}};
+const lk=lang.slice(0,2),L=LL[lk]||LL.tr,VL={tr:'tr-TR',en:'en-US',de:'de-DE',ru:'ru-RU',ar:'ar-SA'}[lk]||'tr-TR';
 const root=document.querySelector('main')||document.body;
 const txt=e=>{const k=[...e.childNodes];if(e.matches('li')&&k.filter(n=>n.nodeType===1).length>1&&!k.some(n=>n.nodeType===3&&n.textContent.trim()))
  return k.map(n=>n.textContent.replace(/\s+/g,' ').trim()).filter(x=>x&&!/^\d+$/.test(x)).map(x=>/[.!?:;,]$/.test(x)?x:x+'.').join(' ');return e.textContent.replace(/\s+/g,' ').trim()};
@@ -665,7 +672,7 @@ btn.innerHTML='<i class="ra-ic" aria-hidden="true"><b></b><b></b><b></b><b></b><
 const bar=document.createElement('div');bar.className='ra-bar';bar.setAttribute('role','region');bar.setAttribute('aria-label',L.p);bar.hidden=true;
 bar.innerHTML='<i class="ra-ic on" aria-hidden="true"><b></b><b></b><b></b><b></b></i><span class="ra-n"><small>'+L.now+'</small><b></b></span><button type="button" class="ra-pp"></button><button type="button" class="ra-x" aria-label="'+L.st+'">✕</button><i class="ra-pg"></i>';
 document.body.appendChild(bar);
-const lead=head.querySelector('.lead')||head.querySelector('h1');lead.insertAdjacentElement('afterend',btn);
+const lead=head.querySelector('.lead')||head.querySelector('.buy')||head.querySelector('h1');lead.insertAdjacentElement('afterend',btn);
 const sec=e=>{let s=e.closest('section,article');const h=s&&s.querySelector('h1,h2');return(h?h.textContent:e.textContent).replace(/\s+/g,' ').trim().slice(0,70)};
 const ui=()=>{const on=st!=='idle';btn.querySelector('.ra-t').textContent=st==='play'?L.ps:st==='pause'?L.r:L.p;btn.setAttribute('aria-pressed',on);btn.classList.toggle('on',st==='play');
  bar.hidden=!on;bar.querySelector('.ra-pp').textContent=st==='play'?L.ps:L.r;bar.querySelector('.ra-ic').classList.toggle('on',st==='play');
@@ -673,11 +680,11 @@ const ui=()=>{const on=st!=='idle';btn.querySelector('.ra-t').textContent=st==='
 const mark=()=>{document.querySelectorAll('.ra-on').forEach(e=>e.classList.remove('ra-on'));const e=items[i];if(!e)return;e.classList.add('ra-on');
  const r=e.getBoundingClientRect();if(r.top<90||r.bottom>innerHeight-110)e.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
 let tok=0;const say=()=>{if(i>=items.length){stop();return}const my=++tok;const u=new SpeechSynthesisUtterance(txt(items[i]));
- u.lang=vo?vo.lang:(lang.startsWith('en')?'en-US':'tr-TR');if(vo)u.voice=vo;u.rate=1;
- let ok=0;u.onstart=()=>{ok=1;fail=0};u.onend=()=>{if(my!==tok||st!=='play')return;if(!ok&&++fail>1){nov();return}i++;mark();ui();say()};u.onerror=ev=>{if(my!==tok||st!=='play')return;const er=ev&&ev.error;if(er==='interrupted'||er==='canceled')return;if(ok&&!/not-allowed|synthesis|voice|language|audio/.test(er||'')){u.onend();return}nov()};mark();ui();S.speak(u)};let fail=0;const nov=()=>{stop();const sm=btn.querySelector('small');sm.textContent=lang.startsWith('en')?'Speech is not available on this device':'Bu cihazda sesli okuma kullanılamıyor';btn.classList.add('ra-no')};
-const base=(document.querySelector('script[src*="extra.js"]')||{}).src||location.href,sslug=(art?'rehber-':'')+slug;let man=null,au=null,hmap=[];
+ u.lang=vo?vo.lang:VL;if(vo)u.voice=vo;u.rate=1;
+ let ok=0;u.onstart=()=>{ok=1;fail=0};u.onend=()=>{if(my!==tok||st!=='play')return;if(!ok&&++fail>1){nov();return}i++;mark();ui();say()};u.onerror=ev=>{if(my!==tok||st!=='play')return;const er=ev&&ev.error;if(er==='interrupted'||er==='canceled')return;if(ok&&!/not-allowed|synthesis|voice|language|audio/.test(er||'')){u.onend();return}nov()};mark();ui();S.speak(u)};let fail=0;const nov=()=>{stop();const sm=btn.querySelector('small');sm.textContent=L.no;btn.classList.add('ra-no')};
+const base=(document.querySelector('script[src*="extra.js"]')||{}).src||location.href,sslug=slug;window.__raItems=()=>pick().map(e=>({h:dj(txt(e)),t:txt(e)}));let man=null,au=null,hmap=[];
 const dj=t=>{let h=5381;for(let k=0;k<t.length;k++)h=(Math.imul(h,33)^t.charCodeAt(k))>>>0;return h.toString(16).padStart(8,'0')};
-window.fetch&&fetch(new URL('ses/'+sslug+'.json',base)).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.src&&Array.isArray(j.items)&&j.items.length){man=j;btn.querySelector('small').textContent='~'+Math.max(1,Math.round(j.sure/60))+' '+L.m}}).catch(()=>{});
+window.fetch&&fetch(new URL('ses/'+sslug+'.json',base)).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.src&&Array.isArray(j.items)&&j.items.length){man=j;btn.querySelector('small').textContent='~'+Math.max(1,Math.round(j.sure/60))+' '+L.m;if(j.yapay)bar.querySelector('.ra-n small').textContent=L.now+' · '+L.ai}}).catch(()=>{});
 const aplay=()=>{if(!au){au=new Audio(new URL('ses/'+man.src,base).href);items=pick();i=0;const H={};items.forEach(e=>{H[dj(txt(e))]=e});hmap=man.items.map(x=>({e:H[x.h],t0:x.t0,t1:x.t1})).filter(x=>x.e);
  au.addEventListener('timeupdate',()=>{const t=au.currentTime,h=hmap.find(x=>t>=x.t0-.05&&t<x.t1+.3);if(h){const n=items.indexOf(h.e);if(n!==i){i=n;mark()}if(items[i])bar.querySelector('.ra-n b').textContent=sec(items[i])}bar.style.setProperty('--p',(t/(au.duration||man.sure||1)).toFixed(3))});
  au.addEventListener('ended',()=>stop());au.addEventListener('error',()=>{man=null;au=null;st='idle';play()})}
