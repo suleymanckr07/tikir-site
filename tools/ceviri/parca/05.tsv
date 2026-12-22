@@ -1,0 +1,219 @@
+931	The panel shows only the screens your business needs: a floor plan and kitchen display for a restaurant, bookings for a barber, a barcode till for a grocery store. No wrestling with menus you don't need.	Das Panel zeigt nur die Bildschirme, die Ihr Betrieb braucht: im Restaurant Tischplan und Küchenbildschirm, beim Friseur Termine, im Markt die Barcode-Kasse. Kein Ärger mit überflüssigen Menüs.	Панель показывает только нужные вашему бизнесу экраны: в ресторане — план зала и кухонный экран, в барбершопе — запись, в магазине — кассу со штрихкодами. Никаких лишних меню.	تعرض اللوحة الشاشات التي يحتاجها عملك فقط: مخطط الطاولات وشاشة المطبخ للمطعم، والمواعيد للحلاق، وكاشير الباركود للبقالة. لا قوائم زائدة.
+932	Drag-and-drop floor plan	Tischplan per Drag-and-drop	План зала перетаскиванием	مخطط طاولات بالسحب والإفلات
+933	QR menu in 5 languages	QR-Menü in 5 Sprachen	QR-меню на 5 языках	قائمة QR بخمس لغات
+934	Booking calendar by stylist and chair	Terminkalender pro Mitarbeiter und Stuhl	Календарь записи по мастерам и креслам	تقويم مواعيد حسب الحلاق والكرسي
+935	Queue for walk-ins	Warteschlange für Laufkundschaft	Очередь для клиентов без записи	طابور للقادمين دون موعد
+936	Car wash and car service	Autowäsche und Autoservice	Автомойка и автосервис	غسيل السيارات وخدمتها
+937	Bay tracking	Waschplatz-Übersicht	Учёт боксов	متابعة الأحواض
+938	Washer commissions calculated automatically	Provisionen werden automatisch berechnet	Премии мойщиков считаются автоматически	تُحسب عمولات العمال تلقائياً
+939	Prepaid package sales with a wash card	Vorausbezahlte Pakete mit Waschkarte	Предоплаченные пакеты по карте мойки	بيع باقات مسبقة الدفع ببطاقة الغسيل
+940	Fast barcode till with weighed product support	Schnelle Barcode-Kasse mit Waagenartikeln	Быстрая касса со штрихкодами и весовым товаром	كاشير سريع بالباركود مع دعم المنتجات الموزونة
+941	Cash, card, tab and split payment	Bar, Karte, Anschreiben und gemischte Zahlung	Наличные, карта, в долг и смешанная оплата	نقداً وبطاقة وبالدين ودفع مختلط
+942	Stock movements, suppliers, barcode labels	Lagerbewegungen, Lieferanten, Barcode-Etiketten	Движение товара, поставщики, этикетки	حركات المخزون والموردون وملصقات الباركود
+943	See all 19 industries	Alle 19 Branchen ansehen	Посмотреть все 19 отраслей	شاهد القطاعات الـ19 كلها
+944	Panel builder	Panel-Baukasten	Конструктор панели	منشئ اللوحة
+945	Build your panel.	Stellen Sie Ihr Panel zusammen.	Соберите свою панель.	أنشئ لوحتك.
+946	Answer two questions.	Beantworten Sie zwei Fragen.	Ответьте на два вопроса.	أجب عن سؤالين.
+947	See right away the screens that will open for your business.	Sehen Sie sofort, welche Bildschirme sich für Ihren Betrieb öffnen.	Сразу увидите, какие экраны откроются для вашего бизнеса.	شاهد فوراً الشاشات التي ستُفتح لعملك.
+948	What does your business do?	Was macht Ihr Betrieb?	Чем занимается ваш бизнес?	ما الذي يقوم به عملك؟
+949	Just me	Nur ich	Только я	أنا فقط
+950	2–5 people	2–5 Personen	2–5 человек	2–5 أشخاص
+951	6 or more people	6 oder mehr Personen	6 человек и больше	6 أشخاص فأكثر
+952	Your panel	Ihr Panel	Ваша панель	لوحتك
+953	Recommended setup for a team of 2–5. After signing up you can turn anything on or off.	Empfohlene Einrichtung für ein Team von 2–5 Personen. Nach der Anmeldung schalten Sie beliebig ein und aus.	Рекомендуемая настройка для команды из 2–5 человек. После регистрации можно включать и отключать что угодно.	الإعداد المقترح لفريق من 2–5 أشخاص. بعد التسجيل يمكنك تشغيل أو إيقاف ما تشاء.
+954	Floor plan	Tischplan	План зала	مخطط الطاولات
+955	Waiter app	Bedienungs-App	Приложение официанта	تطبيق النادل
+956	Delivery	Lieferdienst	Доставка	التوصيل
+957	Staff roles and permissions	Rollen und Rechte	Роли и права персонала	أدوار الموظفين وصلاحياتهم
+958	Shift plan	Schichtplan	График смен	خطة المناوبات
+959	Reports	Berichte	Отчёты	التقارير
+960	Get in touch about this setup	Kontakt zu dieser Einrichtung	Связаться по этой настройке	تواصل بشأن هذا الإعداد
+961	Show me this setup	Diese Einrichtung zeigen	Покажите мне эту настройку	اعرض لي هذا الإعداد
+962	Time check	Zeitrechner	Расчёт времени	حساب الوقت
+963	What does paperwork cost you?	Was kostet Sie der Papierkram?	Сколько вам стоит бумажная работа?	كم يكلفك العمل الورقي؟
+964	Paper bills, the booking book, end-of-day counts and Excel.	Papierbons, Terminbuch, Kassensturz und Excel.	Бумажные счета, тетрадь записи, подсчёт в конце дня и Excel.	فواتير الورق ودفتر المواعيد وجرد نهاية اليوم وExcel.
+965	Enter the time you spend on these and let us do the maths.	Geben Sie ein, wie viel Zeit Sie dafür aufwenden; den Rest rechnen wir.	Введите, сколько времени на это уходит, а остальное посчитаем мы.	أدخل الوقت الذي تقضيه في ذلك ودعنا نحسب الباقي.
+966	Time spent on this per day	Zeitaufwand pro Tag	Время на это в день	الوقت اليومي لهذه الأعمال
+967	45 min	45 Min.	45 мин	45 دقيقة
+968	Days open per week	Öffnungstage pro Woche	Рабочих дней в неделю	أيام العمل في الأسبوع
+969	6 days	6 Tage	6 дней	6 أيام
+970	About per month	Etwa pro Monat	Примерно в месяц	تقريباً في الشهر
+971	hours	Stunden	часов	ساعة
+972	About 29 full working days a year.	Etwa 29 volle Arbeitstage im Jahr.	Около 29 полных рабочих дней в год.	نحو 29 يوم عمل كامل في السنة.
+973	In Tıkır, orders, bookings and the end-of-day report are ready on screen. Talk to us to see how much of this time you can win back in your own business.	In Tıkır sind Bestellungen, Termine und Tagesbericht fertig auf dem Bildschirm. Sprechen Sie mit uns, um zu sehen, wie viel dieser Zeit Sie in Ihrem Betrieb zurückgewinnen.	В Tıkır заказы, записи и отчёт за день готовы на экране. Обсудите с нами, сколько этого времени вы вернёте в своём бизнесе.	في Tıkır تكون الطلبات والمواعيد وتقرير نهاية اليوم جاهزة على الشاشة. تحدث معنا لترى كم من هذا الوقت ستستعيده في عملك.
+974	The calculation uses only the numbers you enter; a working day is counted as 8 hours.	Die Rechnung nutzt nur Ihre Eingaben; ein Arbeitstag zählt 8 Stunden.	Расчёт идёт только по вашим цифрам; рабочий день — 8 часов.	يتم الحساب بالأرقام التي تدخلها فقط؛ يوم العمل محسوب بـ 8 ساعات.
+975	Team	Team	Команда	الفريق
+976	The whole team. One system.	Das ganze Team. Ein System.	Вся команда. Одна система.	الفريق كله. نظام واحد.
+977	roles, from owner to kitchen	Rollen, vom Inhaber bis zur Küche	ролей — от владельца до кухни	أدوار من المالك إلى المطبخ
+978	ready industry panels	fertige Branchen-Panels	готовых отраслевых панелей	لوحة قطاعات جاهزة
+979	allergen labels	Allergenlabels	меток аллергенов	وسماً للحساسية
+980	Everyone signs in with their own permissions.	Jeder meldet sich mit eigenen Rechten an.	Каждый входит со своими правами.	يدخل كل شخص بصلاحياته.
+981	Waiters take orders, cashiers take payment, the kitchen sees only its own screen. You see everything.	Die Bedienung nimmt Bestellungen auf, die Kasse kassiert, die Küche sieht nur ihren Bildschirm. Sie sehen alles.	Официант принимает заказы, кассир — оплату, кухня видит только свой экран. Вы видите всё.	يأخذ النادل الطلبات، ويستلم الكاشير الدفع، ويرى المطبخ شاشته فقط. وأنت ترى كل شيء.
+982	Opening	Öffnung	Открытие	الافتتاح
+983	Start of shift	Schichtbeginn	Начало смены	بداية المناوبة
+984	Lunch service	Mittagsservice	Обед	خدمة الغداء
+985	Before and after	Vorher und nachher	До и после	قبل وبعد
+986	From paper to screen.	Vom Papier auf den Bildschirm.	С бумаги на экран.	من الورق إلى الشاشة.
+987	Drag the line left and right.	Ziehen Sie die Linie nach links und rechts.	Двигайте линию влево и вправо.	اسحب الخط يميناً ويساراً.
+988	The same table's order, on a paper bill and on Tıkır's real screen.	Die Bestellung desselben Tisches, auf einem Papierbon und auf dem echten Tıkır-Bildschirm.	Заказ одного стола — на бумажном счёте и на настоящем экране Tıkır.	طلب الطاولة نفسها على فاتورة ورقية وعلى شاشة Tıkır الحقيقية.
+989	BILL	RECHNUNG	СЧЁТ	فاتورة
+990	Table	Tisch	Стол	الطاولة
+991	Ali	Ali	Али	علي
+992	Date	Datum	Дата	التاريخ
+993	Qty	Menge	Кол.	الكمية
+994	Item	Artikel	Наименование	الصنف
+995	Amount	Betrag	Сумма	المبلغ
+996	grilled köfte	gegr. Köfte	кёфте	كفتة مشوية
+997	soup	Suppe	суп	شوربة
+998	lentil soup	Linsensuppe	чечев. суп	شوربة عدس
+999	ayran	Ayran	айран	عيران
+1000	tea	Tee	чай	شاي
+1001	(later)	(später)	(потом)	(لاحقاً)
+1002	cover?	Gedeck?	куверт?	كوفير؟
+1003	Real Tıkır app screen: the table's order is in the basket and sent to the kitchen	Echter Tıkır-Bildschirm: die Bestellung des Tisches im Warenkorb, an die Küche gesendet	Настоящий экран Tıkır: заказ стола в корзине, отправлен на кухню	شاشة Tıkır الحقيقية: طلب الطاولة في السلة وأُرسل إلى المطبخ
+1004	Before and after comparison: paper bill vs screen	Vorher-nachher-Vergleich: Papierbon und Bildschirm	Сравнение до и после: бумажный счёт и экран	مقارنة قبل وبعد: فاتورة ورقية مقابل الشاشة
+1005	Paper bill	Papierbon	Бумажный счёт	فاتورة ورقية
+1006	On paper	Auf Papier	На бумаге	على الورق
+1007	The order is carried to the kitchen in handwriting.	Die Bestellung wird handschriftlich in die Küche getragen.	Заказ относят на кухню написанным от руки.	يُنقل الطلب إلى المطبخ بخط اليد.
+1008	The bill is added up by hand.	Die Rechnung wird von Hand addiert.	Счёт считают вручную.	يُجمع الحساب يدوياً.
+1009	At the end of the day you guess what you sold.	Am Abend schätzen Sie, was Sie verkauft haben.	В конце дня вы гадаете, что продали.	في نهاية اليوم تخمّن ما بعته.
+1010	The order goes from the phone to the kitchen display.	Die Bestellung geht vom Handy auf den Küchenbildschirm.	Заказ с телефона попадает на кухонный экран.	ينتقل الطلب من الهاتف إلى شاشة المطبخ.
+1011	The bill adds itself up and can be split if needed.	Die Rechnung summiert sich selbst und lässt sich teilen.	Счёт считается сам и при желании делится.	يُجمع الحساب تلقائياً ويمكن تقسيمه عند الحاجة.
+1012	The end-of-day summary is ready.	Die Tagesübersicht ist fertig.	Итоги дня готовы.	ملخص نهاية اليوم جاهز.
+1013	How you get started	So starten Sie	Как начать	كيف تبدأ
+1014	Starting is easy	Der Start ist einfach	Начать легко	البداية سهلة
+1015	Ready to sell in four steps.	In vier Schritten verkaufsbereit.	Готово к продажам за четыре шага.	جاهز للبيع في أربع خطوات.
+1016	No installation.	Keine Installation.	Без установки.	دون تثبيت.
+1017	The software opens in the browser; the same account on computer, tablet and phone.	Das Programm öffnet sich im Browser; dasselbe Konto auf Computer, Tablet und Handy.	Программа открывается в браузере; один аккаунт на компьютере, планшете и телефоне.	يُفتح البرنامج في المتصفح؛ الحساب نفسه على الكمبيوتر والجهاز اللوحي والهاتف.
+1018	Open your account	Konto eröffnen	Откройте аккаунт	افتح حسابك
+1019	Write to us and we'll open your account together. No download needed.	Schreiben Sie uns, wir eröffnen Ihr Konto gemeinsam. Kein Download nötig.	Напишите нам, и мы вместе откроем аккаунт. Ничего скачивать не нужно.	راسلنا ونفتح حسابك معاً. لا حاجة لتنزيل البرنامج.
+1020	Pick one of 19 industries; the panel and menus are prepared for it.	Wählen Sie eine von 19 Branchen; Panel und Menüs werden passend vorbereitet.	Выберите одну из 19 отраслей; панель и меню подготовятся под неё.	اختر واحداً من 19 قطاعاً؛ فتُجهّز اللوحة والقوائم وفقه.
+1021	Move your data	Daten übernehmen	Перенесите данные	انقل بياناتك
+1022	Import the products and customers from your old program in one go with Excel.	Produkte und Kunden aus dem alten Programm per Excel in einem Schritt importieren.	Перенесите товары и клиентов из старой программы через Excel за один раз.	انقل المنتجات والعملاء من برنامجك القديم دفعة واحدة عبر Excel.
+1023	Start selling	Verkaufen	Начните продавать	ابدأ البيع
+1024	Connect your receipt and kitchen printers with the Windows printing tool and make your first sale.	Verbinden Sie Beleg- und Küchendrucker mit dem Windows-Druckwerkzeug und machen Sie den ersten Verkauf.	Подключите чековый и кухонный принтеры через утилиту печати для Windows и сделайте первую продажу.	اربط طابعة الفواتير وطابعة المطبخ بأداة الطباعة في Windows ونفّذ أول عملية بيع.
+1025	Why Tıkır	Warum Tıkır	Почему Tıkır	لماذا Tıkır
+1026	How it differs from classic POS software.	Der Unterschied zu klassischen Kassenprogrammen.	Чем отличается от классических программ.	ما يميزه عن برامج الطلبات التقليدية.
+1027	Each industry sees its own screens; no clutter of menus you don't need.	Jede Branche sieht ihre eigenen Bildschirme; kein Gewirr unnötiger Menüs.	Каждая отрасль видит свои экраны; никакой мешанины лишних меню.	يرى كل قطاع شاشاته؛ دون زحام قوائم لا تحتاجها.
+1028	You see which dishes make you money.	Sie sehen, welche Gerichte Ihnen Geld bringen.	Вы видите, какие блюда приносят деньги.	ترى أي الأطباق تربحك المال.
+1029	Busy-hour forecast	Stoßzeiten-Prognose	Прогноз часов пик	توقع ساعات الذروة
+1030	The software looks at your past sales and tells you how many waiters you need on Friday evening.	Wie viele Bedienungen Sie Freitagabend brauchen, sagt Ihnen das Programm anhand vergangener Verkäufe.	Сколько официантов нужно в пятницу вечером, программа скажет по прошлым продажам.	يخبرك البرنامج كم نادلاً تحتاج مساء الجمعة بالنظر إلى مبيعاتك السابقة.
+1031	Staff's own app	Eigene App fürs Team	Своё приложение для персонала	تطبيق خاص بالموظفين
+1032	Shift, section, leave requests and checklists on staff phones.	Schicht, Bereich, Urlaubsanträge und Checklisten auf dem Handy des Teams.	Смена, зона, отгулы и чек-листы в телефоне сотрудника.	المناوبة والقسم وطلبات الإجازة وقوائم التحقق على هاتف الموظف.
+1033	Multilingual QR menu and allergen filter	Mehrsprachiges QR-Menü und Allergenfilter	Многоязычное QR-меню и фильтр аллергенов	قائمة QR متعددة اللغات وفلتر الحساسية
+1034	5 languages for tourist areas; guests filter out "nothing with this".	5 Sprachen für Urlaubsregionen; Gäste filtern „ohne dies“.	5 языков для туристических мест; гость фильтрует «без этого».	5 لغات للمناطق السياحية؛ يصفّي الضيف «دون هذه المكونات».
+1035	Waitlist and queue page	Warteliste und Warteseite	Лист ожидания и страница очереди	قائمة الانتظار وصفحة الطابور
+1036	You handle the crowd at the door without losing customers; guests follow their place in line on their phone.	Sie bewältigen den Andrang an der Tür, ohne Kunden zu verlieren; Gäste verfolgen ihren Platz auf dem Handy.	Вы справляетесь с очередью у входа, не теряя клиентов; гость следит за очередью с телефона.	تدير الزحام عند الباب دون خسارة عملاء؛ ويتابع الضيف دوره من هاتفه.
+1037	A new source of income; redeemable at any till with a code, and in part.	Eine neue Einnahmequelle; per Code an jeder Kasse einlösbar, auch teilweise.	Новый источник дохода; по коду на любой кассе, можно частично.	مصدر دخل جديد؛ يُستخدم بالرمز في أي كاشير، وجزئياً أيضاً.
+1038	Easy switch	Einfacher Umstieg	Лёгкий переход	انتقال سهل
+1039	You move the products and customers from your old program, with tab balances, in one go with Excel.	Produkte und Kunden aus dem alten Programm samt offenen Salden übernehmen Sie per Excel in einem Schritt.	Товары и клиентов из старой программы вместе с долгами вы переносите через Excel за один раз.	تنقل المنتجات والعملاء من برنامجك القديم مع أرصدة الديون دفعة واحدة عبر Excel.
+1040	Opens in the browser; the same account on every device.	Öffnet sich im Browser; dasselbe Konto auf jedem Gerät.	Открывается в браузере; один аккаунт на любом устройстве.	يُفتح في المتصفح؛ الحساب نفسه على كل جهاز.
+1041	Which devices it works with	Mit welchen Geräten es läuft	С какими устройствами работает	ما الأجهزة التي يعمل معها
+1042	Start with the devices you have.	Starten Sie mit den Geräten, die Sie haben.	Начните с тех устройств, что уже есть.	ابدأ بالأجهزة التي لديك.
+1043	The software runs in the browser; no extra till hardware is required. If you use printers, a small printing tool is installed on a Windows computer.	Das Programm läuft im Browser, zusätzliche Kassenhardware ist nicht nötig. Für Drucker wird auf einem Windows-PC ein kleines Druckwerkzeug installiert.	Программа работает в браузере, отдельный кассовый аппарат не обязателен. Для принтеров на компьютер с Windows ставится небольшая утилита печати.	يعمل البرنامج في المتصفح، ولا يلزم جهاز كاشير إضافي. إن استخدمت طابعات تُثبَّت أداة طباعة صغيرة على كمبيوتر بنظام Windows.
+1044	An up-to-date browser is enough. You sign in with the same account at the till, on a tablet or on a phone.	Ein aktueller Browser genügt. Mit demselben Konto melden Sie sich an der Kasse, am Tablet oder am Handy an.	Достаточно современного браузера. С тем же аккаунтом вы входите с кассы, планшета или телефона.	يكفي متصفح حديث. تدخل بالحساب نفسه من الكاشير أو الجهاز اللوحي أو الهاتف.
+1045	Receipt and kitchen printers	Beleg- und Küchendrucker	Чековый и кухонный принтеры	طابعة الفواتير وطابعة المطبخ
+1046	Receipts and kitchen tickets print directly through the Windows printing tool.	Belege und Küchenbons werden über das Windows-Druckwerkzeug direkt gedruckt.	Чеки и кухонные заказы печатаются напрямую через утилиту для Windows.	تُطبع الفواتير وتذاكر المطبخ مباشرة عبر أداة الطباعة في Windows.
+1047	Fast barcode sales, weighed products and devices with IMEI. You also print barcode labels for your products.	Schneller Verkauf per Barcode, Waagenartikel und Geräte mit IMEI. Barcode-Etiketten für Ihre Produkte drucken Sie auch.	Быстрая продажа по штрихкоду, весовой товар и устройства с IMEI. Можно печатать и этикетки со штрихкодом.	بيع سريع بالباركود، ومنتجات موزونة، وأجهزة بـ IMEI. وتطبع أيضاً ملصقات الباركود لمنتجاتك.
+1048	Customer display	Kundendisplay	Экран покупателя	شاشة العميل
+1049	On a second screen at the till, customers see their basket and the total.	Auf einem zweiten Bildschirm an der Kasse sieht der Kunde Warenkorb und Betrag.	На втором экране у кассы покупатель видит корзину и сумму.	يرى العميل سلته والمبلغ على شاشة ثانية عند الكاشير.
+1050	Waiter's phone	Handy der Bedienung	Телефон официанта	هاتف النادل
+1051	Waiters take orders on their own phone and see only the tables in their section.	Die Bedienung nimmt Bestellungen auf dem eigenen Handy auf und sieht nur die Tische ihres Bereichs.	Официант принимает заказы со своего телефона и видит только столы своей зоны.	يأخذ النادل الطلبات من هاتفه ويرى طاولات قسمه فقط.
+1052	Orders land on the kitchen screen and the kitchen printer instantly.	Bestellungen landen sofort auf dem Küchenbildschirm und dem Küchendrucker.	Заказы мгновенно появляются на кухонном экране и в кухонном принтере.	تصل الطلبات فوراً إلى شاشة المطبخ وطابعته.
+1053	Not sure about your printer or barcode scanner model?	Unsicher bei Ihrem Drucker- oder Scannermodell?	Не уверены насчёт модели принтера или сканера?	لست متأكداً من طراز طابعتك أو قارئ الباركود؟
+1054	Ask us	Fragen Sie uns	Спросите нас	اسألنا
+1055	and we'll look at it together.	, wir schauen gemeinsam.	, разберёмся вместе.	وسننظر فيه معاً.
+1056	Your data is yours.	Ihre Daten gehören Ihnen.	Ваши данные принадлежат вам.	بياناتك ملكك.
+1057	Stored in a secure environment	Sicher gespeichert	Хранение в защищённой среде	تخزين في بيئة آمنة
+1058	Encrypted personal data	Verschlüsselte personenbezogene Daten	Зашифрованные персональные данные	بيانات شخصية مشفرة
+1059	The software runs on secure servers and your data is stored in a secure environment. You decide who sees what.	Das Programm läuft auf sicheren Servern, Ihre Daten werden sicher gespeichert. Sie entscheiden, wer was sieht.	Программа работает на защищённых серверах, данные хранятся в защищённой среде. Вы решаете, кто что видит.	يعمل البرنامج على خوادم آمنة وتُحفظ بياناتك في بيئة آمنة. أنت تقرر من يرى ماذا.
+1060	Every action is recorded together with who did it and when.	Jede Aktion wird mit Person und Zeitpunkt protokolliert.	Каждое действие записывается: кто и когда его сделал.	تُسجَّل كل عملية مع من قام بها ومتى.
+1061	Security and data protection details	Details zu Sicherheit und Datenschutz	Подробнее о безопасности и защите данных	تفاصيل الأمان وحماية البيانات
+1062	Sample reviews	Beispielstimmen	Примеры отзывов	تقييمات نموذجية
+1063	What might businesses say?	Was könnten Betriebe sagen?	Что могли бы сказать бизнесы?	ماذا قد تقول الأعمال؟
+1064	Sample review	Beispielstimme	Пример отзыва	تقييم نموذجي
+1065	"Waiters enter orders on the phone at the table and they show up on the kitchen screen. We stopped carrying paper bills."	„Die Bedienung gibt Bestellungen am Tisch per Handy ein, sie erscheinen auf dem Küchenbildschirm. Papierbons tragen wir nicht mehr.“	«Официант вводит заказ с телефона прямо у стола, и он появляется на кухонном экране. Мы перестали носить бумажные счета».	«يدخل النادل الطلب من الهاتف عند الطاولة فيظهر على شاشة المطبخ. توقفنا عن حمل الفواتير الورقية.»
+1066	A café owner in Istanbul	Ein Café-Inhaber in Istanbul	Владелец кафе в Стамбуле	صاحب مقهى في إسطنبول
+1067	"We moved our bookings from a notebook to a calendar. Now everyone can see when each barber is free."	„Wir haben die Termine vom Heft in den Kalender gebracht. Jetzt sieht jeder, wann welcher Mitarbeiter frei ist.“	«Мы перенесли запись из тетради в календарь. Теперь все видят, когда какой мастер свободен».	«نقلنا المواعيد من الدفتر إلى التقويم. صار الجميع يرى متى يكون كل حلاق متاحاً.»
+1068	A barber shop owner in Izmir	Ein Barbershop-Inhaber in Izmir	Владелец барбершопа в Измире	صاحب صالون حلاقة في إزمير
+1069	"We sell by barcode, and we imported the balances from our tab book into the software with Excel."	„Wir verkaufen per Barcode und haben die Salden aus dem Anschreibeheft per Excel ins Programm übernommen.“	«Продаём по штрихкоду, а остатки из тетради долгов перенесли в программу через Excel».	«نبيع بالباركود، ونقلنا أرصدة دفتر الديون إلى البرنامج عبر Excel.»
+1070	A neighbourhood grocer in Ankara	Ein Nachbarschaftsmarkt in Ankara	Владелец магазина у дома в Анкаре	صاحب بقالة حي في أنقرة
+1071	These are not real customer reviews; they are examples. They will be replaced when real reviews come in.	Dies sind keine echten Kundenstimmen, sondern Beispiele. Sie werden ersetzt, sobald echte Stimmen vorliegen.	Это не настоящие отзывы клиентов, а примеры. Их заменят, когда появятся реальные отзывы.	هذه ليست تقييمات حقيقية بل أمثلة، وستُستبدل عند وصول تقييمات حقيقية.
+1072	Packages	Pakete	Пакеты	الباقات
+1073	Pick the package that fits your business.	Wählen Sie das passende Paket.	Выберите пакет под свой бизнес.	اختر الباقة التي تناسب عملك.
+1074	Based on your number of branches and staff.	Je nach Anzahl der Filialen und Mitarbeiter.	По числу филиалов и сотрудников.	حسب عدد الفروع والموظفين.
+1075	Let us show you the software first, then decide.	Erst zeigen wir Ihnen das Programm, dann entscheiden Sie.	Сначала покажем программу, потом решайте.	دعنا نعرض لك البرنامج أولاً، ثم قرر.
+1076	Opens in the browser, the same account on every device.	Öffnet sich im Browser, ein Konto auf jedem Gerät.	Открывается в браузере, один аккаунт на любом устройстве.	يُفتح في المتصفح، والحساب نفسه على كل جهاز.
+1077	Your products and customers move over in one go with Excel.	Produkte und Kunden werden per Excel in einem Schritt übernommen.	Товары и клиенты переносятся через Excel за один раз.	تُنقل منتجاتك وعملاؤك دفعة واحدة عبر Excel.
+1078	Let us show you the software set up for your business, then decide.	Wir zeigen Ihnen das Programm passend zu Ihrem Betrieb, dann entscheiden Sie.	Покажем программу под ваш бизнес, потом решайте.	دعنا نعرض لك البرنامج حسب عملك، ثم قرر.
+1079	No commitment	Keine Bindung	Без обязательств	دون التزام
+1080	You can end your subscription at the end of the period.	Sie können Ihr Abo zum Ende des Zeitraums beenden.	Подписку можно прекратить в конце периода.	يمكنك إنهاء اشتراكك في نهاية الفترة.
+1081	Less waste, faster service.	Weniger Verlust, schnellerer Service.	Меньше потерь, быстрее обслуживание.	خسارة أقل وخدمة أسرع.
+1082	10 points to check when choosing POS software for a restaurant or café: setup, devices, waiter app, kitchen display, QR menu, printers, data migration and security.	10 Punkte bei der Wahl eines Kassenprogramms für Restaurant und Café: Einrichtung, Geräte, Bedienungs-App, Küchenbildschirm, QR-Menü, Drucker, Datenübernahme und Sicherheit.	10 пунктов при выборе программы для ресторана или кафе: запуск, устройства, приложение официанта, кухонный экран, QR-меню, принтеры, перенос данных и безопасность.	10 نقاط عند اختيار برنامج طلبات للمطعم أو المقهى: الإعداد، الأجهزة، تطبيق النادل، شاشة المطبخ، قائمة QR، الطابعة، نقل البيانات والأمان.
+1083	How to build a QR menu, and why allergen info matters	Wie erstellt man ein QR-Menü, und warum sind Allergenangaben wichtig?	Как сделать QR-меню и почему важна информация об аллергенах	كيف تُعد قائمة QR، ولماذا معلومات الحساسية مهمة؟
+1084	Build your QR menu step by step: item descriptions, photos, a multilingual menu, 14 allergen labels, table codes and ordering from the table. Common mistakes too.	QR-Menü Schritt für Schritt: Produktbeschreibung, Fotos, mehrsprachige Karte, 14 Allergenlabels, Tischcodes und Bestellung vom Tisch. Dazu häufige Fehler.	QR-меню шаг за шагом: описания, фото, многоязычное меню, 14 меток аллергенов, коды столов и заказ со стола. И частые ошибки.	أعدّ قائمة QR خطوة بخطوة: وصف المنتج، الصور، قائمة متعددة اللغات، 14 وسماً للحساسية، رموز الطاولات والطلب من الطاولة. والأخطاء الشائعة أيضاً.
+1085	6 min read	6 Min. Lesezeit	6 мин чтения	قراءة 6 دقائق
+1086	What is menu engineering, and how do you tell which dish makes money?	Was ist Menü-Engineering, und wie erkennt man, welches Gericht sich lohnt?	Что такое меню-инжиниринг и как понять, какое блюдо приносит прибыль?	ما هندسة القائمة، وكيف تعرف أي طبق يربح؟
+1087	Menu engineering sorts each item by units sold and profit contribution into Stars, Plowhorses, Puzzles and Dogs. The calculation steps, an example, and what to do with each group.	Menü-Engineering teilt jedes Produkt nach Verkaufsmenge und Deckungsbeitrag in Star, Arbeitspferd, Rätsel und Schwach ein. Rechenschritte, Beispiel und was mit jeder Gruppe zu tun ist.	Меню-инжиниринг делит блюда по продажам и вкладу в прибыль на «звёзд», «рабочих лошадок», «загадки» и «слабые». Шаги расчёта, пример и что делать с каждой группой.	تقسم هندسة القائمة كل صنف حسب الكمية المباعة ومساهمة الربح إلى نجم وحصان عامل ولغز وضعيف. خطوات الحساب ومثال وما يُفعل بكل مجموعة.
+1088	All articles	Alle Beiträge	Все статьи	كل المقالات
+1089	Frequently asked questions.	Häufige Fragen.	Частые вопросы.	الأسئلة الشائعة.
+1090	Search the questions	Fragen durchsuchen	Поиск по вопросам	ابحث في الأسئلة
+1091	Search the questions: printer, branch, QR menu…	Fragen durchsuchen: Drucker, Filiale, QR-Menü…	Поиск по вопросам: принтер, филиал, QR-меню…	ابحث في الأسئلة: طابعة، فرع، قائمة QR…
+1092	Question groups	Fragengruppen	Группы вопросов	مجموعات الأسئلة
+1093	All	Alle	Все	الكل
+1094	Getting started	Erste Schritte	Начало работы	البداية
+1095	Devices and hardware	Geräte und Hardware	Устройства и оборудование	الأجهزة والعتاد
+1096	Pricing and security	Preise und Sicherheit	Цены и безопасность	الأسعار والأمان
+1097	There are panels for 19 industries, led by restaurants, cafés, grocery stores, barbers and car washes. Each industry sees its own screens. They're all on the	Es gibt Panels für 19 Branchen, allen voran Restaurant, Café, Markt, Friseur und Autowäsche. Jede Branche sieht ihre eigenen Bildschirme. Alle finden Sie auf der Seite	Есть панели для 19 отраслей — прежде всего ресторанов, кафе, магазинов, барбершопов и автомоек. Каждая отрасль видит свои экраны. Все они — на странице	توجد لوحات لـ 19 قطاعاً، في مقدمتها المطاعم والمقاهي والبقالات والحلاقة ومغاسل السيارات. يرى كل قطاع شاشاته. وكلها في صفحة
+1098	page.	.	.	.
+1099	Receipts and kitchen tickets print directly through the Windows printing tool. About your printer model you can	Belege und Küchenbons werden über das Windows-Druckwerkzeug direkt gedruckt. Zu Ihrem Druckermodell können Sie uns	Чеки и кухонные заказы печатаются напрямую через утилиту для Windows. Про вашу модель принтера можно	تُطبع الفواتير وتذاكر المطبخ مباشرة عبر أداة الطباعة في Windows. وعن طراز طابعتك يمكنك
+1100	ask us	fragen	спросить нас	سؤالنا
+1101	What happens if the internet goes down?	Was passiert, wenn das Internet ausfällt?	Что будет, если пропадёт интернет?	ماذا يحدث إذا انقطع الإنترنت؟
+1102	The software is cloud-based and works over an internet connection. As a precaution, we recommend using your phone's mobile data or a second line as a backup connection. Because your records are stored on the server, you carry on where you left off once the connection is back.	Das Programm ist cloudbasiert und braucht eine Internetverbindung. Für Ausfälle empfehlen wir die mobilen Daten Ihres Handys oder eine zweite Leitung als Reserve. Da Ihre Daten auf dem Server liegen, machen Sie nach der Rückkehr der Verbindung dort weiter, wo Sie aufgehört haben.	Программа облачная и работает через интернет. На случай сбоя советуем держать запасное подключение — мобильный интернет телефона или вторую линию. Записи хранятся на сервере, поэтому после восстановления связи вы продолжите с того же места.	البرنامج سحابي ويعمل عبر الاتصال بالإنترنت. ننصح باستخدام بيانات الهاتف أو خط ثانٍ كاتصال احتياطي عند الانقطاع. ولأن سجلاتك محفوظة على الخادم، تكمل من حيث توقفت عند عودة الاتصال.
+1103	Yes. Everyone signs in from their own phone with their own permissions. Waiters take orders on the phone; staff see their shift, section and daily target on the "My day" screen and can request leave and shift swaps.	Ja. Jeder meldet sich mit eigenem Handy und eigenen Rechten an. Die Bedienung nimmt Bestellungen per Handy auf; das Team sieht Schicht, Bereich und Tagesziel im Bildschirm „Mein Tag“ und kann Urlaub und Schichttausch beantragen.	Да. Каждый входит со своего телефона со своими правами. Официант принимает заказы с телефона; сотрудник видит смену, зону и цель на день на экране «Мой день» и может запросить отгул или обмен сменой.	نعم. يدخل كل شخص من هاتفه بصلاحياته. يأخذ النادل الطلبات من الهاتف، ويرى الموظف مناوبته وقسمه وهدفه اليومي في شاشة «يومي» ويمكنه طلب إجازة أو تبديل مناوبة.
+1104	I have more than one branch. Can I use it?	Ich habe mehrere Filialen. Kann ich es nutzen?	У меня несколько филиалов. Подойдёт?	لدي أكثر من فرع، هل يمكنني استخدامه؟
+1105	Yes. You manage your branches from one account, set permissions per branch and compare branches. The Starter and Business packages are for one branch; businesses with more than one branch use the Chain package.	Ja. Sie verwalten Filialen in einem Konto, vergeben Rechte pro Filiale und vergleichen sie. Start und Business gelten für eine Filiale; Betriebe mit mehreren Filialen nutzen das Paket Kette.	Да. Вы управляете филиалами из одного аккаунта, задаёте права по филиалам и сравниваете их. Пакеты «Старт» и «Бизнес» — для одного филиала; для нескольких — пакет «Сеть».	نعم. تدير فروعك من حساب واحد وتمنح صلاحيات لكل فرع وتقارن بينها. باقتا البداية والأعمال لفرع واحد، والأعمال متعددة الفروع تستخدم باقة السلسلة.
+1106	There is an integration framework for this. For orders to come in, your business needs a partner account on each platform. For details you can	Dafür gibt es eine Integrationsgrundlage. Damit Bestellungen ankommen, braucht Ihr Betrieb auf jeder Plattform ein Partnerkonto. Für Details können Sie uns	Для этого есть основа для интеграции. Чтобы заказы поступали, нужен партнёрский аккаунт на каждой платформе. За подробностями можно	توجد بنية للتكامل لهذا الغرض. لكي تصل الطلبات يجب أن يكون لعملك حساب شريك في كل منصة. وللتفاصيل يمكنك
+1107	write to us	schreiben	написать нам	مراسلتنا
+1108	Each business's data is kept separate, personal data is stored encrypted, and every action is logged with who did it. Details	Die Daten jedes Betriebs werden getrennt gehalten, personenbezogene Daten verschlüsselt gespeichert und jede Aktion mit Person protokolliert. Details	Данные каждого бизнеса хранятся отдельно, персональные данные зашифрованы, каждое действие записывается вместе с исполнителем. Подробнее	تُحفظ بيانات كل عمل منفصلة، والبيانات الشخصية مشفرة، وكل عملية مسجلة مع من قام بها. التفاصيل
+1109	Which country is my data stored in?	In welchem Land werden meine Daten gespeichert?	В какой стране хранятся мои данные?	في أي بلد تُحفظ بياناتي؟
+1110	Details	Details	Подробнее	التفاصيل
+1111	How do I cancel my subscription?	Wie kündige ich mein Abo?	Как отменить подписку?	كيف ألغي اشتراكي؟
+1112	There is no commitment; just write to us and your subscription ends at the end of the period. The terms will be on the	Es gibt keine Bindung; schreiben Sie uns, und Ihr Abo endet zum Ende des Zeitraums. Die Bedingungen stehen auf der Seite	Обязательств нет: напишите нам, и подписка закончится в конце периода. Условия будут размещены на странице	لا يوجد التزام؛ يكفي أن تراسلنا وينتهي اشتراكك في نهاية الفترة. ستكون الشروط في صفحة
+1113	page.	.	.	.
+1114	We found no questions matching this search.	Keine passende Frage gefunden.	По этому запросу вопросов не найдено.	لم نجد أسئلة مطابقة لهذا البحث.
+1115	and we'll answer.	, wir antworten.	, и мы ответим.	وسنجيب.
+1116	Have a question we haven't answered?	Ihre Frage ist nicht dabei?	Не нашли ответ на свой вопрос?	لديك سؤال لم تجد جوابه؟
+1117	Homegrown software	Software aus der Türkei	Отечественная разработка	برنامج محلي الصنع
+1118	Let your business run like clockwork.	Damit Ihr Betrieb läuft wie ein Uhrwerk.	Пусть ваш бизнес работает как часы.	ليعمل عملك كالساعة.
+1119	Tıkır is business software developed in Türkiye by SC Mobile Studio. The name comes from the Turkish saying “tıkır tıkır işliyor”, meaning “running like clockwork”: so the till, kitchen, tables and stock run smoothly. It's designed around the daily work of restaurants, cafés, grocery stores and barbers.	Tıkır ist eine Betriebssoftware, die SC Mobile Studio in der Türkei entwickelt. Der Name kommt vom türkischen „tıkır tıkır işliyor“ – „läuft wie ein Uhrwerk“: Kasse, Küche, Tische und Lager sollen reibungslos laufen. Gestaltet für den Alltag von Restaurants, Cafés, Märkten und Friseuren.	Tıkır — программа для бизнеса, которую разрабатывает в Турции SC Mobile Studio. Название происходит от турецкого выражения «tıkır tıkır işliyor» — «работает как часы»: чтобы касса, кухня, столы и склад работали без сбоев. Она создана под повседневную работу ресторанов, кафе, магазинов и барбершопов.	Tıkır برنامج أعمال تطوّره SC Mobile Studio في تركيا. اسمه مأخوذ من العبارة التركية «tıkır tıkır işliyor» أي «يعمل كالساعة»: ليعمل الكاشير والمطبخ والطاولات والمخزون دون تعثر. صُمّم وفق العمل اليومي للمطاعم والمقاهي والبقالات والحلاقين.
+1120	Developed in Türkiye	Entwickelt in der Türkei	Разработано в Турции	طُوّر في تركيا
+1121	Turkish interface, Turkish lira	Türkische Oberfläche, Türkische Lira	Интерфейс на турецком, турецкая лира	واجهة تركية، الليرة التركية
+1122	Your suggestions reach the development team	Ihre Vorschläge erreichen das Entwicklerteam	Ваши предложения доходят до разработчиков	تصل اقتراحاتك إلى فريق التطوير
+1123	See the latest updates	Neuigkeiten ansehen	Смотреть новое	شاهد آخر التحديثات
+1124	Don't take our word for it; use it yourself.	Nicht erzählen – selbst ausprobieren.	Не будем рассказывать — попробуйте сами.	لن نشرح، استخدمه بنفسك.
+1125	Open a sample restaurant, grocery, kiosk or hair salon account without signing up; make sales, open tables, check reports.	Öffnen Sie ohne Anmeldung ein Beispielkonto für Restaurant, Markt, Kiosk oder Friseur; verkaufen, Tische öffnen, Berichte ansehen.	Без регистрации откройте пример аккаунта ресторана, магазина, киоска или парикмахерской; продавайте, открывайте столы, смотрите отчёты.	افتح دون تسجيل حساباً تجريبياً لمطعم أو بقالة أو كشك أو صالون؛ بِع وافتح طاولات وراجع التقارير.
+1126	Open the live demo	Live-Demo öffnen	Открыть живое демо	افتح العرض المباشر
+1127	No sign-up · works on a phone too	Ohne Anmeldung · läuft auch auf dem Handy	Без регистрации · работает и на телефоне	دون تسجيل · يعمل على الهاتف أيضاً
+1128	A plan for you	Ihr persönlicher Plan	План для вас	خطة خاصة بك
+1129	Is the software enough for your business?	Reicht das Programm für Ihren Betrieb?	Подходит ли программа вашему бизнесу?	هل يكفي البرنامج لعملك؟
+1130	Pick your needs in six short steps. See instantly what's in the software and what isn't; get a suitable package and a first-week plan.	Wählen Sie Ihren Bedarf in sechs kurzen Schritten. Sehen Sie sofort, was im Programm ist und was nicht; erhalten Sie ein passendes Paket und einen Plan für die erste Woche.	Выберите потребности за шесть коротких шагов. Сразу видно, что в программе есть, а чего нет; получите подходящий пакет и план на первую неделю.	اختر احتياجاتك في ست خطوات قصيرة. اعرف فوراً ما في البرنامج وما ليس فيه، واحصل على الباقة المناسبة وخطة الأسبوع الأول.
+1131	Start the needs check	Bedarfsanalyse starten	Начать подбор	ابدأ تحليل الاحتياجات
+1132	About 3 minutes · Nobody sees it until you send it	Etwa 3 Minuten · Niemand sieht es vor dem Senden	Около 3 минут · Никто не увидит без отправки	نحو 3 دقائق · لا أحد يراها قبل الإرسال
+1133	Café POS Software and QR Menu | Tıkır	Café-Kassenprogramm und QR-Menü | Tıkır	Программа для кафе и QR-меню | Tıkır	برنامج طلبات للمقاهي وقائمة QR | Tıkır
+1134	POS and quick-sale software for cafés: fast counter sales, QR ordering from the table, a menu in 5 languages, recipe-based stock, loyalty points and gift cards.	Kassen- und Schnellverkaufsprogramm für Cafés: schneller Thekenverkauf, QR-Bestellung am Tisch, Menü in 5 Sprachen, Bestand über Rezepturen, Treuepunkte und Geschenkkarten.	Программа для кафе: быстрая продажа у стойки, QR-заказ со стола, меню на 5 языках, склад по рецептам, бонусные баллы и подарочные карты.	برنامج طلبات وبيع سريع للمقاهي: بيع سريع عند الكاونتر، طلب QR من الطاولة، قائمة بخمس لغات، مخزون بالوصفات، نقاط ولاء وبطاقات هدايا.
+1135	Can counter sales and table service be used together?	Lassen sich Thekenverkauf und Tischservice zusammen nutzen?	Можно ли совмещать продажу у стойки и обслуживание столов?	هل يمكن استخدام البيع عند الكاونتر وخدمة الطاولات معاً؟
+1136	Yes. The quick-sale screen and the floor plan are in the same software; you use both on the same day.	Ja. Schnellverkauf und Tischplan sind im selben Programm; Sie nutzen beides am selben Tag.	Да. Экран быстрой продажи и план зала — в одной программе; вы пользуетесь обоими в один день.	نعم. شاشة البيع السريع ومخطط الطاولات في البرنامج نفسه، وتستخدمهما في اليوم نفسه.
+1137	Turkish, English, German, Russian and Arabic. The menu has 14 allergen and diet labels.	Türkisch, Englisch, Deutsch, Russisch und Arabisch. Das Menü hat 14 Allergen- und Ernährungslabels.	Турецкий, английский, немецкий, русский и арабский. В меню 14 меток аллергенов и диет.	التركية والإنجليزية والألمانية والروسية والعربية. في القائمة 14 وسماً للحساسية والحمية.
+1138	How does recipe-based stock deduction work?	Wie funktioniert die Abbuchung über Rezepturen?	Как работает списание по рецептам?	كيف يعمل خصم المخزون بالوصفات؟
+1139	You set a recipe for a product; with each sale the ingredients in the recipe come off stock and the product's cost is calculated.	Sie hinterlegen eine Rezeptur; bei jedem Verkauf werden die Zutaten abgebucht und die Kosten des Produkts berechnet.	Вы задаёте рецепт товара; при каждой продаже сырьё из рецепта списывается со склада, а себестоимость рассчитывается.	تحدد وصفة للمنتج، ومع كل بيع تنقص مكوناتها من المخزون وتُحسب تكلفة المنتج.
+1140	Is there a loyalty card?	Gibt es eine Treuekarte?	Есть ли карта лояльности?	هل توجد بطاقة ولاء؟
+1141	You set up loyalty points and promotions; gift cards are sold too and can be used in part.	Treuepunkte und Aktionen werden angelegt; außerdem werden Geschenkkarten verkauft, die sich teilweise einlösen lassen.	Настраиваются бонусные баллы и акции; также продаются подарочные карты, которые можно использовать частично.	تُعرّف نقاط الولاء والعروض، وتُباع أيضاً بطاقات هدايا يمكن استخدامها جزئياً.
+1142	No. The software opens in the browser. If you use a receipt printer, a small printing tool is installed on a Windows computer.	Nein. Das Programm öffnet sich im Browser. Für einen Belegdrucker wird auf einem Windows-PC ein kleines Druckwerkzeug installiert.	Нет. Программа открывается в браузере. Для чекового принтера на компьютер с Windows ставится небольшая утилита печати.	لا. يُفتح البرنامج في المتصفح. وإن استخدمت طابعة فواتير تُثبَّت أداة طباعة صغيرة على كمبيوتر بنظام Windows.
+1143	/ Café	/ Café	/ Кафе	/ المقاهي
+1144	POS and QR menu software for cafés	Kassen- und QR-Menü-Programm für Cafés	Программа для кафе с QR-меню	برنامج طلبات وقائمة QR للمقاهي
+1145	A coffee queue at the counter in the morning, full tables in the afternoon. Foreign guests can't read the menu, the waiter can't keep up with the tables, and at month end you don't know which drink really made money.	Morgens Kaffeeschlange an der Theke, nachmittags volle Tische. Ausländische Gäste verstehen die Karte nicht, die Bedienung kommt nicht hinterher, und am Monatsende wissen Sie nicht, welches Getränk sich wirklich lohnt.	Утром очередь за кофе у стойки, днём все столы заняты. Иностранный гость не понимает меню, официант не успевает, а в конце месяца вы не знаете, какой напиток действительно приносит прибыль.	طابور القهوة صباحاً عند الكاونتر، وطاولات ممتلئة بعد الظهر. الضيف الأجنبي لا يفهم القائمة، والنادل لا يلحق بالطاولات، وفي نهاية الشهر لا تعرف أي مشروب ربح فعلاً.
+1146	Tıkır · Quick sale	Tıkır · Schnellverkauf	Tıkır · Быстрая продажа	Tıkır · بيع سريع
+1147	Quick sale screen	Schnellverkauf	Экран быстрой продажи	شاشة البيع السريع
+1148	The queue at the counter gets shorter. Guests at tables order in their own language. Every latte takes the milk in its recipe off stock by itself.	Die Schlange an der Theke wird kürzer. Gäste am Tisch bestellen in ihrer Sprache. Jeder Latte bucht die Milch aus der Rezeptur selbst ab.	Очередь у стойки короче. Гости за столом заказывают на своём языке. Каждый латте сам списывает молоко по рецепту.	يقصر الطابور عند الكاونتر. ويطلب الضيف على الطاولة بلغته. وكل لاتيه يخصم الحليب من وصفته تلقائياً.
+1149	What's there for cafés?	Was bietet Tıkır Cafés?	Что есть для кафе?	ماذا يقدم Tıkır للمقاهي؟

@@ -1,0 +1,224 @@
+259	Version v2.05	Version v2.05	Версия v2.05	الإصدار v2.05
+260	Your business's QR codes on the receipt	QR-Codes Ihres Betriebs auf dem Beleg	QR-коды вашего бизнеса на чеке	رموز QR الخاصة بعملك على الفاتورة
+261	2 custom QR codes for the menu, Google reviews or a promotion	2 eigene QR-Codes für Menü, Google-Bewertungen oder eine Aktion	2 своих QR-кода для меню, отзывов Google или акции	رمزا QR مخصصان للقائمة أو تقييمات Google أو عرض ترويجي
+262	Instagram QR and social media accounts	Instagram-QR und Social-Media-Konten	QR для Instagram и аккаунты в соцсетях	رمز QR لإنستغرام وحسابات التواصل الاجتماعي
+263	See live how it will look on the receipt	Live sehen, wie es auf dem Beleg aussieht	Смотрите вживую, как это будет на чеке	شاهد مباشرة كيف ستظهر على الفاتورة
+264	Shelf label and the “label not printed” warning: enlarge	Regaletikett und Hinweis „Etikett nicht gedruckt“: vergrößern	Ценник и предупреждение «ценник не напечатан»: увеличить	ملصق الرف وتنبيه «لم يُطبع الملصق»: تكبير
+265	Shelf label and the “label not printed” warning (Tıkır, sample data)	Regaletikett und Hinweis „Etikett nicht gedruckt“ (Tıkır, Beispieldaten)	Ценник и предупреждение «ценник не напечатан» (Tıkır, примеры данных)	ملصق الرف وتنبيه «لم يُطبع الملصق» (Tıkır، بيانات تجريبية)
+266	Shelf label and the “label not printed” warning	Regaletikett und Hinweis „Etikett nicht gedruckt“	Ценник и предупреждение «ценник не напечатан»	ملصق الرف وتنبيه «لم يُطبع الملصق»
+267	Products whose price changed drop into a list	Produkte mit geändertem Preis landen in einer Liste	Товары с изменённой ценой попадают в список	تظهر المنتجات التي تغير سعرها في قائمة
+268	Shelf labels with EAN-13 / Code128 barcodes, 24 per A4 sheet	Regaletiketten mit EAN-13/Code128-Barcode, 24 pro A4-Blatt	Ценники со штрихкодом EAN-13 / Code128, 24 на листе A4	ملصقات رف بباركود EAN-13 / Code128، ‏24 في ورقة A4
+269	Unit price (kg / L) on the label	Grundpreis (kg/L) auf dem Etikett	Цена за единицу (кг / л) на ценнике	سعر الوحدة (كغ / لتر) على الملصق
+270	Kitchen display: enlarge	Küchenbildschirm: vergrößern	Кухонный экран: увеличить	شاشة المطبخ: تكبير
+271	Kitchen display (Tıkır, sample data)	Küchenbildschirm (Tıkır, Beispieldaten)	Кухонный экран (Tıkır, примеры данных)	شاشة المطبخ (Tıkır، بيانات تجريبية)
+272	Version v1.77	Version v1.77	Версия v1.77	الإصدار v1.77
+273	Kitchen display	Küchenbildschirm	Кухонный экран	شاشة المطبخ
+274	Waiting, Preparing, Ready columns	Spalten Wartet, In Zubereitung, Fertig	Колонки «Ждёт», «Готовится», «Готово»	أعمدة بانتظار، قيد التحضير، جاهز
+275	Table name at the top of the card	Tischname oben auf der Karte	Название стола вверху карточки	اسم الطاولة في أعلى البطاقة
+276	Delay threshold can be set	Verspätungsgrenze einstellbar	Порог задержки настраивается	يمكن ضبط حد التأخير
+277	Oven board: enlarge	Ofentafel: vergrößern	Табло печи: увеличить	لوحة الفرن: تكبير
+278	Oven board (Tıkır, sample data)	Ofentafel (Tıkır, Beispieldaten)	Табло печи (Tıkır, примеры данных)	لوحة الفرن (Tıkır، بيانات تجريبية)
+279	Oven board	Ofentafel	Табло печи	لوحة الفرن
+280	Waiting → In the oven → Out	Wartet → Im Ofen → Fertig	Ждёт → В печи → Готово	بانتظار ← في الفرن ← خرج
+281	Time in the oven is counted live	Die Backzeit läuft live mit	Время в печи считается вживую	يُحتسب وقت المنتج في الفرن مباشرة
+282	Only oven categories show up	Nur Ofen-Kategorien erscheinen	Попадают только категории для печи	تظهر فئات الفرن فقط
+283	Timed table: billiards, PlayStation: enlarge	Tisch nach Zeit: Billard, PlayStation: vergrößern	Почасовой стол: бильярд, PlayStation: увеличить	طاولة بالوقت: بلياردو، بلايستيشن: تكبير
+284	Timed table: billiards, PlayStation (Tıkır, sample data)	Tisch nach Zeit: Billard, PlayStation (Tıkır, Beispieldaten)	Почасовой стол: бильярд, PlayStation (Tıkır, примеры данных)	طاولة بالوقت: بلياردو، بلايستيشن (Tıkır، بيانات تجريبية)
+285	Version v1.76	Version v1.76	Версия v1.76	الإصدار v1.76
+286	Timed table: billiards, PlayStation	Tisch nach Zeit: Billard, PlayStation	Почасовой стол: бильярд, PlayStation	طاولة بالوقت: بلياردو، بلايستيشن
+287	The timer starts when the table opens and can be paused	Der Zähler startet beim Öffnen des Tisches und lässt sich anhalten	Таймер запускается при открытии стола, его можно остановить	يبدأ العداد عند فتح الطاولة ويمكن إيقافه
+288	Hourly rate, minimum time, live estimate	Stundenpreis, Mindestzeit, Live-Schätzung	Почасовая цена, минимальное время, оценка вживую	سعر الساعة، الحد الأدنى للمدة، تقدير مباشر
+289	At payment the time charge is added to the bill	Beim Bezahlen kommt die Zeitgebühr auf die Rechnung	При оплате плата за время добавляется в счёт	عند الدفع تُضاف أجرة الوقت إلى الفاتورة
+290	Self-service kiosk: enlarge	Selbstbedienungskiosk: vergrößern	Киоск самообслуживания: увеличить	كشك الخدمة الذاتية: تكبير
+291	Self-service kiosk (Tıkır, sample data)	Selbstbedienungskiosk (Tıkır, Beispieldaten)	Киоск самообслуживания (Tıkır, примеры данных)	كشك الخدمة الذاتية (Tıkır، بيانات تجريبية)
+292	Version v1.94	Version v1.94	Версия v1.94	الإصدار v1.94
+293	Self-service kiosk	Selbstbedienungskiosk	Киоск самообслуживания	كشك الخدمة الذاتية
+294	Customers place their own order	Kunden bestellen selbst	Клиент сам оформляет заказ	يطلب العميل بنفسه
+295	Payment is taken at the till	Bezahlt wird an der Kasse	Оплата принимается на кассе	يُدفع عند الكاشير
+296	The order waits at the till under its number	Die Bestellung wartet mit ihrer Nummer an der Kasse	Заказ ждёт на кассе под своим номером	ينتظر الطلب عند الكاشير برقمه
+297	Menu engineering: enlarge	Menü-Engineering: vergrößern	Меню-инжиниринг: увеличить	هندسة القائمة: تكبير
+298	Menu engineering (Tıkır, sample data)	Menü-Engineering (Tıkır, Beispieldaten)	Меню-инжиниринг (Tıkır, примеры данных)	هندسة القائمة (Tıkır، بيانات تجريبية)
+299	Version v1.89	Version v1.89	Версия v1.89	الإصدار v1.89
+300	Menu engineering	Menü-Engineering	Меню-инжиниринг	هندسة القائمة
+301	Star, Plowhorse, Puzzle and Dog groups	Gruppen Star, Arbeitspferd, Rätsel, Schwach	Группы «Звезда», «Рабочая лошадка», «Загадка», «Слабое»	مجموعات النجم، الحصان العامل، اللغز، الضعيف
+302	Unit profit excluding VAT × sales share	Stückgewinn ohne MwSt. × Verkaufsanteil	Прибыль с единицы без НДС × доля продаж	ربح الوحدة دون الضريبة × حصة المبيعات
+303	A concrete suggestion for each item	Ein konkreter Vorschlag pro Produkt	Конкретный совет по каждому блюду	اقتراح ملموس لكل صنف
+304	Calendar, notes and reminders: enlarge	Kalender, Notizen und Erinnerungen: vergrößern	Календарь, заметки и напоминания: увеличить	التقويم والملاحظات والتذكيرات: تكبير
+305	Calendar, notes and reminders (Tıkır, sample data)	Kalender, Notizen und Erinnerungen (Tıkır, Beispieldaten)	Календарь, заметки и напоминания (Tıkır, примеры данных)	التقويم والملاحظات والتذكيرات (Tıkır، بيانات تجريبية)
+306	Calendar, notes and reminders	Kalender, Notizen und Erinnerungen	Календарь, заметки и напоминания	التقويم والملاحظات والتذكيرات
+307	Monthly calendar and the day's hourly schedule	Monatskalender und Tagesplan nach Stunden	Календарь на месяц и почасовой план дня	تقويم شهري وجدول اليوم بالساعات
+308	Personal note or team note	Persönliche Notiz oder Teamnotiz	Личная заметка или заметка для команды	ملاحظة شخصية أو ملاحظة للفريق
+309	Repeating reminders	Wiederkehrende Erinnerungen	Повторяющиеся напоминания	تذكيرات متكررة
+310	Hotel front desk: enlarge	Hotel-Rezeption: vergrößern	Ресепшен гостиницы: увеличить	مكتب الاستقبال في الفندق: تكبير
+311	Hotel front desk (Tıkır, sample data)	Hotel-Rezeption (Tıkır, Beispieldaten)	Ресепшен гостиницы (Tıkır, примеры данных)	مكتب الاستقبال في الفندق (Tıkır، بيانات تجريبية)
+312	Version v2.06	Version v2.06	Версия v2.06	الإصدار v2.06
+313	Hotel front desk	Hotel-Rezeption	Ресепшен гостиницы	مكتب الاستقبال في الفندق
+314	Tonight's occupancy, average room rate, in-house guests	Belegung heute Nacht, durchschnittlicher Zimmerpreis, Gäste im Haus	Загрузка на сегодня, средняя цена номера, проживающие	إشغال الليلة، متوسط سعر الغرفة، النزلاء المقيمون
+315	Today's arrivals / departures, check in with one tap	Heutige An- und Abreisen, Check-in mit einem Tippen	Заезды и выезды сегодня, заселение одним касанием	وصول ومغادرة اليوم، تسجيل الدخول بلمسة واحدة
+316	Room status: ready, dirty, out of order	Zimmerstatus: bereit, schmutzig, defekt	Статус номера: готов, грязный, неисправен	حالة الغرفة: جاهزة، متسخة، معطلة
+317	Reservation chart: enlarge	Belegungsplan: vergrößern	Шахматка бронирований: увеличить	مخطط الحجوزات: تكبير
+318	Reservation chart (Tıkır, sample data)	Belegungsplan (Tıkır, Beispieldaten)	Шахматка бронирований (Tıkır, примеры данных)	مخطط الحجوزات (Tıkır، بيانات تجريبية)
+319	Reservation chart	Belegungsplan	Шахматка бронирований	مخطط الحجوزات
+320	Room × day view, 14 / 31 days	Ansicht Zimmer × Tag, 14 / 31 Tage	Вид «номер × день», 14 / 31 день	عرض الغرفة × اليوم، 14 / 31 يوماً
+321	Colours for option, confirmed, in house, checked out	Farben für Option, bestätigt, im Haus, abgereist	Цвета для опциона, подтверждённых, проживающих, выехавших	ألوان للحجز المبدئي والمؤكد والمقيم والمغادر
+322	Free rooms per room type	Freie Zimmer pro Zimmertyp	Свободные номера по типам	عدد الغرف الفارغة حسب نوع الغرفة
+323	Folio and check-out: enlarge	Folio und Check-out: vergrößern	Фолио и выезд: увеличить	الفوليو وتسجيل المغادرة: تكبير
+324	Folio and check-out (Tıkır, sample data)	Folio und Check-out (Tıkır, Beispieldaten)	Фолио и выезд (Tıkır, примеры данных)	الفوليو وتسجيل المغادرة (Tıkır، بيانات تجريبية)
+325	Folio and check-out	Folio und Check-out	Фолио и выезд	الفوليو وتسجيل المغادرة
+326	Stay, board, minibar, restaurant / bar	Übernachtung, Verpflegung, Minibar, Restaurant / Bar	Проживание, питание, мини-бар, ресторан / бар	الإقامة، الوجبات، الميني بار، المطعم / البار
+327	Accommodation tax, deposit and balance due	Beherbergungssteuer, Anzahlung und Restbetrag	Туристический налог, предоплата и остаток	ضريبة الإقامة والعربون والمبلغ المتبقي
+328	Move room, print the folio	Zimmer wechseln, Folio drucken	Смена номера, печать фолио	تغيير الغرفة، طباعة الفوليو
+329	Housekeeping: enlarge	Housekeeping: vergrößern	Уборка номеров: увеличить	خدمة الغرف: تكبير
+330	Housekeeping (Tıkır, sample data)	Housekeeping (Tıkır, Beispieldaten)	Уборка номеров (Tıkır, примеры данных)	خدمة الغرف (Tıkır، بيانات تجريبية)
+331	Housekeeping	Housekeeping	Уборка номеров	خدمة الغرف
+332	Dirty → Cleaned → Inspected	Schmutzig → Gereinigt → Kontrolliert	Грязный → Убран → Проверен	متسخة ← نُظفت ← فُحصت
+333	Out-of-order room off sale, dated note	Defektes Zimmer gesperrt, Notiz mit Datum	Неисправный номер снят с продажи, заметка с датой	الغرفة المعطلة خارج البيع مع ملاحظة مؤرخة
+334	Rooms with arrivals today come first	Zimmer mit Anreise heute stehen vorn	Номера с заездом сегодня — первыми	الغرف التي لها وصول اليوم تظهر أولاً
+335	Room types and rates: enlarge	Zimmertypen und Preise: vergrößern	Типы номеров и цены: увеличить	أنواع الغرف والأسعار: تكبير
+336	Room types and rates (Tıkır, sample data)	Zimmertypen und Preise (Tıkır, Beispieldaten)	Типы номеров и цены (Tıkır, примеры данных)	أنواع الغرف والأسعار (Tıkır، بيانات تجريبية)
+337	Room types and rates	Zimmertypen und Preise	Типы номеров и цены	أنواع الغرف والأسعار
+338	Nightly and weekend rate	Preis pro Nacht und am Wochenende	Цена за ночь и в выходные	سعر الليلة وسعر نهاية الأسبوع
+339	Guests included in the rate, extra adult / child charge	Im Preis enthaltene Personen, Zuschlag Erwachsener / Kind	Число гостей в цене, доплата за взрослого / ребёнка	عدد الأشخاص المشمولين، رسوم بالغ / طفل إضافي
+340	Beds, m² and room amenities	Betten, m² und Ausstattung	Кровати, м² и удобства номера	الأسرّة والمساحة ومرافق الغرفة
+341	Occupancy and revenue report: enlarge	Belegungs- und Umsatzbericht: vergrößern	Отчёт о загрузке и доходе: увеличить	تقرير الإشغال والإيراد: تكبير
+342	Occupancy and revenue report (Tıkır, sample data)	Belegungs- und Umsatzbericht (Tıkır, Beispieldaten)	Отчёт о загрузке и доходе (Tıkır, примеры данных)	تقرير الإشغال والإيراد (Tıkır، بيانات تجريبية)
+343	Occupancy and revenue report	Belegungs- und Umsatzbericht	Отчёт о загрузке и доходе	تقرير الإشغال والإيراد
+344	Occupancy, room revenue, ADR, RevPAR	Belegung, Zimmerumsatz, ADR, RevPAR	Загрузка, доход от номеров, ADR, RevPAR	الإشغال، إيراد الغرف، ADR، RevPAR
+345	Average stay, cancellations, no-shows	Durchschnittliche Aufenthaltsdauer, Stornos, No-Shows	Средняя длительность, отмены, неявки	متوسط الإقامة، الإلغاءات، عدم الحضور
+346	Reservations and revenue by source	Reservierungen und Umsatz nach Quelle	Бронирования и доход по источникам	الحجوزات والإيراد حسب المصدر
+347	Online booking request page: enlarge	Online-Buchungsanfrage: vergrößern	Страница онлайн-заявки на бронь: увеличить	صفحة طلب الحجز عبر الإنترنت: تكبير
+348	Online booking request page (Tıkır, sample data)	Online-Buchungsanfrage (Tıkır, Beispieldaten)	Страница онлайн-заявки на бронь (Tıkır, примеры данных)	صفحة طلب الحجز عبر الإنترنت (Tıkır، بيانات تجريبية)
+349	Online booking request page	Online-Buchungsanfrage	Страница онлайн-заявки на бронь	صفحة طلب الحجز عبر الإنترنت
+350	Guests choose dates and room themselves	Gäste wählen Datum und Zimmer selbst	Гость сам выбирает даты и номер	يختار الضيف التاريخ والغرفة بنفسه
+351	A full room shows “Full on these dates”; tax is in the price	Belegte Zimmer zeigen „An diesen Tagen belegt“; Steuer im Preis	Занятый номер показывает «На эти даты занято»; налог в цене	تظهر الغرفة المحجوزة بعبارة «محجوزة في هذه التواريخ»؛ الضريبة ضمن السعر
+352	Payment is taken at check-in	Bezahlt wird beim Check-in	Оплата при заселении	يُدفع عند تسجيل الدخول
+353	Tap a screen to enlarge it; use the arrow keys to browse.	Tippen Sie auf einen Bildschirm, um ihn zu vergrößern; mit den Pfeiltasten blättern.	Нажмите на экран, чтобы увеличить; листайте стрелками.	المس الشاشة لتكبيرها؛ تنقل بمفاتيح الأسهم.
+354	Large screenshot	Großer Screenshot	Крупный снимок экрана	لقطة شاشة كبيرة
+356	Previous	Zurück	Назад	السابق
+357	Next	Weiter	Далее	التالي
+358	Try it in the first five minutes	In den ersten fünf Minuten ausprobieren	Попробуйте за первые пять минут	جرّبه في أول خمس دقائق
+359	Make a sale	Verkaufen	Сделайте продажу	نفّذ عملية بيع
+360	Tap products on the Quick Sale screen and take payment in cash or by card.	Tippen Sie im Schnellverkauf auf Produkte und kassieren Sie bar oder mit Karte.	На экране быстрой продажи нажмите на товары и примите оплату наличными или картой.	المس المنتجات في شاشة البيع السريع واستلم الدفع نقداً أو بالبطاقة.
+361	Open a table	Tisch öffnen	Откройте стол	افتح طاولة
+362	On the Table Order screen, enter an order for a table and send it to the kitchen.	Geben Sie im Bildschirm Tischbestellung eine Bestellung für einen Tisch ein und schicken Sie sie an die Küche.	На экране заказа по столам введите заказ и отправьте на кухню.	في شاشة طلب الطاولة أدخل طلباً لطاولة وأرسله إلى المطبخ.
+363	Prepare it in the kitchen	In der Küche zubereiten	Приготовьте на кухне	حضّره في المطبخ
+364	Mark the order “ready” on the kitchen display; the waiter's screen updates.	Setzen Sie die Bestellung im Küchenbildschirm auf „fertig“; der Bildschirm der Bedienung aktualisiert sich.	Отметьте заказ как «готов» на кухонном экране; экран официанта обновится.	اجعل الطلب «جاهزاً» في شاشة المطبخ؛ فتتحدث شاشة النادل.
+365	Print the receipt	Beleg drucken	Напечатайте чек	اطبع الفاتورة
+366	On the receipt that opens after a sale, press “Print receipt”; at the table there's also “Print bill” and “Kitchen ticket”. Receipts carry a DEMO stamp.	Drücken Sie auf dem Beleg nach dem Verkauf „Beleg drucken“; am Tisch gibt es auch „Rechnung drucken“ und „Küchenbon“. Belege tragen einen DEMO-Stempel.	В чеке после продажи нажмите «Печать чека»; у стола есть также «Печать счёта» и «Кухонный чек». На чеках стоит отметка DEMO.	في الفاتورة التي تظهر بعد البيع اضغط «اطبع الفاتورة»؛ وعلى الطاولة يوجد أيضاً «اطبع الحساب» و«تذكرة المطبخ». تحمل الفواتير ختم DEMO.
+367	Close the day	Tag abschließen	Закройте день	أغلق اليوم
+368	See revenue, payments and best sellers in the Daily Summary and reports.	Umsatz, Zahlungen und Bestseller sehen Sie in der Tagesübersicht und den Berichten.	Выручку, оплаты и хиты продаж смотрите в итогах дня и отчётах.	شاهد الإيراد والمدفوعات والأكثر مبيعاً في ملخص اليوم والتقارير.
+369	The demo runs on sample data to show how the software flows. Payments, printers, SMS and platform connections are off in the demo; to see your needs one by one, you can	Die Demo läuft mit Beispieldaten und zeigt den Ablauf. Zahlung, Drucker, SMS und Plattformanbindungen sind in der Demo aus; um Ihren Bedarf Punkt für Punkt zu sehen, können Sie die	Демо работает на примерах данных и показывает логику программы. Оплата, принтеры, SMS и подключения к платформам в демо отключены; чтобы разобрать ваши потребности по пунктам, можно	يعمل العرض ببيانات تجريبية لإظهار سير البرنامج. الدفع والطابعات والرسائل وربط المنصات معطلة في العرض؛ ولمعرفة احتياجاتك واحداً واحداً يمكنك
+370	do the needs check	Bedarfsanalyse	пройти подбор решения	إجراء تحليل الاحتياجات
+371	.	machen.	.	.
+372	Live demo app | Tıkır	Live-Demo-App | Tıkır	Приложение живого демо | Tıkır	تطبيق العرض المباشر | Tıkır
+373	Tıkır live demo: a business panel that runs on sample data.	Tıkır Live-Demo: ein Betriebs-Panel mit Beispieldaten.	Живое демо Tıkır: панель бизнеса на примерах данных.	عرض Tıkır المباشر: لوحة عمل تعمل ببيانات تجريبية.
+374	· sample data; what you do stays only in this browser · interface in Turkish	· Beispieldaten; was Sie tun, bleibt nur in diesem Browser · Oberfläche auf Türkisch	· примеры данных; всё остаётся только в этом браузере · интерфейс на турецком	· بيانات تجريبية؛ يبقى ما تفعله في هذا المتصفح فقط · الواجهة بالتركية
+375	Demo page	Demo-Seite	Страница демо	صفحة العرض
+376	Back to the site	Zurück zur Website	Вернуться на сайт	العودة إلى الموقع
+377	Request a call	Gespräch anfragen	Заказать звонок	اطلب مكالمة
+378	Cookie Policy | Tıkır	Cookie-Richtlinie | Tıkır	Политика cookies | Tıkır	سياسة ملفات الارتباط | Tıkır
+379	Tıkır cookie policy: which cookies the site uses, what for, and how you can manage them.	Cookie-Richtlinie von Tıkır: welche Cookies die Website nutzt, wozu und wie Sie sie verwalten.	Политика cookies Tıkır: какие cookies использует сайт, зачем и как ими управлять.	سياسة ملفات الارتباط في Tıkır: ما الملفات المستخدمة ولأي غرض وكيف تديرها.
+380	/ Legal	/ Rechtliches	/ Правовая информация	/ قانوني
+381	Last updated: 11 December 2026. This text is a general draft and should be reviewed by your legal adviser before publication. This translation is for information; the Turkish version applies.	Zuletzt aktualisiert: 11. Dezember 2026. Dieser Text ist ein allgemeiner Entwurf und sollte vor der Veröffentlichung von Ihrer Rechtsberatung geprüft werden. Diese Übersetzung dient der Information; maßgeblich ist die türkische Fassung.	Последнее обновление: 11 декабря 2026. Текст является общим черновиком и должен быть проверен вашим юристом перед публикацией. Перевод носит информационный характер; действует турецкая версия.	آخر تحديث: 11 ديسمبر 2026. هذا النص مسودة عامة ويجب أن يراجعه مستشارك القانوني قبل النشر. هذه الترجمة للعلم فقط، والنسخة التركية هي المعتمدة.
+382	Cookies used on this site	Auf dieser Website verwendete Cookies	Cookies на этом сайте	ملفات الارتباط المستخدمة في هذا الموقع
+383	This site uses no advertising, tracking or analytics cookies. For the site to work, only small technical records may be kept in your browser (for example, to remember that you closed the sticky bottom bar, and a cache to open pages faster). These records are not used to identify you.	Diese Website verwendet keine Werbe-, Tracking- oder Analyse-Cookies. Damit die Website funktioniert, werden in Ihrem Browser höchstens kleine technische Einträge gespeichert (z. B. dass Sie die feste untere Leiste geschlossen haben, und ein Cache für schnelleres Laden). Diese Einträge dienen nicht dazu, Sie zu identifizieren.	Сайт не использует рекламные, отслеживающие или аналитические cookies. Для работы сайта в браузере могут храниться только небольшие технические записи (например, что вы закрыли нижнюю панель, и кэш для быстрой загрузки страниц). Эти записи не используются для вашей идентификации.	لا يستخدم هذا الموقع ملفات ارتباط إعلانية أو تتبعية أو تحليلية. لكي يعمل الموقع قد تُحفظ في متصفحك سجلات تقنية صغيرة فقط (مثل تذكّر أنك أغلقت الشريط السفلي، وذاكرة مؤقتة لفتح الصفحات أسرع). لا تُستخدم هذه السجلات للتعرف عليك.
+384	Tools that may be added later	Tools, die später hinzukommen können	Инструменты, которые могут быть добавлены	أدوات قد تضاف لاحقاً
+385	If an analytics tool is added for visit statistics, this page will be updated and, where required, your explicit consent will be requested.	Wird ein Analysetool für Besuchsstatistiken eingebunden, wird diese Seite aktualisiert und, falls nötig, Ihre ausdrückliche Einwilligung eingeholt.	Если будет добавлен инструмент аналитики посещений, эта страница обновится, и при необходимости будет запрошено ваше явное согласие.	إذا أضيفت أداة تحليل لإحصاءات الزيارات فستُحدّث هذه الصفحة، وعند الحاجة تُطلب موافقتك الصريحة.
+386	How you can manage cookies	So verwalten Sie Cookies	Как управлять cookies	كيف تدير ملفات الارتباط
+387	You can delete or block cookies and site data in your browser settings.	In den Browsereinstellungen können Sie Cookies und Websitedaten löschen oder blockieren.	Cookies и данные сайтов можно удалить или заблокировать в настройках браузера.	يمكنك حذف ملفات الارتباط وبيانات المواقع أو حظرها من إعدادات متصفحك.
+388	Billing period	Abrechnungszeitraum	Период оплаты	فترة الدفع
+389	Monthly	Monatlich	Помесячно	شهري
+390	Yearly	Jährlich	Ежегодно	سنوي
+391	How many branches do you have?	Wie viele Filialen haben Sie?	Сколько у вас филиалов?	كم فرعاً لديك؟
+392	How many people work there?	Wie viele Personen arbeiten bei Ihnen?	Сколько у вас сотрудников?	كم شخصاً يعمل لديك؟
+393	16 or more	16 oder mehr	16 и больше	16 فأكثر
+394	Starter	Start	Старт	البداية
+395	For small businesses with one till.	Für kleine Betriebe mit einer Kasse.	Для небольших бизнесов с одной кассой.	للأعمال الصغيرة بكاشير واحد.
+396	Custom quote	Individuelles Angebot	Индивидуальное предложение	عرض سعر خاص
+397	1 branch	1 Filiale	1 филиал	فرع واحد
+398	3 staff accounts	3 Mitarbeiterkonten	3 аккаунта сотрудников	3 حسابات موظفين
+399	Quick sale, till and end of day	Schnellverkauf, Kasse und Tagesabschluss	Быстрая продажа, касса и закрытие дня	بيع سريع وكاشير وإغلاق اليوم
+400	A panel built for your industry	Panel für Ihre Branche	Панель под вашу отрасль	لوحة مخصصة لقطاعك
+401	Stock, product and customer cards	Bestand, Produkt- und Kundenkarten	Склад, карточки товаров и клиентов	المخزون وبطاقات المنتجات والعملاء
+402	Tabs and split payment	Anschreiben und gemischte Zahlung	Долги и смешанная оплата	الديون والدفع المختلط
+403	Get a quote	Angebot anfordern	Получить предложение	احصل على عرض سعر
+404	Recommended	Empfohlen	Рекомендуем	موصى به
+405	Business	Business	Бизнес	الأعمال
+406	For businesses with a team and busy hours.	Für Betriebe mit Team und viel Betrieb.	Для бизнесов с командой и высокой загрузкой.	للأعمال التي لديها فريق وضغط عمل.
+407	15 staff accounts	15 Mitarbeiterkonten	15 аккаунтов сотрудников	15 حساب موظف
+408	Everything in Starter	Alles aus Start	Всё из пакета «Старт»	كل ما في باقة البداية
+409	Waiter app and kitchen display	Bedienungs-App und Küchenbildschirm	Приложение официанта и кухонный экран	تطبيق النادل وشاشة المطبخ
+410	Multilingual QR menu and table ordering	Mehrsprachiges QR-Menü und Bestellung am Tisch	Многоязычное QR-меню и заказ со стола	قائمة QR متعددة اللغات والطلب من الطاولة
+411	Bookings, queue and shift planning	Termine, Warteschlange und Schichtplanung	Запись, очередь и график смен	المواعيد والطابور وتخطيط المناوبات
+412	Loyalty points and gift cards	Treuepunkte und Geschenkkarten	Бонусные баллы и подарочные карты	نقاط الولاء وبطاقات الهدايا
+413	Menu engineering and busy-hour forecast	Menü-Engineering und Stoßzeiten-Prognose	Меню-инжиниринг и прогноз часов пик	هندسة القائمة وتوقع ساعات الذروة
+414	Chain	Kette	Сеть	السلسلة
+415	For businesses with more than one branch.	Für Betriebe mit mehreren Filialen.	Для бизнесов с несколькими филиалами.	للأعمال التي لها أكثر من فرع.
+416	More than one branch	Mehrere Filialen	Несколько филиалов	أكثر من فرع
+417	Unlimited staff accounts	Unbegrenzte Mitarbeiterkonten	Неограниченно аккаунтов сотрудников	حسابات موظفين غير محدودة
+418	Everything in Business	Alles aus Business	Всё из пакета «Бизнес»	كل ما في باقة الأعمال
+419	All branches from one account	Alle Filialen in einem Konto	Все филиалы в одном аккаунте	كل الفروع من حساب واحد
+420	Permissions per branch	Rechte pro Filiale	Права по филиалам	صلاحيات لكل فرع
+421	Reports comparing branches	Berichte zum Filialvergleich	Отчёты для сравнения филиалов	تقارير تقارن الفروع
+422	One-to-one help with setup	Persönliche Hilfe bei der Einrichtung	Персональная помощь при настройке	دعم فردي أثناء الإعداد
+423	Same account on computer, tablet and phone	Dasselbe Konto auf Computer, Tablet und Handy	Один аккаунт на компьютере, планшете и телефоне	الحساب نفسه على الكمبيوتر والجهاز اللوحي والهاتف
+424	Software for Clothing, Boutique and Shoe Stores | Tıkır	Programm für Bekleidungs-, Boutique- und Schuhgeschäfte | Tıkır	Программа для магазинов одежды, бутиков и обуви | Tıkır	برنامج لمتاجر الملابس والبوتيكات والأحذية | Tıkır
+425	Sales and stock software for clothing, boutique and shoe stores: size and colour variants, barcode labels, returns and exchanges, bulk price updates, multiple branches.	Verkaufs- und Bestandsprogramm für Bekleidungs-, Boutique- und Schuhgeschäfte: Größen- und Farbvarianten, Barcode-Etiketten, Rückgabe und Umtausch, Sammelpreisänderung, mehrere Filialen.	Программа продаж и склада для магазинов одежды, бутиков и обуви: варианты размеров и цветов, штрихкоды, возвраты и обмены, массовое изменение цен, несколько филиалов.	برنامج مبيعات ومخزون لمتاجر الملابس والبوتيكات والأحذية: متغيرات المقاس واللون، ملصقات الباركود، الإرجاع والاستبدال، تحديث الأسعار دفعة واحدة، فروع متعددة.
+426	Clothing, boutique and shoes	Bekleidung, Boutique und Schuhe	Одежда, бутик и обувь	الملابس والبوتيكات والأحذية
+427	Can I track sizes and colours?	Kann ich Größen und Farben verwalten?	Можно ли вести учёт размеров и цветов?	هل يمكن متابعة المقاسات والألوان؟
+428	Yes. Products get size and colour variants; each variant's stock is tracked separately.	Ja. Produkte erhalten Größen- und Farbvarianten; der Bestand jeder Variante wird getrennt geführt.	Да. У товаров есть варианты размеров и цветов; остаток каждого варианта ведётся отдельно.	نعم. تُعرّف للمنتجات متغيرات مقاس ولون، ويُتابع مخزون كل متغير على حدة.
+429	Can I give a refunded amount to the customer as store credit?	Kann ich einen erstatteten Betrag als Guthaben gutschreiben?	Можно ли вернуть сумму клиенту на баланс?	هل يمكنني منح المبلغ المرتجع للعميل كرصيد؟
+430	Yes. With a return receipt, the amount can be added to the customer's card as credit.	Ja. Mit einem Rückgabebeleg lässt sich der Betrag als Guthaben auf die Kundenkarte buchen.	Да. По чеку возврата сумму можно записать на карточку клиента как баланс.	نعم. بفاتورة الإرجاع يمكن تسجيل المبلغ رصيداً على بطاقة العميل.
+431	Can a shoe store use it too?	Kann ein Schuhgeschäft es auch nutzen?	Подходит ли для обувного магазина?	هل يمكن لمتجر أحذية استخدامه؟
+432	Yes. Clothing, boutiques and shoe stores use the same panel: size and colour variants, barcodes and stock.	Ja. Bekleidung, Boutique und Schuhe nutzen dasselbe Panel: Größen- und Farbvarianten, Barcode und Bestand.	Да. Одежда, бутики и обувь используют одну панель: варианты размеров и цветов, штрихкоды и склад.	نعم. تستخدم الملابس والبوتيكات والأحذية اللوحة نفسها: متغيرات المقاس واللون والباركود والمخزون.
+433	I have several stores. Can I see their stock separately?	Ich habe mehrere Läden. Sehe ich ihre Bestände getrennt?	У меня несколько магазинов. Можно видеть остатки отдельно?	لدي أكثر من متجر، هل أرى مخزون كل منها على حدة؟
+434	Yes. You manage your branches from one account, set permissions per branch and compare branches.	Ja. Sie verwalten Ihre Filialen in einem Konto, vergeben Rechte pro Filiale und vergleichen Filialen.	Да. Вы управляете филиалами из одного аккаунта, задаёте права по филиалам и сравниваете их.	نعم. تدير فروعك من حساب واحد وتمنح الصلاحيات لكل فرع وتقارن بينها.
+435	/ Clothing, boutique and shoes	/ Bekleidung, Boutique und Schuhe	/ Одежда, бутик и обувь	/ الملابس والبوتيكات والأحذية
+436	Sales and stock software for clothing, boutique and shoe stores	Verkaufs- und Bestandsprogramm für Bekleidungs-, Boutique- und Schuhgeschäfte	Программа продаж и склада для магазинов одежды, бутиков и обуви	برنامج مبيعات ومخزون لمتاجر الملابس والبوتيكات والأحذية
+437	The same model comes in five sizes and three colours; you can't tell what's left without checking the shelf. Exchanges and prices changed one by one in the seasonal sale slow everything down.	Dasselbe Modell gibt es in fünf Größen und drei Farben; was noch da ist, wissen Sie nur mit Blick ins Regal. Umtausch und einzeln geänderte Preise im Schlussverkauf bremsen alles.	У одной модели пять размеров и три цвета; что осталось, не узнать, не заглянув на полку. Обмены и цены, которые в сезон скидок меняют по одной, всё замедляют.	للموديل نفسه خمسة مقاسات وثلاثة ألوان، ولا تعرف ما تبقى دون النظر إلى الرف. والاستبدال والأسعار التي تتغير واحداً واحداً في التخفيضات تبطئ العمل.
+438	Sample software screen for clothing, boutiques and shoes	Beispielbildschirm für Bekleidung, Boutique und Schuhe	Пример экрана программы для одежды, бутиков и обуви	شاشة برنامج نموذجية للملابس والبوتيكات والأحذية
+439	Sample screen on a phone	Beispielbildschirm auf dem Handy	Пример экрана на телефоне	شاشة نموذجية على الهاتف
+440	Sample screens.	Beispielbildschirme.	Примеры экранов.	شاشات نموذجية.
+441	Every size and every colour has its own stock. Labels are printed and scanned at the till. Exchanges are recorded, so the books stay straight.	Jede Größe, jede Farbe hat ihren eigenen Bestand. Etiketten werden gedruckt und an der Kasse gescannt. Umtausch wird erfasst, die Abrechnung stimmt.	У каждого размера и цвета свой остаток. Этикетки печатаются и сканируются на кассе. Обмен фиксируется, учёт не путается.	لكل مقاس ولون مخزونه. تُطبع الملصقات وتُمسح عند الكاشير. يُسجَّل الاستبدال فلا تختلط الحسابات.
+442	What's there for clothing stores?	Was bietet Tıkır Bekleidungsgeschäften?	Что есть для магазинов одежды?	ماذا يقدم Tıkır لمتاجر الملابس؟
+443	Size and colour variants	Größen- und Farbvarianten	Варианты размеров и цветов	متغيرات المقاس واللون
+444	Every size and colour of a product has its own stock; which sizes are left is on screen.	Jede Größe und Farbe eines Produkts hat eigenen Bestand; welche Größen noch da sind, steht auf dem Bildschirm.	Каждый размер и цвет товара учитывается отдельно; какие размеры остались — на экране.	لكل مقاس ولون من المنتج مخزون مستقل، وما تبقى من المقاسات يظهر على الشاشة.
+445	Barcode labels and a fast till	Barcode-Etiketten und schnelle Kasse	Штрихкоды и быстрая касса	ملصقات الباركود وكاشير سريع
+446	A barcode label is printed for each variant; it's scanned at the till and a receipt prints.	Für jede Variante wird ein Barcode-Etikett gedruckt; an der Kasse gescannt, Beleg kommt heraus.	Для каждого варианта печатается этикетка со штрихкодом; её сканируют на кассе, печатается чек.	يُطبع ملصق باركود لكل متغير، ويُمسح عند الكاشير فتخرج الفاتورة.
+447	Returns and exchanges	Rückgabe und Umtausch	Возвраты и обмены	الإرجاع والاستبدال
+448	Returns and exchanges are recorded; if you like, the amount goes to the customer as credit.	Rückgaben und Umtausch werden erfasst; auf Wunsch geht der Betrag als Guthaben an den Kunden.	Возвраты и обмены фиксируются; при желании сумма записывается клиенту на баланс.	يُسجَّل الإرجاع والاستبدال، ويمكن تسجيل المبلغ رصيداً للعميل.
+449	Bulk price updates	Sammelpreisänderung	Массовое изменение цен	تحديث الأسعار دفعة واحدة
+450	In the seasonal sale you change a whole category's price in one go.	Im Schlussverkauf ändern Sie den Preis einer ganzen Kategorie auf einmal.	В сезон скидок вы меняете цену целой категории за один раз.	في موسم التخفيضات تغيّر سعر فئة كاملة مرة واحدة.
+451	Gift cards and loyalty	Geschenkkarten und Treue	Подарочные карты и лояльность	بطاقات الهدايا والولاء
+452	Gift cards are sold and can be used in part; points and offers for regular customers.	Geschenkkarten werden verkauft und können teilweise eingelöst werden; Punkte und Aktionen für Stammkunden.	Подарочные карты продаются и используются частично; баллы и акции для постоянных клиентов.	تُباع بطاقات الهدايا ويمكن استخدامها جزئياً؛ نقاط وعروض للعملاء الدائمين.
+453	Multiple branches	Mehrere Filialen	Несколько филиалов	فروع متعددة
+454	You manage branches from one account, set permissions per branch and compare branches.	Sie verwalten Filialen in einem Konto, vergeben Rechte pro Filiale und vergleichen sie.	Вы управляете филиалами из одного аккаунта, задаёте права по филиалам и сравниваете их.	تدير الفروع من حساب واحد وتمنح الصلاحيات لكل فرع وتقارن بينها.
+455	Goods in	Wareneingang	Приёмка товара	استلام البضاعة
+456	Incoming products go into stock with their sizes and colours, and barcode labels are printed.	Eingehende Ware wird mit Größen und Farben eingebucht, Barcode-Etiketten werden gedruckt.	Поступивший товар приходуется с размерами и цветами, печатаются этикетки со штрихкодом.	تدخل المنتجات الواردة المخزون بمقاساتها وألوانها وتُطبع ملصقات الباركود.
+457	Sale	Verkauf	Продажа	البيع
+458	The barcode is scanned; cash, card and split payments are taken.	Barcode scannen; bar, Karte und gemischt kassieren.	Штрихкод сканируется; принимаются наличные, карта и смешанная оплата.	يُمسح الباركود ويُستلم الدفع نقداً أو بالبطاقة أو مختلطاً.
+459	Exchange	Umtausch	Обмен	الاستبدال
+460	The exchanged item is recorded, and the difference is collected or added to credit.	Der umgetauschte Artikel wird erfasst, die Differenz kassiert oder als Guthaben gebucht.	Обмен фиксируется, разница доплачивается или записывается на баланс.	يُسجَّل المنتج المستبدل ويُحصَّل الفرق أو يُسجَّل رصيداً.
+461	End of day	Tagesabschluss	Закрытие дня	نهاية اليوم
+462	The till is closed; best-selling models and remaining sizes are in the report.	Die Kasse wird geschlossen; Bestseller-Modelle und verbleibende Größen stehen im Bericht.	Касса закрыта; самые продаваемые модели и оставшиеся размеры — в отчёте.	يُغلق الصندوق، وتظهر في التقرير الموديلات الأكثر مبيعاً والمقاسات المتبقية.
+463	Barcode till, weighed products and tabs.	Barcode-Kasse, Waagenartikel und Anschreiben.	Касса со штрихкодами, весовой товар и долги.	كاشير بالباركود ومنتجات موزونة وديون.
+464	What to look for when choosing restaurant POS software	Worauf achten bei der Wahl eines Restaurant-Kassenprogramms?	На что смотреть при выборе программы для ресторана	ما الذي تنظر إليه عند اختيار برنامج طلبات للمطعم؟
+465	7 min read	7 Min. Lesezeit	7 мин чтения	قراءة 7 دقائق
+466	Security and Data Protection | Tıkır	Sicherheit und Datenschutz | Tıkır	Безопасность и защита данных | Tıkır	الأمان وحماية البيانات | Tıkır
+467	Encrypted connection (HTTPS), secure servers and business data kept separate. Everyone sees only what they're allowed to, personal data is encrypted, every action is logged.	Verschlüsselte Verbindung (HTTPS), sichere Server und getrennt gehaltene Betriebsdaten. Jeder sieht nur, was er darf, personenbezogene Daten sind verschlüsselt, jede Aktion wird protokolliert.	Шифрованное соединение (HTTPS), защищённые серверы и раздельное хранение данных бизнесов. Каждый видит только то, что ему разрешено, персональные данные зашифрованы, каждое действие записывается.	اتصال مشفر (HTTPS) وخوادم آمنة وبيانات أعمال منفصلة. يرى كل شخص ما تسمح به صلاحيته فقط، والبيانات الشخصية مشفرة، وكل عملية مسجلة.
+468	/ Security	/ Sicherheit	/ Безопасность	/ الأمان
+469	Security and data protection: your data is yours	Sicherheit und Datenschutz: Ihre Daten gehören Ihnen	Безопасность и защита данных: ваши данные принадлежат вам	الأمان وحماية البيانات: بياناتك ملكك
+470	Your business's data is yours. The software runs on secure servers, your data travels over an encrypted connection and is stored in a secure environment. You decide who sees what, and every action is logged.	Die Daten Ihres Betriebs gehören Ihnen. Das Programm läuft auf sicheren Servern, Ihre Daten werden verschlüsselt übertragen und sicher gespeichert. Sie entscheiden, wer was sieht, und jede Aktion wird protokolliert.	Данные вашего бизнеса принадлежат вам. Программа работает на защищённых серверах, данные передаются по шифрованному соединению и хранятся в защищённой среде. Вы решаете, кто что видит, а каждое действие записывается.	بيانات عملك ملكك. يعمل البرنامج على خوادم آمنة، وتنتقل بياناتك عبر اتصال مشفر وتُحفظ في بيئة آمنة. أنت تقرر من يرى ماذا، وكل عملية مسجلة.
+471	Secure infrastructure	Sichere Infrastruktur	Надёжная инфраструктура	بنية تحتية آمنة
+472	Your data in a secure environment	Ihre Daten in sicherer Umgebung	Ваши данные в защищённой среде	بياناتك في بيئة آمنة
+473	The software runs on secure servers. All data leaving your device travels over an encrypted connection and is stored in a secure environment.	Das Programm läuft auf sicheren Servern. Alle Daten, die Ihr Gerät verlassen, werden verschlüsselt übertragen und sicher gespeichert.	Программа работает на защищённых серверах. Все данные с вашего устройства передаются по шифрованному соединению и хранятся в защищённой среде.	يعمل البرنامج على خوادم آمنة. كل بيانات تخرج من جهازك تنتقل عبر اتصال مشفر وتُحفظ في بيئة آمنة.
+474	Your device, over an encrypted connection to a secure server, and from there to encrypted storage	Ihr Gerät, über eine verschlüsselte Verbindung zum sicheren Server, von dort in verschlüsselte Speicherung	Ваше устройство — по шифрованному соединению на защищённый сервер — затем в зашифрованное хранилище	جهازك عبر اتصال مشفر إلى خادم آمن، ومنه إلى تخزين مشفر
+475	Your device	Ihr Gerät	Ваше устройство	جهازك
+476	Computer, tablet, phone	Computer, Tablet, Telefon	Компьютер, планшет, телефон	كمبيوتر، جهاز لوحي، هاتف
+477	Encrypted connection (HTTPS)	Verschlüsselte Verbindung (HTTPS)	Шифрованное соединение (HTTPS)	اتصال مشفر (HTTPS)
+478	Secure server	Sicherer Server	Защищённый сервер	خادم آمن
+479	Protected environment	Geschützte Umgebung	Защищённая среда	بيئة محمية
+480	Access by permission	Zugriff nach Berechtigung	Доступ по правам	الوصول حسب الصلاحية
+481	Secure storage	Sichere Speicherung	Надёжное хранение	تخزين آمن
+482	Personal data encrypted	Personenbezogene Daten verschlüsselt	Персональные данные зашифрованы	البيانات الشخصية مشفرة
+483	The software and your data run and are stored on secure servers, in a protected environment.	Programm und Daten laufen und liegen auf sicheren Servern in einer geschützten Umgebung.	Программа и ваши данные работают и хранятся на защищённых серверах в защищённой среде.	يعمل البرنامج وتُحفظ بياناتك على خوادم آمنة في بيئة محمية.

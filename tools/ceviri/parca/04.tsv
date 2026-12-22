@@ -1,0 +1,207 @@
+711	Is my data safe?	Sind meine Daten sicher?	Мои данные в безопасности?	هل بياناتي آمنة؟
+712	Each business's data is kept separate, personal data is stored encrypted, and every action is logged with who did it. Details are on the Security page.	Die Daten jedes Betriebs werden getrennt gehalten, personenbezogene Daten verschlüsselt gespeichert, jede Aktion mit Person protokolliert. Details auf der Seite Sicherheit.	Данные каждого бизнеса хранятся отдельно, персональные данные зашифрованы, каждое действие записывается вместе с исполнителем. Подробнее — на странице «Безопасность».	تُحفظ بيانات كل عمل منفصلة، والبيانات الشخصية مشفرة، وكل عملية مسجلة مع من قام بها. التفاصيل في صفحة الأمان.
+713	Product introduction	Produktvorstellung	Знакомство с продуктом	تعريف بالمنتج
+714	A laptop and phone on a table, showing sample screens of the software	Laptop und Handy auf einem Tisch mit Beispielbildschirmen des Programms	Ноутбук и телефон на столе с примерами экранов программы	حاسوب محمول وهاتف على طاولة تظهر عليهما شاشات نموذجية من البرنامج
+715	Tıkır screen: Overview	Tıkır-Bildschirm: Überblick	Экран Tıkır: обзор	شاشة Tıkır: نظرة عامة
+716	Tıkır screen: Tables	Tıkır-Bildschirm: Tische	Экран Tıkır: столы	شاشة Tıkır: الطاولات
+717	Tıkır screen: Receipt printing	Tıkır-Bildschirm: Belegdruck	Экран Tıkır: печать чеков	شاشة Tıkır: طباعة الفواتير
+718	Tıkır screen: Kitchen	Tıkır-Bildschirm: Küche	Экран Tıkır: кухня	شاشة Tıkır: المطبخ
+719	Tıkır screen: Hotel	Tıkır-Bildschirm: Hotel	Экран Tıkır: гостиница	شاشة Tıkır: الفندق
+720	Tıkır tablet screen: Overview	Tıkır-Tablet: Überblick	Планшет Tıkır: обзор	شاشة Tıkır اللوحية: نظرة عامة
+721	Tıkır tablet screen: Tables	Tıkır-Tablet: Tische	Планшет Tıkır: столы	شاشة Tıkır اللوحية: الطاولات
+722	Tıkır tablet screen: Receipt printing	Tıkır-Tablet: Belegdruck	Планшет Tıkır: печать чеков	شاشة Tıkır اللوحية: طباعة الفواتير
+723	Tıkır tablet screen: Kitchen	Tıkır-Tablet: Küche	Планшет Tıkır: кухня	شاشة Tıkır اللوحية: المطبخ
+724	Tıkır tablet screen: Hotel	Tıkır-Tablet: Hotel	Планшет Tıkır: гостиница	شاشة Tıkır اللوحية: الفندق
+725	Screens from the app	Bildschirme aus der App	Экраны приложения	شاشات من التطبيق
+726	The day's summary on one screen.	Die Tagesübersicht auf einem Bildschirm.	Итоги дня на одном экране.	ملخص اليوم في شاشة واحدة.
+727	Net sales, daily target, hourly sales and best sellers; a live floor plan on the tablet.	Nettoumsatz, Tagesziel, Umsatz pro Stunde und Bestseller; auf dem Tablet der Live-Tischplan.	Чистые продажи, цель на день, продажи по часам и хиты; на планшете — живой план зала.	صافي المبيعات والهدف اليومي والمبيعات بالساعة والأكثر مبيعاً؛ ومخطط طاولات مباشر على الجهاز اللوحي.
+728	Tables, live.	Tische, live.	Столы вживую.	الطاولات مباشرة.
+729	Occupancy, sitting time, “ready” and waiter-call badges; the table's bill on the tablet.	Auslastung, Verweildauer, Abzeichen für „fertig“ und Bedienungsruf; auf dem Tablet die Rechnung des Tisches.	Загрузка, время за столом, значки «готово» и вызова официанта; счёт стола на планшете.	الإشغال ومدة الجلوس وشارات «جاهز» واستدعاء النادل؛ وحساب الطاولة على الجهاز اللوحي.
+730	Receipt and bill printing.	Beleg- und Rechnungsdruck.	Печать чеков и счетов.	طباعة الفواتير والحسابات.
+731	Preview the bill design live; “Save and print” sends the receipt to the connected printer without opening a window.	Rechnungsdesign live in der Vorschau; „Speichern und drucken“ druckt den Beleg ohne Fenster auf dem verbundenen Drucker.	Дизайн счёта виден вживую; «Сохранить и напечатать» отправляет чек на подключённый принтер без открытия окна.	عاين تصميم الفاتورة مباشرة؛ «حفظ وطباعة» يطبع الفاتورة على الطابعة المتصلة دون فتح نافذة.
+732	Kitchen display and oven board.	Küchenbildschirm und Ofentafel.	Кухонный экран и табло печи.	شاشة المطبخ ولوحة الفرن.
+733	Waiting, preparing, ready; time in the oven is counted live.	Wartet, in Zubereitung, fertig; die Backzeit läuft live.	Ждёт, готовится, готово; время в печи считается вживую.	بانتظار، قيد التحضير، جاهز؛ ويُحتسب وقت الفرن مباشرة.
+734	New: hotels and guesthouses.	Neu: Hotel und Pension.	Новое: гостиницы и гостевые дома.	جديد: الفنادق ودور الضيافة.
+735	Reservation chart, front desk, check-in/out and housekeeping in the same software.	Belegungsplan, Rezeption, An-/Abreise und Housekeeping im selben Programm.	Шахматка, ресепшен, заезд/выезд и уборка — в одной программе.	مخطط الحجوزات والاستقبال والدخول والمغادرة وخدمة الغرف في البرنامج نفسه.
+736	Tables	Tische	Столы	الطاولات
+737	Receipt printing	Belegdruck	Печать чеков	طباعة الفواتير
+738	POS, checkout and business management software	Kassen-, Bestell- und Betriebsverwaltungsprogramm	Программа для заказов, кассы и управления бизнесом	برنامج الطلبات والكاشير وإدارة الأعمال
+739	Your business	Ihr Betrieb	Ваш бизнес	عملك
+740	on one screen.	auf einem Bildschirm.	на одном экране.	في شاشة واحدة.
+741	New	Neu	Новое	جديد
+742	Menu engineering and busy-hour forecast.	Menü-Engineering und Stoßzeiten-Prognose.	Меню-инжиниринг и прогноз часов пик.	هندسة القائمة وتوقع ساعات الذروة.
+743	Orders, till, stock and staff. Runs in the browser.	Bestellungen, Kasse, Bestand und Personal. Läuft im Browser.	Заказы, касса, склад и персонал. Работает в браузере.	الطلبات والكاشير والمخزون والموظفون. يعمل في المتصفح.
+744	Watch the intro	Video ansehen	Смотреть обзор	شاهد التعريف
+745	Restaurants and cafés.	Restaurant und Café.	Рестораны и кафе.	المطاعم والمقاهي.
+746	Drag-and-drop floor plan, ordering by phone and a kitchen display in one system.	Tischplan per Drag-and-drop, Bestellung per Handy und Küchenbildschirm in einem System.	План зала перетаскиванием, заказ с телефона и кухонный экран в одной системе.	مخطط طاولات بالسحب والإفلات، والطلب من الهاتف، وشاشة المطبخ في نظام واحد.
+747	Learn more	Mehr erfahren	Подробнее	المزيد
+748	Barbers and hair salons.	Friseur und Barbershop.	Барбершопы и парикмахерские.	الحلاقة وصالونات الشعر.
+749	Bookings by stylist and chair, a queue for walk-ins and client notes.	Termine pro Mitarbeiter und Stuhl, Warteschlange für Laufkundschaft und Kundennotizen.	Запись по мастерам и креслам, очередь без записи и заметки о клиентах.	مواعيد حسب الحلاق والكرسي، وطابور للقادمين دون موعد، وملاحظات العملاء.
+750	Car wash and car service.	Autowäsche und Autoservice.	Автомойка и автосервис.	غسيل السيارات وخدمتها.
+751	Which car is in which bay and at which stage; washer commissions are worked out automatically.	Welches Auto auf welchem Platz in welchem Schritt; Provisionen werden automatisch berechnet.	Какая машина в каком боксе и на каком этапе; премии мойщиков считаются автоматически.	أي سيارة في أي حوض وفي أي مرحلة؛ وتُحسب عمولات العمال تلقائياً.
+752	Grocery stores.	Markt.	Магазины.	البقالات.
+753	Fast barcode till, weighed products, tabs and stock tracking.	Schnelle Barcode-Kasse, Waagenartikel, Anschreiben und Bestandsführung.	Быстрая касса со штрихкодами, весовой товар, долги и учёт остатков.	كاشير سريع بالباركود ومنتجات موزونة وديون ومتابعة المخزون.
+754	On computer, tablet and phone.	Auf Computer, Tablet und Handy.	На компьютере, планшете и телефоне.	على الكمبيوتر والجهاز اللوحي والهاتف.
+755	Same account, same data. No installation needed.	Ein Konto, dieselben Daten. Keine Installation nötig.	Один аккаунт, одни данные. Установка не нужна.	الحساب نفسه والبيانات نفسها. لا حاجة للتثبيت.
+756	Screens are drawn with sample data.	Bildschirme mit Beispieldaten gezeichnet.	Экраны нарисованы с примерами данных.	رُسمت الشاشات ببيانات تجريبية.
+757	See the screen up close	Bildschirm aus der Nähe ansehen	Посмотреть экран крупно	شاهد الشاشة عن قرب
+758	Orders, till, stock and staff. One account, on every device. No installation; open the browser and start selling.	Bestellungen, Kasse, Bestand und Personal. Ein Konto, auf jedem Gerät. Keine Installation; Browser öffnen und verkaufen.	Заказы, касса, склад и персонал. Один аккаунт на любом устройстве. Без установки: откройте браузер и продавайте.	الطلبات والكاشير والمخزون والموظفون. حساب واحد على كل جهاز. دون تثبيت؛ افتح المتصفح وابدأ البيع.
+759	All in one	Alles in einem	Всё в одном	الكل في واحد
+760	From the till to the kitchen, from bookings to stock.	Von der Kasse bis zur Küche, vom Termin bis zum Lager.	От кассы до кухни, от записи до склада.	من الكاشير إلى المطبخ، ومن المواعيد إلى المخزون.
+761	All in the same account, all connected.	Alles im selben Konto, alles verbunden.	Всё в одном аккаунте и связано между собой.	الكل في حساب واحد ومترابط.
+762	A sold item comes off stock, the kitchen sees the order instantly, and the end-of-day summary prepares itself.	Verkaufte Ware wird abgebucht, die Küche sieht die Bestellung sofort, die Tagesübersicht entsteht von selbst.	Проданный товар списывается со склада, кухня сразу видит заказ, итоги дня готовятся сами.	ينقص المنتج المباع من المخزون، ويرى المطبخ الطلب فوراً، ويُعدّ ملخص نهاية اليوم نفسه.
+763	one account · every device	ein Konto · jedes Gerät	один аккаунт · любое устройство	حساب واحد · كل جهاز
+764	All in one in Tıkır	Alles in einem mit Tıkır	Всё в одном в Tıkır	الكل في Tıkır
+765	Orders and quick sale	Bestellung und Schnellverkauf	Заказы и быстрая продажа	الطلبات والبيع السريع
+766	At the table, at the counter or for delivery; the bill adds itself up.	Am Tisch, an der Theke oder zum Mitnehmen; die Rechnung summiert sich selbst.	За столом, у стойки или навынос; счёт считается сам.	على الطاولة أو عند الكاونتر أو للتوصيل؛ ويُجمع الحساب تلقائياً.
+767	Barcode till	Barcode-Kasse	Касса со штрихкодами	كاشير بالباركود
+768	Weighed products, split payment and bill splitting.	Waagenartikel, gemischte Zahlung und Rechnung teilen.	Весовой товар, смешанная оплата и деление счёта.	منتجات موزونة ودفع مختلط وتقسيم الحساب.
+769	Kitchen display and printer	Küchenbildschirm und Drucker	Кухонный экран и принтер	شاشة المطبخ والطابعة
+770	The order a waiter takes lands in the kitchen instantly.	Die Bestellung der Bedienung landet sofort in der Küche.	Заказ официанта мгновенно попадает на кухню.	يصل الطلب الذي يأخذه النادل إلى المطبخ فوراً.
+771	Multilingual QR menu	Mehrsprachiges QR-Menü	Многоязычное QR-меню	قائمة QR متعددة اللغات
+772	5 languages, 14 allergen labels, ordering from the table.	5 Sprachen, 14 Allergenlabels, Bestellung vom Tisch.	5 языков, 14 меток аллергенов, заказ со стола.	5 لغات، 14 وسماً للحساسية، الطلب من الطاولة.
+773	Bookings and queue	Termine und Warteschlange	Запись и очередь	المواعيد والطابور
+774	Bookings by stylist and chair, a queue for walk-ins.	Termine pro Mitarbeiter und Stuhl, Warteschlange für Laufkundschaft.	Запись по мастерам и креслам, очередь для пришедших без записи.	مواعيد حسب الحلاق والكرسي، وطابور للقادمين دون موعد.
+775	Stock and recipes	Bestand und Rezepturen	Склад и рецепты	المخزون والوصفات
+776	The ingredients of a sold item come off stock.	Die Zutaten verkaufter Gerichte werden abgebucht.	Сырьё проданного блюда списывается со склада.	تنقص مكونات المنتج المباع من المخزون.
+777	Tabs and customer cards	Anschreiben und Kundenkarte	Долги и карточки клиентов	الديون وبطاقة العميل
+778	Balances, customer notes and collection tracking.	Salden, Kundennotizen und Zahlungsverfolgung.	Остатки, заметки о клиентах и учёт оплат.	الأرصدة وملاحظات العملاء ومتابعة التحصيل.
+779	Shift plan, leave requests, roles and permissions.	Schichtplan, Urlaubsanträge, Rollen und Rechte.	График смен, запросы отгулов, роли и права.	خطة المناوبات وطلبات الإجازة والأدوار والصلاحيات.
+780	Reports and end of day	Berichte und Tagesabschluss	Отчёты и итоги дня	التقارير ونهاية اليوم
+781	End-of-day summary, sales reports and menu engineering.	Tagesübersicht, Verkaufsberichte und Menü-Engineering.	Итоги дня, отчёты о продажах и меню-инжиниринг.	ملخص نهاية اليوم وتقارير المبيعات وهندسة القائمة.
+782	Reservation chart, folio and housekeeping.	Belegungsplan, Folio und Housekeeping.	Шахматка, фолио и уборка номеров.	مخطط الحجوزات والفوليو وخدمة الغرف.
+783	Loyalty and gift cards	Treue und Geschenkkarten	Лояльность и подарочные карты	الولاء وبطاقات الهدايا
+784	Loyalty points and gift card sales.	Treuepunkte und Verkauf von Geschenkkarten.	Бонусные баллы и продажа подарочных карт.	نقاط الولاء وبيع بطاقات الهدايا.
+785	All branches from one account, permissions per branch.	Alle Filialen in einem Konto, Rechte pro Filiale.	Все филиалы в одном аккаунте, права по филиалам.	كل الفروع من حساب واحد مع صلاحيات لكل فرع.
+786	All features	Alle Funktionen	Все возможности	كل المزايا
+787	Intro video	Einführungsvideo	Видеообзор	فيديو تعريفي
+788	Get to know it on a short tour.	Lernen Sie es bei einer kurzen Tour kennen.	Познакомьтесь за короткую экскурсию.	تعرّف عليه في جولة قصيرة.
+789	Narrated from start to finish.	Von Anfang bis Ende vertont.	С озвучкой от начала до конца.	بتعليق صوتي من البداية إلى النهاية.
+790	Watch the software from setup to QR menu, from industry panels to security.	Sehen Sie das Programm von der Einrichtung über das QR-Menü und die Branchen-Panels bis zur Sicherheit.	Посмотрите программу: от запуска до QR-меню, от отраслевых панелей до безопасности.	شاهد البرنامج من الإعداد إلى قائمة QR، ومن لوحات القطاعات إلى الأمان.
+791	Play the intro video	Einführungsvideo abspielen	Воспроизвести видеообзор	شغّل الفيديو التعريفي
+792	Watch · 1:23	Ansehen · 1:23	Смотреть · 1:23	شاهد · 1:23
+793	Video chapters	Videokapitel	Главы видео	فصول الفيديو
+795	Intro	Einleitung	Вступление	المقدمة
+799	QR menu	QR-Menü	QR-меню	قائمة QR
+805	Get started	Loslegen	Начните	ابدأ
+806	Pick your industry	Branche wählen	Выберите отрасль	اختر قطاعك
+807	Made for you	Für Sie gemacht	Под вас	مخصص لك
+808	Which one is your business?	Welcher ist Ihr Betrieb?	Какой у вас бизнес?	ما نوع عملك؟
+809	Choose, and the panel takes shape around you.	Wählen Sie, und das Panel passt sich an.	Выберите — и панель подстроится под вас.	اختر، فتتشكل اللوحة حسبك.
+810	Each industry sees its own screens; it's not a barber menu bolted onto restaurant software.	Jede Branche sieht ihre eigenen Bildschirme – kein Friseurmenü, das an ein Restaurantprogramm angehängt wurde.	Каждая отрасль видит свои экраны — это не меню для барбера, прикрученное к ресторанной программе.	يرى كل قطاع شاشاته الخاصة؛ ليست قائمة حلاقة أُلصقت ببرنامج مطعم.
+811	Choose an industry	Branche wählen	Выберите отрасль	اختر قطاعاً
+812	Barber	Friseur	Барбер	الحلاقة
+813	Clothing	Bekleidung	Одежда	الملابس
+814	+11 industries	+11 Branchen	+11 отраслей	+11 قطاعاً
+815	Orders go from the table to the kitchen instantly.	Bestellungen gehen sofort vom Tisch in die Küche.	Заказы мгновенно попадают со стола на кухню.	تنتقل الطلبات من الطاولة إلى المطبخ فوراً.
+816	At peak time the waiter runs between kitchen and floor, orders get mixed up, and the bill stays on paper. Guests waiting at the door get bored and leave; at the end of the day nobody knows which dish really made money.	Zur Stoßzeit läuft die Bedienung zwischen Küche und Saal hin und her, Bestellungen gehen durcheinander, die Rechnung bleibt auf Papier. Wartende Gäste gehen genervt; am Abend weiß niemand, welches Gericht sich wirklich gelohnt hat.	В час пик официант бегает между кухней и залом, заказы путаются, счёт остаётся на бумаге. Гости у входа устают ждать и уходят; к концу дня никто не знает, какое блюдо действительно принесло прибыль.	في ساعة الذروة يركض النادل بين المطبخ والصالة، وتختلط الطلبات، ويبقى الحساب على الورق. يملّ الضيف المنتظر عند الباب فيغادر، وفي نهاية اليوم لا أحد يعرف أي طبق ربح فعلاً.
+817	Drag-and-drop floor plan: hall, garden, terrace and occupancy at a glance	Tischplan per Drag-and-drop: Saal, Garten, Terrasse und Auslastung auf einen Blick	План зала перетаскиванием: зал, сад, терраса и загрузка с первого взгляда	مخطط بالسحب والإفلات: الصالة والحديقة والتراس والإشغال بنظرة واحدة
+818	Waiters take orders on the phone; they land on the kitchen display and printer instantly	Die Bedienung nimmt per Handy auf; die Bestellung landet sofort auf Küchenbildschirm und -drucker	Официант принимает заказ с телефона; он сразу попадает на кухонный экран и принтер	يأخذ النادل الطلب من الهاتف فيصل فوراً إلى شاشة المطبخ وطابعته
+819	QR menu in 5 languages; guests order from the table, call the waiter, ask for the bill	QR-Menü in 5 Sprachen; Gäste bestellen am Tisch, rufen die Bedienung, verlangen die Rechnung	QR-меню на 5 языках; гость заказывает со стола, зовёт официанта, просит счёт	قائمة QR بخمس لغات؛ يطلب الضيف من الطاولة ويستدعي النادل ويطلب الحساب
+820	Reservations and waitlist; guests follow their place in line on their own phone	Reservierungen und Warteliste; Gäste verfolgen ihren Platz auf dem eigenen Handy	Бронирования и лист ожидания; гость следит за очередью со своего телефона	الحجوزات وقائمة الانتظار؛ يتابع الضيف دوره من هاتفه
+821	Restaurant and café page	Seite Restaurant und Café	Страница для ресторанов и кафе	صفحة المطاعم والمقاهي
+822	Highlights	Highlights	Главное	أبرز المزايا
+823	See the highlights.	Die Highlights ansehen.	Посмотрите главное.	شاهد أبرز المزايا.
+824	Highlighted features, scroll sideways	Ausgewählte Funktionen, seitlich scrollbar	Ключевые возможности, листаются вбок	مزايا بارزة، مرّر جانبياً
+825	Multilingual QR menu.	Mehrsprachiges QR-Menü.	Многоязычное QR-меню.	قائمة QR متعددة اللغات.
+826	Guests scan the code on the table, see the menu in their language, filter by allergens and call the waiter.	Gäste scannen den Code am Tisch, sehen die Karte in ihrer Sprache, filtern nach Allergenen und rufen die Bedienung.	Гость сканирует код на столе, видит меню на своём языке, фильтрует по аллергенам и зовёт официанта.	يمسح الضيف الرمز على الطاولة، فيرى القائمة بلغته ويصفيها حسب الحساسية ويستدعي النادل.
+827	Menu · Garden, table 3	Menü · Garten, Tisch 3	Меню · Сад, стол 3	القائمة · الحديقة، طاولة 3
+832	Waiter app and kitchen display.	Bedienungs-App und Küchenbildschirm.	Приложение официанта и кухонный экран.	تطبيق النادل وشاشة المطبخ.
+833	The order goes from the waiter's phone to the kitchen display and printer instantly.	Die Bestellung geht sofort vom Handy der Bedienung auf Küchenbildschirm und -drucker.	Заказ мгновенно уходит с телефона официанта на кухонный экран и принтер.	ينتقل الطلب فوراً من هاتف النادل إلى شاشة المطبخ وطابعته.
+834	Preparing	In Zubereitung	Готовится	قيد التحضير
+835	Menu engineering.	Menü-Engineering.	Меню-инжиниринг.	هندسة القائمة.
+836	See which dishes sell a lot but earn little, and arrange your menu accordingly.	Sehen Sie, welche Gerichte viel verkauft werden, aber wenig einbringen, und gestalten Sie Ihre Karte danach.	Посмотрите, какие блюда хорошо продаются, но мало приносят, и перестройте меню.	اعرف أي الأطباق تُباع كثيراً وتربح قليلاً، ورتّب قائمتك على ذلك.
+837	Last 30 days	Letzte 30 Tage	Последние 30 дней	آخر 30 يوماً
+838	Profit ↑ · Sales →	Gewinn ↑ · Verkauf →	Прибыль ↑ · Продажи →	الربح ↑ · المبيعات →
+839	Sample menu engineering chart	Beispieldiagramm Menü-Engineering	Пример графика меню-инжиниринга	مخطط نموذجي لهندسة القائمة
+840	Puzzle	Rätsel	Загадка	اللغز
+841	Star	Star	Звезда	النجم
+842	Dog	Schwach	Слабое	الضعيف
+843	Plowhorse	Arbeitspferd	Рабочая лошадка	الحصان العامل
+844	Grilled köfte	Gegrillte Köfte	Кёфте на гриле	كفتة مشوية
+845	Rice pudding	Milchreis	Рисовый пудинг	أرز بالحليب
+846	Lahmacun	Lahmacun	Лахмаджун	لحم بعجين
+847	Salad	Salat	Салат	سلطة
+848	Units sold	Verkaufte Menge	Продано, шт.	الكمية المباعة
+849	Sample screen	Beispielbildschirm	Пример экрана	شاشة نموذجية
+850	Bookings and queue.	Termine und Warteschlange.	Запись и очередь.	المواعيد والطابور.
+851	Bookings by stylist and chair; a queue and win-back for walk-ins.	Termine pro Mitarbeiter und Stuhl; Warteschlange und Erinnerung für Laufkundschaft.	Запись по мастерам и креслам; очередь и напоминания для клиентов без записи.	مواعيد حسب الحلاق والكرسي؛ وطابور واستعادة للقادمين دون موعد.
+852	Emre · Selin	Emre · Selin	Эмре · Селин	أمره · سلين
+853	Murat B.	Murat B.	Мурат Б.	مراد ب.
+854	Hair + beard · Emre	Haare + Bart · Emre	Стрижка + борода · Эмре	شعر + لحية · أمره
+855	Arrived	Da	Пришёл	وصل
+856	Kerem T.	Kerem T.	Керем Т.	كرم ت.
+857	Haircut · Can	Haarschnitt · Can	Стрижка · Джан	قص شعر · جان
+858	Confirmed	Bestätigt	Подтверждено	مؤكد
+859	Zeynep Ç.	Zeynep Ç.	Зейнеп Ч.	زينب ج.
+860	Colour + blow-dry · Selin	Farbe + Föhnen · Selin	Окрашивание + укладка · Селин	صبغة + سشوار · سلين
+861	Okan Y.	Okan Y.	Окан Й.	أوكان ي.
+862	Groom's shave · Emre	Bräutigamrasur · Emre	Свадебное бритьё · Эмре	حلاقة العريس · أمره
+863	In line	In der Schlange	В очереди	في الطابور
+864	Fast barcode till.	Schnelle Barcode-Kasse.	Быстрая касса со штрихкодами.	كاشير سريع بالباركود.
+865	Weighed items, devices with IMEI and split payment on one receipt.	Waagenartikel, Geräte mit IMEI und gemischte Zahlung auf einem Beleg.	Весовой товар, устройства с IMEI и смешанная оплата в одном чеке.	منتجات موزونة وأجهزة بـ IMEI ودفع مختلط في فاتورة واحدة.
+866	Sale #2481	Verkauf #2481	Продажа №2481	عملية بيع #2481
+867	Till 1	Kasse 1	Касса 1	الكاشير 1
+868	Milk 1 L	Milch 1 L	Молоко 1 л	حليب 1 لتر
+869	Tomatoes	Tomaten	Помидоры	طماطم
+870	1.240 kg	1,240 kg	1,240 кг	1.240 كغ
+871	Bread ×2	Brot ×2	Хлеб ×2	خبز ×2
+872	Detergent 2.5 kg	Waschmittel 2,5 kg	Порошок 2,5 кг	منظف 2.5 كغ
+873	Total	Summe	Итого	الإجمالي
+874	Cash ₺100	Bar ₺ 100	Наличные ₺ 100	نقداً ₺ 100
+875	Card ₺206.60	Karte ₺ 206,60	Карта ₺ 206,60	بطاقة ₺ 206.60
+876	Busy-hour forecast.	Stoßzeiten-Prognose.	Прогноз часов пик.	توقع ساعات الذروة.
+877	The software looks at your past sales and answers the question "How many waiters do I need on Friday evening?"	Das Programm schaut auf Ihre bisherigen Verkäufe und beantwortet die Frage „Wie viele Bedienungen brauche ich Freitagabend?“	Программа смотрит на прошлые продажи и отвечает на вопрос «Сколько официантов нужно в пятницу вечером?»	ينظر البرنامج إلى مبيعاتك السابقة ويجيب عن سؤال «كم نادلاً أحتاج مساء الجمعة؟»
+878	Friday	Freitag	Пятница	الجمعة
+879	Units sold, hourly	Verkaufte Menge pro Stunde	Продажи по часам, шт.	الكمية المباعة بالساعة
+880	Sample forecast for 8 pm:	Beispielprognose für 20:00:	Пример прогноза на 20:00:	توقع نموذجي للساعة 20:00:
+881	5 waiters	5 Bedienungen	5 официантов	5 نُدُل
+882	Sample busy-hour forecast chart	Beispieldiagramm Stoßzeiten-Prognose	Пример графика прогноза часов пик	مخطط نموذجي لتوقع ساعات الذروة
+883	Dashed line: forecast · Sample screen	Gestrichelt: Prognose · Beispielbildschirm	Пунктир: прогноз · Пример экрана	الخط المتقطع: التوقع · شاشة نموذجية
+884	Staff's own screen.	Eigener Bildschirm fürs Team.	Свой экран у сотрудника.	شاشة خاصة بالموظف.
+885	Shift, section, leave requests and an opening checklist with photos on the phone.	Schicht, Bereich, Urlaubsanträge und Öffnungs-Checkliste mit Fotos auf dem Handy.	Смена, зона, запросы отгулов и чек-лист открытия с фото в телефоне.	المناوبة والقسم وطلبات الإجازة وقائمة الافتتاح بالصور على الهاتف.
+886	My day	Mein Tag	Мой день	يومي
+887	Ayşe K.	Ayşe K.	Айше К.	عائشة ك.
+888	Shift	Schicht	Смена	المناوبة
+889	Section	Bereich	Зона	القسم
+890	Hall · Garden	Saal · Garten	Зал · Сад	الصالة · الحديقة
+891	Today's sales	Heutiger Umsatz	Продажи сегодня	مبيعات اليوم
+892	Opening checklist	Öffnungs-Checkliste	Чек-лист открытия	قائمة الافتتاح
+893	6 / 6 done	6 / 6 erledigt	6 / 6 готово	6 / 6 تم
+894	Previous feature	Vorherige Funktion	Предыдущая возможность	الميزة السابقة
+895	Next feature	Nächste Funktion	Следующая возможность	الميزة التالية
+896	Live try-out	Live ausprobieren	Попробуйте вживую	تجربة مباشرة
+897	Try it yourself.	Probieren Sie es selbst.	Попробуйте сами.	جرّبه بنفسك.
+898	Be a guest for a minute.	Seien Sie eine Minute lang Gast.	Побудьте гостем одну минуту.	كن ضيفاً لدقيقة.
+899	Pick dishes from the menu, send the order and watch it land on the kitchen display. The bill adds itself up at the till.	Wählen Sie Gerichte, schicken Sie die Bestellung ab und sehen Sie, wie sie auf dem Küchenbildschirm landet. Die Rechnung summiert sich an der Kasse von selbst.	Выберите блюда, отправьте заказ и посмотрите, как он появится на кухонном экране. Счёт на кассе посчитается сам.	اختر الأطباق من القائمة وأرسل الطلب وشاهد وصوله إلى شاشة المطبخ. ويُجمع الحساب عند الكاشير تلقائياً.
+900	Garden · Table 3	Garten · Tisch 3	Сад · Стол 3	الحديقة · طاولة 3
+901	Menu language	Menüsprache	Язык меню	لغة القائمة
+902	Lentil soup	Linsensuppe	Чечевичный суп	شوربة عدس
+903	Remove one lentil soup	Linsensuppe verringern	Убрать чечевичный суп	إنقاص شوربة العدس
+904	Add lentil soup	Linsensuppe hinzufügen	Добавить чечевичный суп	إضافة شوربة العدس
+905	Remove one grilled köfte	Gegrillte Köfte verringern	Убрать кёфте	إنقاص الكفتة المشوية
+906	Add grilled köfte	Gegrillte Köfte hinzufügen	Добавить кёфте	إضافة الكفتة المشوية
+907	Remove one lahmacun	Lahmacun verringern	Убрать лахмаджун	إنقاص لحم بعجين
+908	Add lahmacun	Lahmacun hinzufügen	Добавить лахмаджун	إضافة لحم بعجين
+909	Baked rice pudding	Ofen-Milchreis	Запечённый рисовый пудинг	أرز بالحليب في الفرن
+910	Remove one baked rice pudding	Ofen-Milchreis verringern	Убрать рисовый пудинг	إنقاص الأرز بالحليب
+911	Add baked rice pudding	Ofen-Milchreis hinzufügen	Добавить рисовый пудинг	إضافة الأرز بالحليب
+912	Ayran	Ayran	Айран	عيران
+913	Remove one ayran	Ayran verringern	Убрать айран	إنقاص العيران
+914	Add ayran	Ayran hinzufügen	Добавить айран	إضافة العيران
+915	Turkish coffee	Türkischer Kaffee	Турецкий кофе	قهوة تركية
+916	Remove one Turkish coffee	Türkischen Kaffee verringern	Убрать турецкий кофе	إنقاص القهوة التركية
+917	Add Turkish coffee	Türkischen Kaffee hinzufügen	Добавить турецкий кофе	إضافة القهوة التركية
+918	Your basket	Ihr Warenkorb	Ваша корзина	سلتك
+919	Send order	Bestellung senden	Отправить заказ	أرسل الطلب
+920	Call the waiter	Bedienung rufen	Позвать официанта	استدعِ النادل
+921	No orders	Keine Bestellungen	Заказов нет	لا طلبات
+922	No orders yet. Pick something from the menu on the phone.	Noch keine Bestellung. Wählen Sie etwas im Menü auf dem Handy.	Заказов пока нет. Выберите что-нибудь в меню на телефоне.	لا طلبات بعد. اختر شيئاً من القائمة على الهاتف.
+923	Till · Garden, table 3	Kasse · Garten, Tisch 3	Касса · Сад, стол 3	الكاشير · الحديقة، طاولة 3
+924	Table free	Tisch frei	Стол свободен	الطاولة فارغة
+925	Bill	Rechnung	Счёт	الحساب
+926	This is a try-out screen; your choices aren't sent anywhere. Products and prices are examples.	Dies ist ein Probebildschirm; Ihre Auswahl wird nirgendwohin gesendet. Produkte und Preise sind Beispiele.	Это пробный экран; ваш выбор никуда не отправляется. Товары и цены — примеры.	هذه شاشة تجريبية، ولا يُرسل اختيارك إلى أي مكان. المنتجات والأسعار أمثلة.
+927	Try it with your phone	Mit dem Handy ausprobieren	Попробуйте с телефона	جرّبه بهاتفك
+928	Scan with your camera and the try-out opens on your phone. Order from the phone and watch it land in the kitchen here.	Mit der Kamera scannen, dann öffnet sich die Probe auf Ihrem Handy. Bestellen Sie dort und sehen Sie hier, wie es in der Küche ankommt.	Отсканируйте камерой — проба откроется на телефоне. Закажите с телефона и смотрите здесь, как заказ попадает на кухню.	امسح الرمز بالكاميرا فتُفتح التجربة على هاتفك. اطلب من الهاتف وشاهد وصول الطلب إلى المطبخ هنا.
+929	Shaped around your industry.	Passt sich Ihrer Branche an.	Подстраивается под вашу отрасль.	يتشكل حسب قطاعك.
+930	You choose your industry when you sign up.	Bei der Anmeldung wählen Sie Ihre Branche.	При регистрации вы выбираете отрасль.	تختار قطاعك عند التسجيل.

@@ -1,0 +1,258 @@
+1	Barber and Hair Salon Booking Software | Tıkır	Termin- und Kassenprogramm für Friseure und Barbershops | Tıkır	Программа записи для барбершопов и парикмахерских | Tıkır	برنامج مواعيد للحلاقين وصالونات الشعر | Tıkır
+2	Booking and checkout software for barbers and hair salons: chair and stylist tracking, walk-in queue, client notes and win-back for clients who haven't been in for a while.	Termin- und Kassenprogramm für Friseure und Barbershops: Stuhl- und Mitarbeiterplanung, Warteschlange, Kundennotizen und Erinnerung an Kunden, die lange nicht da waren.	Программа записи и кассы для барбершопов и парикмахерских: мастера и кресла, живая очередь, заметки о клиентах и возврат клиентов, которые давно не приходили.	برنامج مواعيد وكاشير للحلاقين وصالونات الشعر: متابعة الكراسي والحلاقين، طابور الانتظار، ملاحظات العملاء واستعادة العملاء الذين انقطعوا منذ فترة.
+3	Tıkır: POS, checkout and business management software	Tıkır: Kassen-, Bestell- und Betriebsverwaltungsprogramm	Tıkır: программа для заказов, кассы и управления бизнесом	Tıkır: برنامج الطلبات والكاشير وإدارة الأعمال
+4	Home	Startseite	Главная	الرئيسية
+5	Industries	Branchen	Отрасли	القطاعات
+6	Barber and hair salon	Friseur und Barbershop	Барбершоп и парикмахерская	الحلاقة وصالونات الشعر
+7	Tıkır	Tıkır	Tıkır	Tıkır
+8	SC Mobile Studio	SC Mobile Studio	SC Mobile Studio	SC Mobile Studio
+9	Are appointment reminders sent to clients automatically?	Werden Terminerinnerungen automatisch verschickt?	Напоминания о записи отправляются автоматически?	هل تُرسل تذكيرات المواعيد للعملاء تلقائياً؟
+10	No. Messages go through a WhatsApp link; your staff send each one themselves with a single tap.	Nein. Nachrichten laufen über einen WhatsApp-Link; Ihr Team verschickt jede einzelne selbst mit einem Tippen.	Нет. Сообщения отправляются по ссылке WhatsApp; каждое из них ваш сотрудник отправляет сам одним касанием.	لا. تُرسل الرسائل عبر رابط واتساب، ويرسل موظفوك كل رسالة بأنفسهم بلمسة واحدة.
+11	I have several barbers. Can each of them see their own calendar?	Ich habe mehrere Mitarbeiter. Sieht jeder seinen eigenen Kalender?	У меня несколько мастеров. Каждый может видеть свой календарь?	لدي أكثر من حلاق، هل يرى كل منهم تقويمه الخاص؟
+12	Yes. Each barber signs in from their own phone with their own permissions and sees their own appointments.	Ja. Jeder meldet sich mit dem eigenen Telefon und eigenen Rechten an und sieht seine eigenen Termine.	Да. Каждый мастер входит со своего телефона со своими правами и видит свои записи.	نعم. يدخل كل حلاق من هاتفه بصلاحياته الخاصة ويرى مواعيده.
+13	Does it work for hair salons too?	Funktioniert es auch für Friseursalons?	Подходит ли программа для салонов красоты?	هل يناسب صالونات تصفيف الشعر أيضاً؟
+14	Yes. Barbers and hair salons use the same panel: bookings by stylist and chair, walk-in queue, client notes.	Ja. Barbershops und Friseursalons nutzen dasselbe Panel: Termine pro Mitarbeiter und Stuhl, Warteschlange, Kundennotizen.	Да. Барбершопы и парикмахерские используют одну панель: запись по мастерам и креслам, очередь, заметки о клиентах.	نعم. يستخدم الحلاقون وصالونات الشعر اللوحة نفسها: مواعيد حسب الحلاق والكرسي، طابور، ملاحظات العملاء.
+15	Can I sell products too?	Kann ich auch Produkte verkaufen?	Можно ли продавать товары?	هل يمكنني بيع المنتجات أيضاً؟
+16	Yes. You sell products like shampoo or wax on the same receipt as the service; stock goes down on its own.	Ja. Shampoo, Wachs und Co. verkaufen Sie auf demselben Beleg wie die Dienstleistung; der Bestand wird automatisch abgebucht.	Да. Шампунь, воск и другие товары продаются в одном чеке с услугой; остаток списывается сам.	نعم. تبيع منتجات مثل الشامبو والواكس في الفاتورة نفسها مع الخدمة، وينقص المخزون تلقائياً.
+17	Skip to content	Zum Inhalt springen	Перейти к содержанию	انتقل إلى المحتوى
+18	Tıkır home	Tıkır Startseite	Главная Tıkır	الصفحة الرئيسية لـ Tıkır
+19	T	T	T	T
+20	Main menu	Hauptmenü	Главное меню	القائمة الرئيسية
+21	Features	Funktionen	Возможности	المزايا
+22	Pricing	Preise	Цены	الأسعار
+23	Security	Sicherheit	Безопасность	الأمان
+24	Guide	Ratgeber	Гид	الدليل
+25	Contact	Kontakt	Контакты	اتصل بنا
+26	Search	Suche	Поиск	بحث
+27	Search (Ctrl+K)	Suche (Strg+K)	Поиск (Ctrl+K)	بحث (Ctrl+K)
+28	⌘K	⌘K	⌘K	⌘K
+29	Language: English	Sprache: Deutsch	Язык: русский	اللغة: العربية
+30	TR	TR	TR	TR
+31	Türkçe	Türkçe	Türkçe	Türkçe
+32	English	English	English	English
+33	Deutsch	Deutsch	Deutsch	Deutsch
+34	Sign in	Anmelden	Войти	تسجيل الدخول
+35	Open menu	Menü öffnen	Открыть меню	فتح القائمة
+36	Product menu	Produktmenü	Меню продукта	قائمة المنتج
+37	Overview	Überblick	Обзор	نظرة عامة
+38	Open product menu	Produktmenü öffnen	Открыть меню продукта	فتح قائمة المنتج
+39	Get in touch	Kontakt	Связаться	تواصل معنا
+40	/ Barber and hair salon	/ Friseur und Barbershop	/ Барбершоп и парикмахерская	/ الحلاقة وصالونات الشعر
+41	Booking and checkout software for barbers and hair salons	Termin- und Kassenprogramm für Friseure und Barbershops	Программа записи и кассы для барбершопов и парикмахерских	برنامج مواعيد وكاشير للحلاقين وصالونات الشعر
+42	Bookings live in a notebook, and the client in the chair waits while the phone rings. How much work each barber did is worked out at month end, and nobody remembers the client who hasn't been in for ages.	Termine stehen im Heft, und der Kunde im Stuhl wartet, während das Telefon klingelt. Wer wie viel gearbeitet hat, wird erst am Monatsende ausgerechnet, und an Kunden, die lange nicht da waren, denkt niemand.	Запись ведётся в тетради, а клиент в кресле ждёт, пока звонит телефон. Сколько сделал каждый мастер, считают в конце месяца, а о клиенте, который давно не приходил, никто не вспоминает.	المواعيد في دفتر، والعميل على الكرسي ينتظر بينما يرن الهاتف. يُحسب عمل كل حلاق في نهاية الشهر، ولا أحد يتذكر العميل الذي انقطع منذ زمن.
+43	Request a demo	Demo anfragen	Запросить демо	اطلب عرضاً
+44	Tıkır · Appointments	Tıkır · Termine	Tıkır · Записи	Tıkır · المواعيد
+45	Appointments screen	Terminansicht	Экран записей	شاشة المواعيد
+46	DEMO	DEMO	DEMO	DEMO
+47	Second screen on a tablet	Zweiter Bildschirm auf dem Tablet	Второй экран на планшете	شاشة ثانية على الجهاز اللوحي
+48	Screens from the real app · business names and amounts are examples · interface in Turkish	Bildschirme aus der echten App · Namen und Beträge sind Beispiele · Oberfläche auf Türkisch	Экраны из настоящего приложения · названия и суммы — примеры · интерфейс на турецком	شاشات من التطبيق الحقيقي · الأسماء والمبالغ أمثلة · الواجهة باللغة التركية
+49	In short	Kurz gesagt	Коротко	باختصار
+50	When the phone rings, the free slot is ready. The client's last cut is noted. Someone who hasn't been in for a while gets a reminder with one tap.	Klingelt das Telefon, ist der freie Termin schon da. Der letzte Schnitt des Kunden ist notiert. Wer lange nicht da war, wird mit einem Tippen erinnert.	Звонит телефон — свободное время уже видно. Прошлая стрижка клиента записана. Тому, кто давно не приходил, напоминают одним касанием.	عندما يرن الهاتف يكون الموعد الفارغ جاهزاً. قصة العميل السابقة مسجلة. ومن انقطع منذ فترة يُذكَّر بلمسة واحدة.
+51	The solution	Die Lösung	Решение	الحل
+52	What's there for barbers and hair salons?	Was bietet Tıkır Friseuren und Barbershops?	Что есть для барбершопов и парикмахерских?	ماذا يقدم Tıkır للحلاقين وصالونات الشعر؟
+53	Bookings by stylist and chair	Termine pro Mitarbeiter und Stuhl	Запись по мастерам и креслам	مواعيد حسب الحلاق والكرسي
+54	Each stylist's and chair's day appears in its own column. You find a free slot at a glance, and overlapping bookings can't be made.	Der Tag jedes Mitarbeiters und jedes Stuhls steht in einer eigenen Spalte. Freie Zeiten sieht man auf einen Blick, Doppelbuchungen sind ausgeschlossen.	День каждого мастера и кресла — в отдельной колонке. Свободное время видно сразу, пересекающиеся записи создать нельзя.	يظهر يوم كل حلاق وكل كرسي في عمود مستقل. تجد الموعد الفارغ بنظرة واحدة، ولا يمكن حجز موعدين متداخلين.
+55	A queue for walk-ins	Warteschlange für Laufkundschaft	Очередь для клиентов без записи	طابور للزبائن دون موعد
+56	A client who walks in is added to the queue; you see which stylist will be free and when.	Wer ohne Termin kommt, wird in die Warteschlange eingetragen; man sieht, welcher Mitarbeiter wann frei wird.	Клиент без записи встаёт в очередь; видно, какой мастер и когда освободится.	يُسجَّل الزبون القادم دون موعد في الطابور، وترى أي حلاق سيتفرغ ومتى.
+57	Client notes	Kundennotizen	Заметки о клиентах	ملاحظات العملاء
+58	Which cut, which clipper guard, which colour. Clients don't have to explain the same thing again on their next visit.	Welcher Schnitt, welche Aufsatzlänge, welche Farbe. Der Kunde muss beim nächsten Besuch nicht alles neu erklären.	Какая стрижка, какая насадка, какой цвет. В следующий раз клиенту не придётся объяснять всё заново.	أي قصة، وأي رقم ماكينة، وأي صبغة. لا يضطر العميل لشرح الأمر نفسه في زيارته التالية.
+59	Win-back message	Erinnerungsnachricht	Сообщение-напоминание	رسالة استعادة العملاء
+60	Clients who haven't been in for a while are listed; staff send a reminder over WhatsApp with one tap.	Kunden, die lange nicht da waren, werden aufgelistet; das Team schickt mit einem Tippen eine Erinnerung per WhatsApp.	Клиенты, которые давно не приходили, собраны в список; сотрудник отправляет напоминание в WhatsApp одним касанием.	تُعرض قائمة بالعملاء الذين انقطعوا منذ فترة، ويرسل الموظف تذكيراً عبر واتساب بلمسة واحدة.
+61	Stylist performance and commission	Mitarbeiterleistung und Provision	Работа мастеров и премии	أداء الحلاقين والعمولات
+62	Each stylist's work and revenue are recorded, so timesheets and commission don't cause arguments at month end.	Arbeit und Umsatz jedes Mitarbeiters sind erfasst; Stundenzettel und Provision sorgen am Monatsende nicht für Streit.	Работа и выручка каждого мастера записаны, поэтому табель и премии в конце месяца не вызывают споров.	يُسجَّل عمل كل حلاق وإيراده، فلا يثير جدول الدوام والعمولة جدالاً في نهاية الشهر.
+63	Quick sale and end of day	Schnellverkauf und Tagesabschluss	Быстрая продажа и закрытие дня	بيع سريع وإغلاق اليوم
+64	Services and products on the same receipt; cash, card and split payment. The end-of-day summary is ready.	Dienstleistung und Produkte auf einem Beleg; bar, Karte und gemischt. Die Tagesübersicht ist fertig.	Услуги и товары в одном чеке; наличные, карта и смешанная оплата. Итоги дня готовы.	الخدمات والمنتجات في فاتورة واحدة؛ نقداً أو بالبطاقة أو دفع مختلط. ملخص نهاية اليوم جاهز.
+65	Gift card	Geschenkkarte	Подарочная карта	بطاقة هدية
+66	You sell gift cards; a card can be used in part and its balance is tracked.	Sie verkaufen Geschenkkarten; eine Karte kann teilweise eingelöst werden, das Guthaben wird verfolgt.	Вы продаёте подарочные карты; карту можно использовать частично, остаток отслеживается.	تبيع بطاقات الهدايا؛ يمكن استخدام البطاقة جزئياً ويُتابَع رصيدها.
+67	Loyalty points	Treuepunkte	Бонусные баллы	نقاط الولاء
+68	You set up points and offers for regular clients.	Für Stammkunden legen Sie Punkte und Aktionen fest.	Для постоянных клиентов вы настраиваете баллы и акции.	تحدد نقاطاً وعروضاً للعملاء الدائمين.
+69	Real screens	Echte Bildschirme	Настоящие экраны	شاشات حقيقية
+70	Browse the screens.	Blättern Sie durch die Bildschirme.	Пролистайте экраны.	تصفح الشاشات.
+71	Chair board	Stuhlübersicht	Табло кресел	لوحة الكراسي
+72	Who is free, who is with a client, when they'll be free; who's next.	Wer frei ist, wer gerade bedient, wann jemand frei wird; wer als Nächstes dran ist.	Кто свободен, кто с клиентом, когда освободится; кто следующий.	من المتاح، ومن مع عميل، ومتى يتفرغ؛ ومن التالي.
+73	Calendar	Kalender	Календарь	التقويم
+74	Appointments and reminders day by day.	Termine und Erinnerungen Tag für Tag.	Записи и напоминания по дням.	المواعيد والتذكيرات يوماً بيوم.
+75	Tıkır · Chair board	Tıkır · Stuhlübersicht	Tıkır · Табло кресел	Tıkır · لوحة الكراسي
+76	Images were taken from Tıkır's test environment; business names, people and amounts are examples. To try it yourself,	Die Bilder stammen aus der Testumgebung von Tıkır; Namen, Personen und Beträge sind Beispiele. Zum Selbstausprobieren	Изображения взяты из тестовой среды Tıkır; названия, люди и суммы — примеры. Чтобы попробовать самому,	الصور مأخوذة من بيئة الاختبار في Tıkır؛ أسماء الأعمال والأشخاص والمبالغ أمثلة. لتجربته بنفسك
+77	open the live demo	öffnen Sie die Live-Demo	откройте живое демо	افتح العرض المباشر
+78	.	.	.	.
+79	A day with Tıkır	Ein Tag mit Tıkır	Ваш день	يومك
+80	From morning to closing.	Vom Morgen bis zum Feierabend.	С утра до закрытия.	من الصباح حتى الإغلاق.
+81	Morning	Morgens	Утро	الصباح
+82	The day's bookings are on screen, stylist by stylist. Staff see their shift on their phone.	Die Termine des Tages stehen pro Mitarbeiter auf dem Bildschirm. Das Team sieht seine Schicht auf dem Handy.	Записи на день видны по мастерам. Сотрудники видят свою смену в телефоне.	مواعيد اليوم على الشاشة حلاقاً حلاقاً. يرى الموظفون مناوبتهم على هواتفهم.
+83	During the day	Tagsüber	В течение дня	خلال اليوم
+84	A free slot is found right away for a caller; walk-ins are added to the queue.	Für Anrufer ist sofort ein freier Termin gefunden; Laufkundschaft kommt in die Warteschlange.	Звонящему клиенту сразу находится свободное время; пришедшие без записи встают в очередь.	يُعثر فوراً على موعد فارغ للمتصل، ويُسجَّل القادم دون موعد في الطابور.
+85	In the chair	Im Stuhl	В кресле	على الكرسي
+86	The client's note opens: which cut and which colour were done last time.	Die Kundennotiz öffnet sich: welcher Schnitt und welche Farbe beim letzten Mal.	Открывается заметка: какая стрижка и какой цвет были в прошлый раз.	تُفتح ملاحظة العميل: أي قصة وأي صبغة في المرة السابقة.
+87	Evening	Abends	Вечер	المساء
+88	The till is closed and the work and revenue report per stylist is ready. Reminders go out to clients who haven't been in for a while.	Die Kasse wird geschlossen, der Arbeits- und Umsatzbericht pro Mitarbeiter ist fertig. Kunden, die lange nicht da waren, bekommen eine Erinnerung.	Касса закрыта, отчёт по работе и выручке мастеров готов. Давно не приходившим клиентам отправляются напоминания.	يُغلق الصندوق ويكون تقرير العمل والإيراد لكل حلاق جاهزاً. وتُرسل تذكيرات للعملاء المنقطعين.
+89	industry-specific panels	branchenspezifische Panels	отраслевых панелей	لوحة مخصصة للقطاعات
+90	Each industry sees its own screens.	Jede Branche sieht ihre eigenen Bildschirme.	Каждая отрасль видит свои экраны.	كل قطاع يرى شاشاته الخاصة.
+91	QR menu languages	Sprachen im QR-Menü	языков QR-меню	لغات في قائمة QR
+92	TR, EN, DE, RU and AR.	TR, EN, DE, RU und AR.	TR, EN, DE, RU и AR.	TR وEN وDE وRU وAR.
+93	allergen and diet labels	Allergen- und Ernährungslabels	меток аллергенов и диет	وسماً للحساسية والحمية
+94	Guests can filter the menu.	Gäste können die Karte filtern.	Гости могут фильтровать меню.	يمكن للضيف تصفية القائمة.
+95	devices, one account	Geräte, ein Konto	устройства, один аккаунт	أجهزة بحساب واحد
+96	Computer, tablet, phone.	Computer, Tablet, Telefon.	Компьютер, планшет, телефон.	كمبيوتر، جهاز لوحي، هاتف.
+97	Frequently asked questions	Häufige Fragen	Частые вопросы	الأسئلة الشائعة
+98	Have another question?	Noch eine Frage?	Остались вопросы?	لديك سؤال آخر؟
+99	Write to us	Schreiben Sie uns	Напишите нам	راسلنا
+100	Related pages	Verwandte Seiten	Похожие страницы	صفحات ذات صلة
+101	Car wash	Autowäsche	Автомойка	غسيل السيارات
+102	Bay tracking, washer commissions.	Waschplatz-Übersicht, Provisionen.	Учёт боксов, премии мойщиков.	متابعة الأحواض وعمولات العمال.
+103	Go to page	Zur Seite	Перейти	انتقل إلى الصفحة
+104	Phone repair shop	Handy-Reparatur	Ремонт телефонов	صيانة الهواتف
+105	Device intake, IMEI, job tracking.	Geräteannahme, IMEI, Auftragsverfolgung.	Приём устройств, IMEI, учёт работ.	استلام الأجهزة، IMEI، متابعة الأعمال.
+106	All industries	Alle Branchen	Все отрасли	كل القطاعات
+107	19 industry-specific panels.	19 branchenspezifische Panels.	19 отраслевых панелей.	19 لوحة مخصصة للقطاعات.
+108	From the guide	Aus dem Ratgeber	Из гида	من الدليل
+109	Bookings and win-back to cut empty chairs at the barber's	Termine und Erinnerungen gegen leere Stühle beim Friseur	Запись и напоминания, чтобы кресла в барбершопе не пустовали	المواعيد واستعادة العملاء لتقليل الكراسي الفارغة عند الحلاق
+110	5 min read	5 Min. Lesezeit	5 мин чтения	قراءة 5 دقائق
+111	Moving your tab book to digital: step by step	Das Anschreibeheft digitalisieren: Schritt für Schritt	Тетрадь долгов в цифре: шаг за шагом	نقل دفتر الديون إلى الرقمي: خطوة بخطوة
+112	Get started today.	Starten Sie noch heute.	Начните сегодня.	ابدأ اليوم.
+113	Open your account and pick your industry.	Konto eröffnen, Branche wählen.	Откройте аккаунт и выберите отрасль.	افتح حسابك واختر قطاعك.
+114	Or let us show you the software live first.	Oder wir zeigen Ihnen das Programm zuerst live.	Или сначала мы покажем программу вживую.	أو دعنا نعرض لك البرنامج مباشرة أولاً.
+115	No installation	Keine Installation	Без установки	دون تثبيت
+116	19 industry-specific panels	19 branchenspezifische Panels	19 отраслевых панелей	19 لوحة مخصصة للقطاعات
+117	Easy move from Excel	Einfacher Umstieg mit Excel	Простой переход из Excel	انتقال سهل من Excel
+118	Names and figures on the screens are examples. The app interface is in Turkish.	Namen und Zahlen auf den Bildschirmen sind Beispiele. Die App-Oberfläche ist auf Türkisch.	Имена и цифры на экранах — примеры. Интерфейс приложения на турецком.	الأسماء والأرقام في الشاشات أمثلة. واجهة التطبيق باللغة التركية.
+119	Secure server · Encrypted connection (HTTPS) · Your data is stored in a secure environment	Sicherer Server · Verschlüsselte Verbindung (HTTPS) · Ihre Daten werden in einer sicheren Umgebung gespeichert	Защищённый сервер · Шифрованное соединение (HTTPS) · Данные хранятся в защищённой среде	خادم آمن · اتصال مشفر (HTTPS) · تُحفظ بياناتك في بيئة آمنة
+120	Product	Produkt	Продукт	المنتج
+121	What's new	Neuigkeiten	Новое	الجديد
+122	Live demo	Live-Demo	Живое демо	عرض مباشر
+123	Needs check	Bedarfsanalyse	Подбор решения	تحليل الاحتياجات
+124	QR menu	QR-Menü	QR-меню	قائمة QR
+125	Business guide	Ratgeber	Гид для бизнеса	دليل الأعمال
+126	Restaurant	Restaurant	Ресторан	المطاعم
+127	Café	Café	Кафе	المقاهي
+128	Bakery	Bäckerei und Konditorei	Кондитерская	المخابز والحلويات
+129	Grocery store	Markt	Магазин	البقالة
+130	Clothing and boutique	Bekleidung und Boutique	Одежда и бутик	الملابس والبوتيكات
+131	Repair shop	Reparatur-Service	Сервисный центр	مراكز الصيانة
+132	Hotel and guesthouse	Hotel und Pension	Гостиница и гостевой дом	الفنادق ودور الضيافة
+133	Company	Unternehmen	Компания	الشركة
+134	Contact and demo	Kontakt und Demo	Контакты и демо	التواصل والعرض
+135	Privacy notice (KVKK)	Datenschutzhinweis (KVKK)	Уведомление о данных (KVKK)	إشعار الخصوصية (KVKK)
+136	Cookie policy	Cookie-Richtlinie	Политика cookies	سياسة ملفات الارتباط
+137	Terms of use	Nutzungsbedingungen	Условия использования	شروط الاستخدام
+138	Reach us	So erreichen Sie uns	Свяжитесь с нами	تواصل معنا
+139	Phone	Telefon	Телефон	الهاتف
+140	WhatsApp	WhatsApp	WhatsApp	واتساب
+141	Email	E-Mail	Эл. почта	البريد الإلكتروني
+142	Developed in Türkiye by SC Mobile Studio	Entwickelt in der Türkei von SC Mobile Studio	Разработано в Турции командой SC Mobile Studio	طُوِّر في تركيا بواسطة SC Mobile Studio
+143	No installation · Runs in the browser	Keine Installation · Läuft im Browser	Без установки · Работает в браузере	دون تثبيت · يعمل في المتصفح
+144	Write on WhatsApp	Per WhatsApp schreiben	Написать в WhatsApp	راسلنا على واتساب
+145	Close bar	Leiste schließen	Закрыть панель	إغلاق الشريط
+146	Screen up close	Bildschirm in Großansicht	Экран крупно	الشاشة عن قرب
+147	Computer	Computer	Компьютер	كمبيوتر
+148	Close	Schließen	Закрыть	إغلاق
+149	Screens are drawn with sample data. On a phone you can swipe sideways.	Die Bildschirme sind mit Beispieldaten gezeichnet. Auf dem Handy können Sie seitlich wischen.	Экраны нарисованы с примерами данных. На телефоне можно листать вбок.	رُسمت الشاشات ببيانات تجريبية. على الهاتف يمكنك التمرير جانبياً.
+150	Before you go: would you like to see the software live?	Bevor Sie gehen: Möchten Sie das Programm live sehen?	Прежде чем уйти: хотите увидеть программу вживую?	قبل أن تغادر: هل تود رؤية البرنامج مباشرة؟
+151	Let us show you the software and answer your questions as we go.	Wir zeigen Ihnen das Programm und beantworten dabei Ihre Fragen.	Мы покажем программу и сразу ответим на ваши вопросы.	دعنا نعرض لك البرنامج ونجيب عن أسئلتك أثناء ذلك.
+152	Live demo: try the software now | Tıkır	Live-Demo: Programm jetzt ausprobieren | Tıkır	Живое демо: попробуйте программу сейчас | Tıkır	عرض مباشر: جرّب البرنامج الآن | Tıkır
+153	Open the Tıkır live demo without signing up: make sales, open tables and check reports with sample data for a restaurant, grocery store, kiosk and hair salon.	Öffnen Sie die Tıkır Live-Demo ohne Anmeldung: Verkaufen, Tische öffnen und Berichte ansehen – mit Beispieldaten für Restaurant, Markt, Kiosk und Friseur.	Откройте живое демо Tıkır без регистрации: продавайте, открывайте столы и смотрите отчёты на примерах ресторана, магазина, табачного киоска и парикмахерской.	افتح العرض المباشر لـ Tıkır دون تسجيل: نفّذ مبيعات وافتح طاولات واطلع على التقارير ببيانات تجريبية لمطعم وبقالة وكشك وصالون.
+154	Do I need to sign up to use the demo?	Muss ich mich für die Demo registrieren?	Нужна ли регистрация для демо?	هل أحتاج إلى التسجيل لاستخدام العرض؟
+155	No. Pick an industry and an account full of sample data opens directly. We don't ask for a name, phone or email.	Nein. Wählen Sie eine Branche, und ein Konto voller Beispieldaten öffnet sich direkt. Wir fragen weder Name, Telefon noch E-Mail ab.	Нет. Выберите отрасль, и сразу откроется аккаунт с примерами данных. Мы не просим имя, телефон или почту.	لا. اختر قطاعاً فيُفتح حساب مليء بالبيانات التجريبية مباشرة. لا نطلب اسماً أو هاتفاً أو بريداً.
+156	Is what I do in the demo saved anywhere?	Wird gespeichert, was ich in der Demo mache?	Сохраняется ли то, что я делаю в демо?	هل يُحفظ ما أفعله في العرض في مكان ما؟
+157	No. Demo data is kept only in the browser you use; it doesn't reach us. You can reset the demo data from the Settings screen any time.	Nein. Demodaten bleiben nur in Ihrem Browser und erreichen uns nicht. Unter Einstellungen können Sie die Demodaten jederzeit zurücksetzen.	Нет. Данные демо хранятся только в вашем браузере и к нам не попадают. Их можно в любой момент сбросить в настройках.	لا. تبقى بيانات العرض في متصفحك فقط ولا تصل إلينا. يمكنك إعادتها إلى حالتها الأولى من شاشة الإعدادات في أي وقت.
+158	Is the demo the same as the real software?	Ist die Demo identisch mit dem echten Programm?	Демо такое же, как настоящая программа?	هل العرض مطابق للبرنامج الحقيقي؟
+159	The demo is a preview that runs on sample data to show how the software flows; some screens may look different from the real software. Payments, printers, SMS and platform connections are off in the demo. If you'd like a setup for your own business, get in touch with us.	Die Demo ist eine Vorschau mit Beispieldaten, die den Ablauf zeigt; manche Bildschirme können vom echten Programm abweichen. Zahlung, Drucker, SMS und Plattformanbindungen sind in der Demo aus. Für eine Einrichtung für Ihren Betrieb kontaktieren Sie uns.	Демо — это предпросмотр на примерах данных, показывающий логику работы; некоторые экраны могут отличаться от настоящей программы. Оплата, принтеры, SMS и подключения к платформам в демо отключены. Если нужна настройка для вашего бизнеса, свяжитесь с нами.	العرض معاينة تعمل ببيانات تجريبية لإظهار سير البرنامج، وقد تختلف بعض الشاشات عن البرنامج الحقيقي. الدفع والطابعات والرسائل وربط المنصات معطلة في العرض. إن أردت إعداداً لعملك فتواصل معنا.
+160	Does it work on a phone?	Funktioniert es auf dem Handy?	Работает ли на телефоне?	هل يعمل على الهاتف؟
+161	Yes. The demo opens in the browser on a phone, tablet or computer. The menu opens with the button at the top left.	Ja. Die Demo öffnet sich im Browser auf Handy, Tablet und Computer. Das Menü öffnet sich mit der Schaltfläche oben links.	Да. Демо открывается в браузере на телефоне, планшете и компьютере. Меню открывается кнопкой в левом верхнем углу.	نعم. يُفتح العرض من المتصفح على الهاتف والجهاز اللوحي والكمبيوتر. تُفتح القائمة بالزر في أعلى اليسار.
+162	/ Live demo	/ Live-Demo	/ Живое демо	/ عرض مباشر
+163	Live demo · no sign-up	Live-Demo · ohne Anmeldung	Живое демо · без регистрации	عرض مباشر · دون تسجيل
+164	Use the software yourself, right now	Nutzen Sie das Programm jetzt selbst	Попробуйте программу сами прямо сейчас	استخدم البرنامج بنفسك الآن
+165	A business full of sample data opens. Make a sale, open a table, send an order to the kitchen, check the end-of-day report; all in your browser.	Ein Betrieb voller Beispieldaten öffnet sich. Verkaufen, Tisch öffnen, Bestellung an die Küche schicken, Tagesbericht ansehen – alles im Browser.	Открывается бизнес с примерами данных. Продайте, откройте стол, отправьте заказ на кухню, посмотрите отчёт за день — всё в браузере.	يُفتح عمل مليء بالبيانات التجريبية. بِع، وافتح طاولة، وأرسل الطلب إلى المطبخ، وراجع تقرير نهاية اليوم؛ كل ذلك في متصفحك.
+166	Open the restaurant demo	Restaurant-Demo öffnen	Открыть демо ресторана	افتح عرض المطعم
+167	Pick another industry	Andere Branche wählen	Выбрать другую отрасль	اختر قطاعاً آخر
+168	No sign-up, no installation	Keine Anmeldung, keine Installation	Без регистрации и установки	دون تسجيل أو تثبيت
+169	Works on a phone too	Läuft auch auf dem Handy	Работает и на телефоне	يعمل على الهاتف أيضاً
+170	Data stays only in your browser	Daten nur in Ihrem Browser	Данные только в вашем браузере	البيانات في متصفحك فقط
+171	Live demo: restaurant panel	Live-Demo: Restaurant-Panel	Живое демо: панель ресторана	عرض مباشر: لوحة المطعم
+172	Live demo: quick sale on a phone	Live-Demo: Schnellverkauf auf dem Handy	Живое демо: быстрая продажа на телефоне	عرض مباشر: بيع سريع على الهاتف
+173	Open the demo	Demo öffnen	Открыть демо	افتح العرض
+174	Real app	Echte App	Настоящее приложение	التطبيق الحقيقي
+175	Sign in to Tıkır itself with a demo account	Melden Sie sich mit einem Demokonto direkt bei Tıkır an	Войдите в сам Tıkır с демо-аккаунтом	ادخل إلى Tıkır نفسه بحساب تجريبي
+176	The version of the software running on the real server opens with a sample business's data. No sign-up needed; what you do on the demo account doesn't touch real businesses. The app interface is in Turkish.	Die Version des Programms auf dem echten Server öffnet sich mit den Daten eines Beispielbetriebs. Keine Anmeldung nötig; was Sie im Demokonto tun, berührt keine echten Betriebe. Die App-Oberfläche ist auf Türkisch.	Открывается версия программы на настоящем сервере с данными примерного бизнеса. Регистрация не нужна; действия в демо-аккаунте не затрагивают реальные бизнесы. Интерфейс приложения на турецком.	تُفتح نسخة البرنامج العاملة على الخادم الحقيقي ببيانات عمل تجريبي. لا حاجة للتسجيل، وما تفعله في الحساب التجريبي لا يمس الأعمال الحقيقية. واجهة التطبيق باللغة التركية.
+177	User	Benutzer	Пользователь	المستخدم
+178	Copy	Kopieren	Копировать	نسخ
+179	Password	Passwort	Пароль	كلمة المرور
+180	Sign in with the demo account	Mit Demokonto anmelden	Войти с демо-аккаунтом	ادخل بالحساب التجريبي
+181	Opens in a new tab	Öffnet in neuem Tab	Откроется в новой вкладке	يُفتح في علامة تبويب جديدة
+182	Which business would you like to try?	Welchen Betrieb möchten Sie ausprobieren?	Какой бизнес хотите попробовать?	أي عمل تود تجربته؟
+183	Each demo account opens with its own industry's screens. You can leave the demo and switch to another industry whenever you like.	Jedes Demokonto öffnet sich mit den Bildschirmen seiner Branche. Sie können die Demo jederzeit verlassen und die Branche wechseln.	Каждый демо-аккаунт открывается с экранами своей отрасли. Вы можете в любой момент выйти и перейти к другой отрасли.	يُفتح كل حساب تجريبي بشاشات قطاعه. يمكنك الخروج من العرض والانتقال إلى قطاع آخر متى شئت.
+184	Lezzet Durağı demo screen	Demo-Bildschirm Lezzet Durağı	Демо-экран Lezzet Durağı	شاشة عرض Lezzet Durağı
+185	Restaurant · café · kebab shop	Restaurant · Café · Dönerladen	Ресторан · кафе · шаурмичная	مطعم · مقهى · شاورما
+186	Lezzet Durağı	Lezzet Durağı	Lezzet Durağı	Lezzet Durağı
+187	Floor plan for hall and terrace	Tischplan für Saal und Terrasse	План зала и террасы	مخطط طاولات للصالة والتراس
+188	Kitchen display and order tracking	Küchenbildschirm und Bestellverfolgung	Кухонный экран и отслеживание заказов	شاشة المطبخ ومتابعة الطلبات
+189	Delivery, takeaway, platform orders	Lieferung, Abholung, Plattformbestellungen	Доставка, самовывоз, заказы с платформ	التوصيل والاستلام وطلبات المنصات
+190	QR menu and reservations	QR-Menü und Reservierungen	QR-меню и бронирования	قائمة QR والحجوزات
+191	Open this demo	Diese Demo öffnen	Открыть это демо	افتح هذا العرض
+192	Yıldız Market demo screen	Demo-Bildschirm Yıldız Market	Демо-экран Yıldız Market	شاشة عرض Yıldız Market
+193	Grocery · deli · shop	Markt · Feinkost · Laden	Магазин · гастрономия · лавка	بقالة · أطعمة جاهزة · متجر
+194	Yıldız Market	Yıldız Market	Yıldız Market	Yıldız Market
+195	Fast barcode sales	Schneller Verkauf per Barcode	Быстрая продажа по штрихкоду	بيع سريع بالباركود
+196	Stock, suppliers and low-stock alerts	Bestand, Lieferanten und Mindestbestandswarnung	Склад, поставщики и оповещение о минимальном остатке	المخزون والموردون وتنبيه المخزون الحرج
+197	Tabs and customer cards	Anschreiben und Kundenkarten	Долги и карточки клиентов	الديون وبطاقات العملاء
+198	Promotions and sales report	Aktionen und Verkaufsbericht	Акции и отчёт о продажах	العروض وتقرير المبيعات
+199	Gece Tekel Bayi demo screen	Demo-Bildschirm Gece Tekel Bayi	Демо-экран Gece Tekel Bayi	شاشة عرض Gece Tekel Bayi
+200	Kiosk · snack bar	Kiosk · Imbiss	Табачный киоск · буфет	كشك · بوفيه
+201	Gece Tekel Bayi	Gece Tekel Bayi	Gece Tekel Bayi	Gece Tekel Bayi
+202	Fast till and end of day	Schnelle Kasse und Tagesabschluss	Быстрая касса и закрытие дня	كاشير سريع وإغلاق اليوم
+203	Stock tracking and counts	Bestandsführung und Inventur	Учёт остатков и инвентаризация	متابعة المخزون والجرد
+204	Tab book	Anschreibeheft	Тетрадь долгов	دفتر الديون
+205	Shifts and staff	Schichten und Personal	Смены и персонал	المناوبات والموظفون
+206	Makas Kuaför demo screen	Demo-Bildschirm Makas Kuaför	Демо-экран Makas Kuaför	شاشة عرض Makas Kuaför
+207	Barber · hair salon · beauty	Barbershop · Friseur · Kosmetik	Барбершоп · парикмахерская · красота	حلاقة · تصفيف شعر · تجميل
+208	Makas Kuaför	Makas Kuaför	Makas Kuaför	Makas Kuaför
+209	Booking calendar	Terminkalender	Календарь записей	تقويم المواعيد
+210	Service and product sales	Verkauf von Leistungen und Produkten	Продажа услуг и товаров	بيع الخدمات والمنتجات
+211	Client history	Kundenhistorie	История клиента	سجل العميل
+212	Staff and shifts	Personal und Schichten	Персонал и смены	الموظفون والمناوبات
+213	Screens from the real app	Bildschirme aus der echten App	Экраны из настоящего приложения	شاشات من التطبيق الحقيقي
+214	Tıkır as it is today, screen by screen.	Tıkır, wie es heute ist – Bildschirm für Bildschirm.	Tıkır сегодня — экран за экраном.	Tıkır كما هو اليوم، شاشة بشاشة.
+215	These images were taken from the test environment of the Tıkır app, which is still being developed (version v2.06, December 2026). Business names, products and amounts are sample data; the DEMO label in the corner of each screen is a reminder. The app interface is in Turkish. The live demo above is a simplified preview that runs in your browser.	Diese Bilder stammen aus der Testumgebung der Tıkır-App, die weiterentwickelt wird (Version v2.06, Dezember 2026). Namen, Produkte und Beträge sind Beispieldaten; das DEMO-Etikett in der Ecke jedes Bildschirms erinnert daran. Die App-Oberfläche ist auf Türkisch. Die Live-Demo oben ist eine vereinfachte Vorschau, die in Ihrem Browser läuft.	Эти изображения взяты из тестовой среды приложения Tıkır, которое продолжает развиваться (версия v2.06, декабрь 2026). Названия, товары и суммы — примеры; об этом напоминает метка DEMO в углу каждого экрана. Интерфейс приложения на турецком. Живое демо выше — упрощённый предпросмотр, работающий в вашем браузере.	هذه الصور مأخوذة من بيئة اختبار تطبيق Tıkır الذي ما زال قيد التطوير (الإصدار v2.06، ديسمبر 2026). أسماء الأعمال والمنتجات والمبالغ بيانات تجريبية، وتذكّر بذلك علامة DEMO في زاوية كل شاشة. واجهة التطبيق باللغة التركية. أما العرض المباشر أعلاه فهو معاينة مبسطة تعمل في متصفحك.
+216	Filter screens	Bildschirme filtern	Фильтр экранов	تصفية الشاشات
+217	All	Alle	Все	الكل
+218	Sales and tables	Verkauf und Tische	Продажи и столы	المبيعات والطاولات
+219	Receipts and labels	Belege und Etiketten	Чеки и этикетки	الفواتير والملصقات
+220	Kitchen	Küche	Кухня	المطبخ
+221	Management	Verwaltung	Управление	الإدارة
+222	Hotel	Hotel	Гостиница	الفندق
+223	Overview: the day's summary: enlarge	Überblick: Tagesübersicht: vergrößern	Обзор: итоги дня: увеличить	نظرة عامة: ملخص اليوم: تكبير
+224	Overview: the day's summary (Tıkır, sample data)	Überblick: Tagesübersicht (Tıkır, Beispieldaten)	Обзор: итоги дня (Tıkır, примеры данных)	نظرة عامة: ملخص اليوم (Tıkır، بيانات تجريبية)
+225	Version v1.78	Version v1.78	Версия v1.78	الإصدار v1.78
+226	Overview: the day's summary	Überblick: Tagesübersicht	Обзор: итоги дня	نظرة عامة: ملخص اليوم
+227	Today's net sales and the daily target ring	Heutiger Nettoumsatz und Tageszielring	Чистые продажи за сегодня и кольцо дневной цели	صافي مبيعات اليوم وحلقة الهدف اليومي
+228	Hourly sales, payment methods, best sellers	Umsatz pro Stunde, Zahlungsarten, Bestseller	Продажи по часам, способы оплаты, хиты продаж	المبيعات بالساعة وطرق الدفع والأكثر مبيعاً
+229	Setup steps and the “On the calendar today” card	Einrichtungsschritte und die Karte „Heute im Kalender“	Шаги настройки и карточка «Сегодня в календаре»	خطوات الإعداد وبطاقة «اليوم في التقويم»
+230	Live floor plan: enlarge	Live-Tischplan: vergrößern	Живой план зала: увеличить	مخطط الطاولات المباشر: تكبير
+231	Live floor plan (Tıkır, sample data)	Live-Tischplan (Tıkır, Beispieldaten)	Живой план зала (Tıkır, примеры данных)	مخطط الطاولات المباشر (Tıkır، بيانات تجريبية)
+232	Version v1.79	Version v1.79	Версия v1.79	الإصدار v1.79
+233	Live floor plan	Live-Tischplan	Живой план зала	مخطط الطاولات المباشر
+234	Occupancy rate, open bills, average sitting time	Auslastung, offene Rechnungen, durchschnittliche Verweildauer	Загрузка, открытые счета, среднее время за столом	نسبة الإشغال والحسابات المفتوحة ومتوسط مدة الجلوس
+235	Ready, Calling and Bill badges	Abzeichen Fertig, Ruft und Rechnung	Значки «Готово», «Зовёт» и «Счёт»	شارات جاهز ويستدعي والحساب
+236	Tables over 1 hour turn orange, over 2 hours red	Tische über 1 Stunde orange, über 2 Stunden rot	Столы дольше 1 часа — оранжевые, дольше 2 часов — красные	الطاولة بعد ساعة برتقالية وبعد ساعتين حمراء
+237	Quick sale: favourites and best sellers: enlarge	Schnellverkauf: Favoriten und Bestseller: vergrößern	Быстрая продажа: избранное и хиты: увеличить	بيع سريع: المفضلة والأكثر مبيعاً: تكبير
+238	Quick sale: favourites and best sellers (Tıkır, sample data)	Schnellverkauf: Favoriten und Bestseller (Tıkır, Beispieldaten)	Быстрая продажа: избранное и хиты (Tıkır, примеры данных)	بيع سريع: المفضلة والأكثر مبيعاً (Tıkır، بيانات تجريبية)
+239	Quick sale: favourites and best sellers	Schnellverkauf: Favoriten und Bestseller	Быстрая продажа: избранное и хиты	بيع سريع: المفضلة والأكثر مبيعاً
+240	Starred products at the top of the list	Markierte Produkte oben in der Liste	Отмеченные товары в начале списка	المنتجات المميزة بنجمة في أعلى القائمة
+241	Cover charge, service fee and timed tables in the basket	Gedeck, Servicegebühr und Tische nach Zeit im Warenkorb	Куверт, сервисный сбор и почасовые столы в корзине	رسوم الخدمة والكوفير والطاولات بالوقت في السلة
+242	Search for a product or scan a barcode	Produkt suchen oder Barcode scannen	Найдите товар или отсканируйте штрихкод	ابحث عن منتج أو امسح الباركود
+243	Save and print: enlarge	Speichern und drucken: vergrößern	Сохранить и напечатать: увеличить	حفظ وطباعة: تكبير
+244	Save and print (Tıkır, sample data)	Speichern und drucken (Tıkır, Beispieldaten)	Сохранить и напечатать (Tıkır, примеры данных)	حفظ وطباعة (Tıkır، بيانات تجريبية)
+245	Version v1.83	Version v1.83	Версия v1.83	الإصدار v1.83
+246	Save and print	Speichern und drucken	Сохранить и напечатать	حفظ وطباعة
+247	The receipt prints on the connected printer without opening a window	Der Beleg kommt ohne Fenster aus dem verbundenen Drucker	Чек печатается на подключённом принтере без открытия окна	تُطبع الفاتورة على الطابعة المتصلة دون فتح نافذة
+248	The screen says “Receipt sent to the till printer”	Auf dem Bildschirm steht „Beleg an Kassendrucker gesendet“	На экране написано «Чек отправлен на кассовый принтер»	تظهر على الشاشة عبارة «أُرسلت الفاتورة إلى طابعة الكاشير»
+249	With two printers, grill items go to their own printer	Bei zwei Druckern gehen Grillgerichte an ihren eigenen Drucker	Если принтера два, блюда с гриля идут на свой принтер	مع وجود طابعتين تذهب أصناف المشاوي إلى طابعتها الخاصة
+250	Bill design and live preview: enlarge	Rechnungsdesign und Live-Vorschau: vergrößern	Дизайн счёта и живой предпросмотр: увеличить	تصميم الفاتورة والمعاينة المباشرة: تكبير
+251	Bill design and live preview (Tıkır, sample data)	Rechnungsdesign und Live-Vorschau (Tıkır, Beispieldaten)	Дизайн счёта и живой предпросмотр (Tıkır, примеры данных)	تصميم الفاتورة والمعاينة المباشرة (Tıkır، بيانات تجريبية)
+252	Version v2.04	Version v2.04	Версия v2.04	الإصدار v2.04
+253	Bill design and live preview	Rechnungsdesign und Live-Vorschau	Дизайн счёта и живой предпросмотр	تصميم الفاتورة والمعاينة المباشرة
+254	Ready templates: Classic, Fast food, Delivery, Detailed	Fertige Vorlagen: Klassisch, Fast Food, Lieferung, Ausführlich	Готовые шаблоны: Классический, Фастфуд, Доставка, Подробный	قوالب جاهزة: كلاسيكي، وجبات سريعة، توصيل، مفصّل
+255	58 / 80 mm paper, font, logo size, black band header	58/80-mm-Papier, Schrift, Logogröße, schwarzer Kopfbalken	Бумага 58 / 80 мм, шрифт, размер логотипа, чёрная полоса в заголовке	ورق 58 / 80 مم، الخط، حجم الشعار، ترويسة بشريط أسود
+256	Delivery customer block: name, phone, address, floor	Lieferkunden-Block: Name, Telefon, Adresse, Etage	Блок клиента доставки: имя, телефон, адрес, этаж	قسم عميل التوصيل: الاسم والهاتف والعنوان والطابق
+257	Your business's QR codes on the receipt: enlarge	QR-Codes Ihres Betriebs auf dem Beleg: vergrößern	QR-коды вашего бизнеса на чеке: увеличить	رموز QR الخاصة بعملك على الفاتورة: تكبير
+258	Your business's QR codes on the receipt (Tıkır, sample data)	QR-Codes Ihres Betriebs auf dem Beleg (Tıkır, Beispieldaten)	QR-коды вашего бизнеса на чеке (Tıkır, примеры данных)	رموز QR الخاصة بعملك على الفاتورة (Tıkır، بيانات تجريبية)

@@ -1099,3 +1099,4 @@ html{overflow-x:clip}
 .mm-hl{margin-top:2px}
 .mm-gt{flex-wrap:nowrap;gap:6px;margin-bottom:8px}
 .mm-gt a{flex:1 1 0;text-align:center;padding:10px 4px;font-size:13.5px}
+@media (max-width:600px){.more{white-space:normal;overflow-wrap:anywhere}}

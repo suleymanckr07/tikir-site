@@ -1,0 +1,227 @@
+484	Encrypted connection	Verschlüsselte Verbindung	Шифрованное соединение	اتصال مشفر
+485	All data between your device and the server travels over an encrypted connection (HTTPS); nobody can read it on the way.	Alle Daten zwischen Ihrem Gerät und dem Server laufen über eine verschlüsselte Verbindung (HTTPS); unterwegs kann niemand sie lesen.	Все данные между устройством и сервером передаются по шифрованному соединению (HTTPS); по пути их никто не прочитает.	تنتقل كل البيانات بين جهازك والخادم عبر اتصال مشفر (HTTPS)، ولا يستطيع أحد قراءتها في الطريق.
+486	Your sales, stock and customer records are stored in a secure environment; personal data such as customer names and phone numbers is additionally encrypted.	Verkaufs-, Bestands- und Kundendaten werden sicher gespeichert; personenbezogene Daten wie Kundenname und Telefonnummer werden zusätzlich verschlüsselt.	Продажи, склад и клиенты хранятся в защищённой среде; персональные данные, например имена и телефоны клиентов, дополнительно шифруются.	تُحفظ سجلات المبيعات والمخزون والعملاء في بيئة آمنة، وتُشفّر البيانات الشخصية مثل اسم العميل وهاتفه بشكل إضافي.
+487	Backups	Datensicherung	Резервное копирование	النسخ الاحتياطي
+488	Each business's data kept separate	Betriebsdaten getrennt	Данные каждого бизнеса отдельно	بيانات كل عمل منفصلة
+489	Each business's data is separate from the others; staff of another business can't see any of your data. This is checked with automated tests in every release.	Die Daten jedes Betriebs sind von anderen getrennt; Mitarbeiter eines anderen Betriebs sehen keine Ihrer Daten. Das wird in jeder Version mit automatischen Tests geprüft.	Данные каждого бизнеса отделены от других; сотрудники другого бизнеса не видят ничего из ваших данных. Это проверяется автотестами в каждой версии.	بيانات كل عمل منفصلة عن غيره، ولا يرى موظفو عمل آخر أياً من بياناتك. ويُختبر ذلك آلياً في كل إصدار.
+490	Waiters can't see the till, cashiers can't see reports, and branch staff can't see other branches. You grant the permissions.	Bedienungen sehen die Kasse nicht, Kassierer keine Berichte, Filialpersonal keine anderen Filialen. Die Rechte vergeben Sie.	Официант не видит кассу, кассир — отчёты, сотрудники филиала — другие филиалы. Права выдаёте вы.	لا يرى النادل الصندوق، ولا الكاشير التقارير، ولا موظف الفرع الفروع الأخرى. أنت من يمنح الصلاحيات.
+491	Information such as customer names and phone numbers is stored encrypted in the database (KVKK).	Angaben wie Kundenname und Telefonnummer werden verschlüsselt in der Datenbank gespeichert (KVKK).	Имена и телефоны клиентов хранятся в базе в зашифрованном виде (KVKK).	تُحفظ معلومات مثل اسم العميل وهاتفه مشفرة في قاعدة البيانات (KVKK).
+492	Activity log	Protokoll	Журнал действий	سجل العمليات
+493	Every deleted, changed or refunded transaction is recorded together with who did it.	Jede gelöschte, geänderte oder erstattete Buchung wird mit der ausführenden Person protokolliert.	Каждая удалённая, изменённая или возвращённая операция записывается вместе с тем, кто её сделал.	كل عملية محذوفة أو معدلة أو مرتجعة مسجلة مع اسم من قام بها.
+494	Two-step verification	Zwei-Faktor-Anmeldung	Двухэтапная проверка	التحقق بخطوتين
+495	You can turn on a second verification step when signing in to your account.	Sie können für die Anmeldung einen zweiten Prüfschritt einschalten.	Можно включить второй шаг проверки при входе в аккаунт.	يمكنك تفعيل خطوة تحقق ثانية عند الدخول إلى حسابك.
+496	Session management	Sitzungsverwaltung	Управление сеансами	إدارة الجلسات
+497	See which devices are signed in and sign any of them out remotely.	Sie sehen, auf welchen Geräten Sie angemeldet sind, und melden beliebige aus der Ferne ab.	Видно, на каких устройствах открыт сеанс; любой можно закрыть удалённо.	ترى الأجهزة التي فُتحت عليها الجلسة وتغلق ما تشاء منها عن بعد.
+498	Sample permission setup	Beispiel für Rechte	Пример настройки прав	مثال على إعداد الصلاحيات
+499	Who sees what?	Wer sieht was?	Кто что видит?	من يرى ماذا؟
+500	Choose a role. You set the permissions; the one below is only an example.	Wählen Sie eine Rolle. Die Rechte legen Sie fest; unten ist nur ein Beispiel.	Выберите роль. Права задаёте вы; ниже лишь пример.	اختر دوراً. أنت من يحدد الصلاحيات، وما يلي مجرد مثال.
+501	Role	Rolle	Роль	الدور
+502	Waiter	Bedienung	Официант	النادل
+503	Cashier	Kassierer	Кассир	الكاشير
+504	Branch manager	Filialleitung	Управляющий филиалом	مدير الفرع
+505	Business owner	Inhaber	Владелец	صاحب العمل
+506	Floor plan and orders	Tischplan und Bestellungen	План зала и заказы	مخطط الطاولات والطلبات
+507	Sees	Sieht	Видит	يرى
+508	Can't see	Sieht nicht	Не видит	لا يرى
+509	Till and payments	Kasse und Zahlungen	Касса и оплаты	الصندوق والمدفوعات
+510	Refunds and voids	Erstattungen und Stornos	Возвраты и отмены	الإرجاع والإلغاء
+511	Reports and revenue	Berichte und Umsatz	Отчёты и выручка	التقارير والإيراد
+512	Stock and products	Bestand und Produkte	Склад и товары	المخزون والمنتجات
+513	Staff and shifts	Personal und Schichten	Персонал и смены	الموظفون والمناوبات
+514	Other branches	Andere Filialen	Другие филиалы	الفروع الأخرى
+515	Server and hosting	Server und Hosting	Сервер и хостинг	الخادم والاستضافة
+516	The data is planned to be hosted in Türkiye (KVKK).	Die Daten sollen in der Türkei gehostet werden (KVKK).	Данные планируется размещать в Турции (KVKK).	من المخطط استضافة البيانات في تركيا (KVKK).
+517	How personal data is processed is explained	Wie personenbezogene Daten verarbeitet werden, lesen Sie	Как обрабатываются персональные данные, можно прочитать	يمكنك قراءة كيفية معالجة البيانات الشخصية
+518	in the privacy notice (KVKK)	im Datenschutzhinweis (KVKK)	в уведомлении о данных (KVKK)	في إشعار الخصوصية (KVKK)
+519	.	.	.	.
+520	Needs check: a setup plan for you | Tıkır	Bedarfsanalyse: Ihr Einrichtungsplan | Tıkır	Подбор решения: план настройки для вас | Tıkır	تحليل الاحتياجات: خطة إعداد خاصة بك | Tıkır
+521	Pick your business and needs in six short steps; see right away what Tıkır covers, and get a suitable package and a first-week setup plan.	Wählen Sie in sechs kurzen Schritten Betrieb und Bedarf; sehen Sie sofort, was Tıkır abdeckt, und erhalten Sie ein passendes Paket und einen Plan für die erste Woche.	За шесть коротких шагов выберите бизнес и потребности; сразу увидите, что покрывает Tıkır, и получите подходящий пакет и план на первую неделю.	اختر عملك واحتياجاتك في ست خطوات قصيرة؛ واعرف فوراً ما يلبيه Tıkır، واحصل على الباقة المناسبة وخطة إعداد للأسبوع الأول.
+522	Does filling in this page commit me to anything?	Verpflichtet mich das Ausfüllen zu etwas?	Обязывает ли заполнение этой страницы к чему-то?	هل يُلزمني ملء هذه الصفحة بشيء؟
+523	No. We only see the plan if you send it. If you don't, the information stays only on your device.	Nein. Wir sehen den Plan nur, wenn Sie ihn senden. Sonst bleiben die Angaben nur auf Ihrem Gerät.	Нет. Мы увидим план, только если вы его отправите. Иначе данные останутся только на вашем устройстве.	لا. لا نرى الخطة إلا إذا أرسلتها. وإن لم ترسلها تبقى المعلومات على جهازك فقط.
+524	How is the percentage calculated?	Wie wird der Prozentwert berechnet?	Как считается процент?	كيف تُحسب النسبة؟
+525	Each need you pick is compared with the features described on the site. Those in the software count in full, conditional ones count half; missing ones don't count and are listed clearly.	Jeder gewählte Bedarf wird mit den auf der Website beschriebenen Funktionen verglichen. Vorhandenes zählt voll, Bedingtes halb; Fehlendes zählt nicht und wird klar aufgeführt.	Каждая выбранная потребность сравнивается с возможностями, описанными на сайте. Имеющиеся считаются полностью, условные — наполовину; отсутствующие не считаются и честно перечисляются.	تُقارن كل حاجة تختارها بالمزايا الموصوفة في الموقع. ما هو موجود يُحسب كاملاً، والمشروط نصفاً، وما ليس موجوداً لا يُحسب ويُذكر بوضوح.
+526	Is the recommended package final?	Ist das empfohlene Paket verbindlich?	Рекомендованный пакет окончательный?	هل الباقة المقترحة نهائية؟
+527	No, it's a starting suggestion based on your number of branches and staff and the features you pick. We set the price together in a call, based on your business.	Nein, es ist ein Vorschlag als Ausgangspunkt, je nach Filial- und Mitarbeiterzahl und gewählten Funktionen. Den Preis legen wir im Gespräch gemeinsam fest.	Нет, это стартовое предложение по числу филиалов, сотрудников и выбранным функциям. Цену мы определим вместе в разговоре под ваш бизнес.	لا، هي اقتراح مبدئي حسب عدد الفروع والموظفين والمزايا المختارة. نحدد السعر معاً في المكالمة حسب عملك.
+528	I have a need that isn't on the list.	Ich habe einen Bedarf, der nicht in der Liste steht.	У меня потребность, которой нет в списке.	لدي حاجة غير موجودة في القائمة.
+529	Write it in the box in step four. We'll listen in the call and tell you plainly whether the software covers it.	Schreiben Sie ihn in das Feld in Schritt vier. Im Gespräch sagen wir Ihnen offen, ob das Programm ihn abdeckt.	Напишите её в поле на четвёртом шаге. В разговоре мы честно скажем, есть ли это в программе.	اكتبها في المربع في الخطوة الرابعة. سنستمع في المكالمة ونخبرك بوضوح إن كان البرنامج يلبيها.
+530	/ Needs check	/ Bedarfsanalyse	/ Подбор решения	/ تحليل الاحتياجات
+531	A setup plan made for you	Ihr persönlicher Einrichtungsplan	План настройки специально для вас	خطة إعداد خاصة بك
+532	Tell us about your business in six short steps. See right away which of your needs the software covers; get a suitable package and a first-week plan.	Beschreiben Sie Ihren Betrieb in sechs kurzen Schritten. Sehen Sie sofort, welchen Bedarf das Programm abdeckt; erhalten Sie ein passendes Paket und einen Plan für die erste Woche.	Расскажите о бизнесе за шесть коротких шагов. Сразу увидите, какие потребности покрывает программа; получите подходящий пакет и план на первую неделю.	عرّفنا بعملك في ست خطوات قصيرة. اعرف فوراً أي احتياجاتك يلبيها البرنامج، واحصل على الباقة المناسبة وخطة الأسبوع الأول.
+533	About 3 minutes	Etwa 3 Minuten	Около 3 минут	نحو 3 دقائق
+534	Nobody sees it until you send it	Niemand sieht es, bevor Sie senden	Никто не увидит без отправки	لا أحد يراها قبل أن ترسلها
+535	We state clearly what's missing	Was fehlt, sagen wir offen	Честно пишем, чего нет	نذكر بوضوح ما ليس موجوداً
+536	Steps	Schritte	Шаги	الخطوات
+537	Size	Größe	Масштаб	الحجم
+538	Today	Heute	Сейчас	اليوم
+539	Needs	Bedarf	Потребности	الاحتياجات
+540	Devices	Geräte	Устройства	الأجهزة
+541	Your plan	Ihr Plan	Ваш план	خطتك
+542	Go to live summary	Zur Live-Übersicht	К сводке	انتقل إلى الملخص الفوري
+543	Pick your needs and see the fit here	Bedarf wählen und Passung hier sehen	Выберите потребности и смотрите соответствие здесь	اختر احتياجاتك وشاهد مدى الملاءمة هنا
+544	Let's get to know your business	Lernen wir Ihren Betrieb kennen	Расскажите о бизнесе	لنتعرف على عملك
+545	We'll suggest screens that suit your industry.	Wir schlagen Bildschirme passend zu Ihrer Branche vor.	Мы предложим экраны под вашу отрасль.	سنقترح الشاشات المناسبة لقطاعك.
+546	Your industry	Ihre Branche	Ваша отрасль	قطاعك
+547	Choose	Auswählen	Выберите	اختر
+548	Restaurant / kebab shop	Restaurant / Dönerladen	Ресторан / шаурмичная	مطعم / شاورما
+549	Snack bar	Imbiss	Буфет	بوفيه
+550	Kiosk / off-licence	Kiosk / Spätkauf	Табачный киоск	كشك
+551	Clothing / boutique / shoes	Bekleidung / Boutique / Schuhe	Одежда / бутик / обувь	ملابس / بوتيك / أحذية
+552	Electronics store	Elektronikgeschäft	Магазин техники	متجر إلكترونيات
+553	Accessories store	Accessoire-Laden	Магазин аксессуаров	متجر إكسسوارات
+554	Stationery / bookshop	Schreibwaren / Buchhandlung	Канцтовары / книжный	قرطاسية / مكتبة
+555	Pet shop	Zoohandlung	Зоомагазин	متجر حيوانات أليفة
+556	Florist	Blumenladen	Цветочный магазин	محل زهور
+557	Barber / hair salon	Barbershop / Friseur	Барбершоп / парикмахерская	حلاق / صالون شعر
+558	Car wash / car service	Autowäsche / Autoservice	Автомойка / автосервис	غسيل سيارات / خدمة سيارات
+559	Dry cleaning / tailor / shoe repair	Reinigung / Schneiderei / Schuhreparatur	Химчистка / ателье / ремонт обуви	تنظيف جاف / خياط / تصليح أحذية
+560	Gym / pilates / studio	Fitnessstudio / Pilates / Studio	Спортзал / пилатес / студия	نادٍ رياضي / بيلاتس / استوديو
+561	Hotel / guesthouse	Hotel / Pension	Гостиница / гостевой дом	فندق / دار ضيافة
+562	Other	Sonstiges	Другое	أخرى
+563	Your business's name	Name Ihres Betriebs	Название бизнеса	اسم عملك
+564	(optional)	(optional)	(необязательно)	(اختياري)
+565	City	Stadt	Город	المدينة
+566	When would you like to start?	Wann möchten Sie starten?	Когда хотите начать?	متى تود البدء؟
+567	Right away	Sofort	Сразу	فوراً
+568	Within a month	Innerhalb eines Monats	В течение месяца	خلال شهر
+569	Just researching	Ich informiere mich	Пока изучаю	أبحث فقط
+570	How big is your business?	Wie groß ist Ihr Betrieb?	Какого размера ваш бизнес?	ما حجم عملك؟
+571	The package suggestion is based on these answers.	Der Paketvorschlag richtet sich nach diesen Antworten.	Пакет предлагается по этим ответам.	يُبنى اقتراح الباقة على هذه الإجابات.
+572	2–3 branches	2–3 Filialen	2–3 филиала	2–3 فروع
+573	4 or more	4 oder mehr	4 и больше	4 فأكثر
+574	About how many sales do you make a day?	Wie viele Verkäufe haben Sie etwa pro Tag?	Сколько примерно продаж в день?	كم عملية بيع تقريباً في اليوم؟
+575	Up to 50	Bis 50	До 50	حتى 50
+576	More than 200	Mehr als 200	Больше 200	أكثر من 200
+577	How many tables do you have?	Wie viele Tische haben Sie?	Сколько у вас столов?	كم طاولة لديك؟
+578	e.g. 24	z. B. 24	напр. 24	مثلاً 24
+579	How do you work today?	Wie arbeiten Sie heute?	Как вы работаете сейчас?	كيف تعمل اليوم؟
+580	What do you use right now?	Was nutzen Sie derzeit?	Чем пользуетесь сейчас?	ماذا تستخدم حالياً؟
+581	Paper and notebook	Papier und Heft	Бумага и тетрадь	ورق ودفتر
+582	Excel	Excel	Excel	Excel
+583	Only a cash register	Nur eine Registrierkasse	Только кассовый аппарат	آلة كاشير فقط
+584	Another program	Ein anderes Programm	Другая программа	برنامج آخر
+585	What wears you out most?	Was macht Ihnen am meisten zu schaffen?	Что утомляет больше всего?	ما الذي يتعبك أكثر؟
+586	We'll make suggestions in the next step based on what you pick.	Im nächsten Schritt machen wir Vorschläge passend zu Ihrer Auswahl.	На следующем шаге мы дадим советы по вашему выбору.	سنقترح في الخطوة التالية بناءً على ما تختاره.
+587	Orders reach the kitchen late or wrong	Bestellungen kommen spät oder falsch in der Küche an	Заказы попадают на кухню поздно или с ошибками	تصل الطلبات إلى المطبخ متأخرة أو خاطئة
+588	The till doesn't add up at the end of the day	Die Kasse stimmt am Abend nicht	Касса не сходится в конце дня	لا يتطابق الصندوق في نهاية اليوم
+589	I notice too late when stock runs out	Ich merke zu spät, wenn etwas ausgeht	Поздно замечаю, что товар закончился	ألاحظ نفاد المخزون متأخراً
+590	I don't know which products make money	Ich weiß nicht, welche Produkte sich lohnen	Не знаю, какие товары приносят прибыль	لا أعرف أي المنتجات تربح
+591	The tab book is a mess	Das Anschreibeheft ist unübersichtlich	В тетради долгов путаница	دفتر الديون فوضوي
+592	Customers come once and never return	Kunden kommen einmal und nie wieder	Клиенты приходят один раз и больше не возвращаются	يأتي العميل مرة ولا يعود
+593	Shift and staff planning is a mess	Schicht- und Personalplanung ist chaotisch	График смен и персонала в беспорядке	تخطيط المناوبات والموظفين فوضوي
+594	Appointments overlap or get forgotten	Termine überschneiden sich oder werden vergessen	Записи пересекаются или забываются	المواعيد تتداخل أو تُنسى
+595	I can't keep an eye on branches remotely	Ich kann Filialen nicht aus der Ferne verfolgen	Не могу следить за филиалами удалённо	لا أستطيع متابعة الفروع عن بعد
+596	Switching from my old program scares me	Der Wechsel vom alten Programm schreckt mich ab	Боюсь переходить со старой программы	أخشى الانتقال من البرنامج القديم
+597	Rooms get mixed up: double bookings, uncleaned rooms	Zimmer-Chaos: Doppelbuchungen, ungereinigte Zimmer	Путаница с номерами: двойные брони, неубранные номера	فوضى في الغرف: حجز مزدوج وغرف غير نظيفة
+598	What do you need?	Was brauchen Sie?	Что вам нужно?	ماذا تحتاج؟
+599	We've ticked some based on your industry and problems; add or remove as you like. The panel on the right shows instantly which ones the software covers.	Wir haben einiges passend zu Branche und Problemen angekreuzt; ergänzen oder entfernen Sie nach Belieben. Das Panel rechts zeigt sofort, was das Programm abdeckt.	Мы отметили часть пунктов по вашей отрасли и проблемам; добавляйте и убирайте как хотите. Панель справа сразу показывает, что покрывает программа.	حددنا بعض البنود حسب قطاعك ومشكلاتك؛ أضف أو احذف ما تشاء. تُظهر اللوحة الجانبية فوراً ما يلبيه البرنامج.
+600	Sales and till	Verkauf und Kasse	Продажи и касса	المبيعات والكاشير
+601	Quick sale and barcode till	Schnellverkauf und Barcode-Kasse	Быстрая продажа и касса со штрихкодами	بيع سريع وكاشير بالباركود
+602	Suggested	Empfohlen	Рекомендовано	مقترح
+603	Cash, card, bank transfer, split payment and bill splitting	Bar, Karte, Überweisung, gemischte Zahlung und Rechnung teilen	Наличные, карта, перевод, смешанная оплата и деление счёта	نقداً وبطاقة وتحويل ودفع مختلط وتقسيم الحساب
+604	Opening and closing the till, end of day	Kasse öffnen und schließen, Tagesabschluss	Открытие и закрытие кассы, итоги дня	فتح الصندوق وإغلاقه ونهاية اليوم
+605	Printing to receipt and kitchen printers	Druck auf Beleg- und Küchendrucker	Печать на чековый и кухонный принтеры	الطباعة على طابعة الفواتير وطابعة المطبخ
+606	Customer-facing second screen at the till	Kundendisplay an der Kasse	Второй экран для покупателя на кассе	شاشة ثانية مواجهة للعميل عند الكاشير
+607	Restaurants and cafés	Restaurant und Café	Рестораны и кафе	المطاعم والمقاهي
+608	Floor plan and occupancy	Tischplan und Auslastung	План зала и загрузка	مخطط الطاولات والإشغال
+609	Waiters taking orders on their phone	Bedienung nimmt Bestellungen per Handy auf	Официант принимает заказ с телефона	النادل يأخذ الطلب من هاتفه
+610	Reservations and waitlist	Reservierungen und Warteliste	Бронирования и лист ожидания	الحجوزات وقائمة الانتظار
+611	Delivery, takeaway and courier tracking	Lieferung, Abholung und Kurierverfolgung	Доставка, самовывоз и отслеживание курьеров	التوصيل والاستلام ومتابعة المندوب
+612	Your own commission-free online ordering page	Eigene provisionsfreie Online-Bestellseite	Своя страница онлайн-заказов без комиссии	صفحة طلبات خاصة بك دون عمولة
+613	Food platform orders landing on the same screen	Bestellungen von Lieferplattformen auf demselben Bildschirm	Заказы с платформ доставки на том же экране	وصول طلبات منصات الطعام إلى الشاشة نفسها
+614	Conditional	Mit Bedingungen	С условиями	مشروط
+615	Service businesses	Dienstleistungsbetriebe	Сфера услуг	قطاعات الخدمات
+616	Bookings, chair and stylist tracking	Termine, Stuhl- und Mitarbeiterplanung	Запись, учёт кресел и мастеров	المواعيد ومتابعة الكراسي والحلاقين
+617	Car wash: bay tracking and washer commission	Autowäsche: Waschplätze und Provision	Автомойка: учёт боксов и премии мойщиков	غسيل السيارات: متابعة الأحواض وعمولة العامل
+618	Repair shop: device intake and job tracking	Reparatur: Geräteannahme und Auftragsverfolgung	Сервис: приём устройств и учёт работ	الصيانة: استلام الأجهزة ومتابعة الأعمال
+619	Cake or flower orders and production planning	Torten- oder Blumenbestellungen und Produktionsplan	Заказы тортов или цветов и план производства	طلبات الكعك أو الزهور وخطة الإنتاج
+620	Reservation chart with no double bookings	Belegungsplan ohne Doppelbuchungen	Шахматка без двойных броней	مخطط حجوزات دون تداخل
+621	Front desk: check-in, check-out, occupancy	Rezeption: Check-in, Check-out, Belegung	Ресепшен: заезд, выезд, загрузка	الاستقبال: الدخول والمغادرة والإشغال
+622	Folio: minibar, restaurant, accommodation tax, deposit	Folio: Minibar, Restaurant, Beherbergungssteuer, Anzahlung	Фолио: мини-бар, ресторан, туристический налог, предоплата	الفوليو: الميني بار والمطعم وضريبة الإقامة والعربون
+623	Housekeeping and out-of-order room tracking	Housekeeping und defekte Zimmer	Уборка и учёт неисправных номеров	خدمة الغرف ومتابعة الغرف المعطلة
+624	Stock and products	Bestand und Produkte	Склад и товары	المخزون والمنتجات
+625	Stock, product catalogue, size and colour variants	Bestand, Produktkatalog, Größen- und Farbvarianten	Склад, каталог, варианты размеров и цветов	المخزون وكتالوج المنتجات ومتغيرات المقاس واللون
+626	Recipe-based ingredient deduction and costing	Rezepturen mit Rohwarenabbuchung und Kalkulation	Списание сырья по рецептам и себестоимость	خصم المواد الخام بالوصفات والتكلفة
+627	Suppliers and barcode labels	Lieferanten und Barcode-Etiketten	Поставщики и этикетки со штрихкодом	الموردون وملصقات الباركود
+628	Import from your old program via Excel/CSV	Import aus dem alten Programm per Excel/CSV	Перенос из старой программы через Excel/CSV	النقل من البرنامج القديم عبر Excel/CSV
+629	Customers and marketing	Kunden und Marketing	Клиенты и маркетинг	العملاء والتسويق
+630	Customer cards and tab tracking	Kundenkarten und Anschreiben	Карточки клиентов и учёт долгов	بطاقات العملاء ومتابعة الديون
+631	Loyalty points and promotions	Treuepunkte und Aktionen	Бонусные баллы и акции	نقاط الولاء والعروض
+632	Messaging customers on WhatsApp	Kunden per WhatsApp schreiben	Сообщения клиентам в WhatsApp	مراسلة العملاء عبر واتساب
+633	Collecting customer reviews	Kundenbewertungen sammeln	Сбор отзывов клиентов	جمع تقييمات العملاء
+634	Staff and team	Personal und Team	Персонал и команда	الموظفون والفريق
+635	Roles and permissions: who sees what	Rollen und Rechte: wer sieht was	Роли и права: кто что видит	الأدوار والصلاحيات: من يرى ماذا
+636	Weekly shift plan	Wöchentlicher Schichtplan	Недельный график смен	خطة المناوبات الأسبوعية
+637	Daily screen and checklists on staff phones	Tagesansicht und Checklisten auf dem Handy des Teams	Экран дня и чек-листы в телефоне сотрудника	شاشة يومية وقوائم تحقق على هاتف الموظف
+638	Busy-hour forecast: how many waiters you need	Stoßzeiten-Prognose: wie viele Bedienungen nötig sind	Прогноз часов пик: сколько нужно официантов	توقع ساعات الذروة: كم نادلاً تحتاج
+639	Staff performance, timesheets and pay	Leistung, Stundenzettel und Lohn	Работа персонала, табель и зарплата	أداء الموظفين والدوام والرواتب
+640	Reports and management	Berichte und Verwaltung	Отчёты и управление	التقارير والإدارة
+641	Daily summary and sales reports	Tagesübersicht und Verkaufsberichte	Итоги дня и отчёты о продажах	الملخص اليومي وتقارير المبيعات
+642	Accounting and VAT summary, bank accounts	Buchhaltung und MwSt.-Übersicht, Bankkonten	Бухгалтерия, сводка по НДС, банковские счета	المحاسبة وملخص الضريبة والحسابات البنكية
+643	Menu engineering: which items make money	Menü-Engineering: was sich lohnt	Меню-инжиниринг: что приносит прибыль	هندسة القائمة: أي صنف يربح
+644	Managing several branches from one account	Mehrere Filialen aus einem Konto verwalten	Управление несколькими филиалами из одного аккаунта	إدارة عدة فروع من حساب واحد
+645	Activity log: who did what	Protokoll: wer hat was gemacht	Журнал: кто что сделал	سجل العمليات: من فعل ماذا
+646	Other expectations	Weitere Erwartungen	Другие ожидания	توقعات أخرى
+647	e-Invoice / e-Archive (Turkey)	E-Rechnung / E-Archiv (Türkei)	Электронный счёт / e-Архив (Турция)	الفاتورة الإلكترونية / الأرشيف الإلكتروني (تركيا)
+648	Not available yet	Derzeit nicht	Пока нет	غير متوفر حالياً
+649	Fiscal cash register (ÖKC) connection	Anbindung an Registrierkasse (ÖKC)	Подключение кассового аппарата (ÖKC)	ربط آلة الكاشير المالية (ÖKC)
+650	Working without internet	Arbeiten ohne Internet	Работа без интернета	العمل دون إنترنت
+651	Automatic bulk SMS or WhatsApp sending	Automatischer Massenversand per SMS oder WhatsApp	Автоматическая массовая рассылка SMS или WhatsApp	إرسال جماعي تلقائي عبر SMS أو واتساب
+652	Do you have a need that isn't on the list?	Haben Sie einen Bedarf, der nicht in der Liste steht?	Есть потребность, которой нет в списке?	هل لديك حاجة غير موجودة في القائمة؟
+653	e.g. a special report, a specific device...	z. B. ein spezieller Bericht, ein bestimmtes Gerät...	напр. особый отчёт, определённое устройство...	مثلاً تقرير خاص، جهاز معين...
+654	Which devices will you use?	Welche Geräte werden Sie nutzen?	Какие устройства будете использовать?	ما الأجهزة التي ستستخدمها؟
+655	The software runs in the browser; you use the same account on computer, tablet and phone. During setup we discuss how to connect each device based on this list.	Das Programm läuft im Browser; Sie nutzen dasselbe Konto auf Computer, Tablet und Handy. Bei der Einrichtung besprechen wir anhand dieser Liste, wie welches Gerät angebunden wird.	Программа работает в браузере; один аккаунт на компьютере, планшете и телефоне. При настройке мы по этому списку обсудим, как подключить каждое устройство.	يعمل البرنامج في المتصفح وتستخدم الحساب نفسه على الكمبيوتر والجهاز اللوحي والهاتف. أثناء الإعداد نتحدث عن ربط كل جهاز بناءً على هذه القائمة.
+656	Tablet	Tablet	Планшет	جهاز لوحي
+657	Receipt printer	Belegdrucker	Чековый принтер	طابعة الفواتير
+658	Kitchen printer	Küchendrucker	Кухонный принтер	طابعة المطبخ
+659	Barcode scanner	Barcode-Scanner	Сканер штрихкодов	قارئ الباركود
+660	Second screen	Zweiter Bildschirm	Второй экран	شاشة ثانية
+661	Scale	Waage	Весы	ميزان
+662	I don't have devices yet	Noch keine Geräte	Устройств пока нет	ليست لدي أجهزة بعد
+663	Print / PDF	Drucken / PDF	Печать / PDF	طباعة / PDF
+664	Copy link	Link kopieren	Копировать ссылку	نسخ الرابط
+665	Try it in the live demo	In der Live-Demo ausprobieren	Попробовать в живом демо	جرّبه في العرض المباشر
+666	Go to the demo form	Zum Demo-Formular	К форме демо	انتقل إلى نموذج العرض
+667	Send us the plan and we'll call you	Plan senden, wir rufen an	Отправьте план, и мы позвоним	أرسل لنا الخطة وسنتصل بك
+668	In the call we work from this plan; we won't ask the same questions again.	Im Gespräch arbeiten wir mit diesem Plan; dieselben Fragen stellen wir nicht noch einmal.	В разговоре мы будем опираться на этот план и не станем задавать те же вопросы.	في المكالمة نعمل على هذه الخطة ولا نكرر الأسئلة نفسها.
+669	Your full name	Ihr Vor- und Nachname	Ваше имя и фамилия	اسمك الكامل
+670	Phone number	Telefonnummer	Номер телефона	رقم الهاتف
+671	When should we call you?	Wann sollen wir anrufen?	Когда вам позвонить?	متى نتصل بك؟
+672	Midday	Mittags	Днём	الظهر
+673	I have read the privacy notice (KVKK)	Den Datenschutzhinweis (KVKK)	Я прочитал(а) уведомление о данных (KVKK)	قرأت إشعار الخصوصية (KVKK)
+674	.	habe ich gelesen.	.	.
+675	Leave this field empty	Dieses Feld leer lassen	Оставьте это поле пустым	اترك هذا الحقل فارغاً
+676	Send the plan	Plan senden	Отправить план	أرسل الخطة
+677	Thank you, we've received your plan. We'll call you at the time you chose.	Danke, Ihr Plan ist bei uns angekommen. Wir rufen Sie zur gewählten Zeit an.	Спасибо, ваш план получен. Мы позвоним в выбранное время.	شكراً، وصلتنا خطتك. سنتصل بك في الوقت الذي اخترته.
+678	Your details are sent over an encrypted connection (HTTPS). Your draft is kept only on this device; name and phone are not stored.	Ihre Angaben werden verschlüsselt (HTTPS) gesendet. Ihr Entwurf bleibt nur auf diesem Gerät; Name und Telefon werden nicht gespeichert.	Данные отправляются по шифрованному соединению (HTTPS). Черновик хранится только на этом устройстве; имя и телефон не сохраняются.	تُرسل بياناتك عبر اتصال مشفر (HTTPS). تُحفظ المسودة على هذا الجهاز فقط، ولا يُحفظ الاسم والهاتف.
+679	Back	Zurück	Назад	رجوع
+680	Continue	Weiter	Далее	متابعة
+681	Live summary	Live-Übersicht	Сводка	ملخص فوري
+682	You haven't picked any needs yet.	Sie haben noch keinen Bedarf gewählt.	Вы ещё не выбрали потребности.	لم تختر أي حاجة بعد.
+683	Recommended package	Empfohlenes Paket	Рекомендуемый пакет	الباقة المقترحة
+684	Industry panel	Branchen-Panel	Панель отрасли	لوحة القطاع
+685	Let's talk in a call	Lassen Sie uns sprechen	Обсудим в разговоре	لنتحدث في مكالمة
+686	The percentage is based only on features described on the site. We state clearly what's missing.	Der Prozentwert beruht nur auf den auf der Website beschriebenen Funktionen. Was fehlt, sagen wir offen.	Процент считается только по возможностям, описанным на сайте. Чего нет — честно пишем.	تُحسب النسبة بناءً على المزايا الموصوفة في الموقع فقط. ونذكر بوضوح ما ليس موجوداً.
+687	Start over	Neu beginnen	Начать заново	ابدأ من جديد
+688	QR	QR	QR	QR
+689	POS and Business Management Software | Tıkır	Kassen- und Betriebsverwaltungsprogramm | Tıkır	Программа для заказов и управления бизнесом | Tıkır	برنامج الطلبات وإدارة الأعمال | Tıkır
+690	Cloud POS and quick-sale software for restaurants, cafés, grocery stores, barbers and car washes. QR menu, barcode till, stock, staff and reports on one screen. No installation.	Cloud-Kassen- und Schnellverkaufsprogramm für Restaurants, Cafés, Märkte, Friseure und Autowäschen. QR-Menü, Barcode-Kasse, Bestand, Personal und Berichte auf einem Bildschirm. Keine Installation.	Облачная программа для заказов и быстрых продаж для ресторанов, кафе, магазинов, барбершопов и автомоек. QR-меню, касса со штрихкодами, склад, персонал и отчёты на одном экране. Без установки.	برنامج سحابي للطلبات والبيع السريع للمطاعم والمقاهي والبقالات والحلاقين ومغاسل السيارات. قائمة QR وكاشير بالباركود ومخزون وموظفون وتقارير في شاشة واحدة. دون تثبيت.
+691	Do I need to install anything?	Muss ich etwas installieren?	Нужно ли что-то устанавливать?	هل أحتاج إلى تثبيت شيء؟
+692	No. The software opens in the browser. Only if you use receipt and kitchen printers is a small printing tool installed on a Windows computer.	Nein. Das Programm öffnet sich im Browser. Nur wenn Sie Beleg- und Küchendrucker nutzen, wird auf einem Windows-PC ein kleines Druckwerkzeug installiert.	Нет. Программа открывается в браузере. Только если вы используете чековый и кухонный принтеры, на компьютер с Windows ставится небольшая утилита печати.	لا. يُفتح البرنامج في المتصفح. فقط إن كنت ستستخدم طابعة الفواتير وطابعة المطبخ تُثبَّت أداة طباعة صغيرة على كمبيوتر بنظام Windows.
+693	Can the data from my old program be moved over?	Lassen sich die Daten aus meinem alten Programm übernehmen?	Можно ли перенести данные из старой программы?	هل يمكن نقل بيانات برنامجي القديم؟
+694	Yes. You can import your products and customers, together with tab balances, in one go with an Excel or CSV file.	Ja. Produkte und Kunden samt offenen Salden importieren Sie in einem Schritt per Excel- oder CSV-Datei.	Да. Товары и клиентов вместе с остатками долгов можно перенести за один раз файлом Excel или CSV.	نعم. يمكنك نقل منتجاتك وعملائك مع أرصدة الديون دفعة واحدة بملف Excel أو CSV.
+695	Which industries is it for?	Für welche Branchen ist es geeignet?	Для каких отраслей подходит?	لأي القطاعات يناسب؟
+696	There are panels for 19 industries, led by restaurants, cafés, grocery stores, barbers and car washes. Each industry sees its own screens. They're all on the Industries page.	Es gibt Panels für 19 Branchen, allen voran Restaurant, Café, Markt, Friseur und Autowäsche. Jede Branche sieht ihre eigenen Bildschirme. Alle finden Sie auf der Seite Branchen.	Есть панели для 19 отраслей — прежде всего ресторанов, кафе, магазинов, барбершопов и автомоек. Каждая отрасль видит свои экраны. Все они — на странице «Отрасли».	توجد لوحات لـ 19 قطاعاً، في مقدمتها المطاعم والمقاهي والبقالات والحلاقة ومغاسل السيارات. يرى كل قطاع شاشاته الخاصة. وكلها في صفحة القطاعات.
+697	Which devices does it run on?	Auf welchen Geräten läuft es?	На каких устройствах работает?	على أي الأجهزة يعمل؟
+698	Computer, tablet and phone; an up-to-date browser is enough. You sign in from any device with the same account.	Computer, Tablet und Handy; ein aktueller Browser genügt. Sie melden sich auf jedem Gerät mit demselben Konto an.	Компьютер, планшет и телефон; достаточно современного браузера. Вы входите с любого устройства в тот же аккаунт.	الكمبيوتر والجهاز اللوحي والهاتف؛ يكفي متصفح حديث. تدخل من أي جهاز بالحساب نفسه.
+699	Will my receipt printer work?	Funktioniert mein Belegdrucker?	Будет ли работать мой чековый принтер?	هل تعمل طابعة الفواتير لدي؟
+700	Receipts and kitchen tickets print directly through the Windows printing tool. You can ask us about your printer model.	Belege und Küchenbons werden über das Windows-Druckwerkzeug direkt gedruckt. Fragen Sie uns gern nach Ihrem Druckermodell.	Чеки и кухонные заказы печатаются напрямую через утилиту печати для Windows. Про вашу модель принтера можно спросить нас.	تُطبع الفواتير وتذاكر المطبخ مباشرة عبر أداة الطباعة في Windows. يمكنك سؤالنا عن طراز طابعتك.
+701	Does it support fiscal cash registers (ÖKC) and e-Invoice in Turkey?	Werden Registrierkassen (ÖKC) und E-Rechnung in der Türkei unterstützt?	Есть ли поддержка кассовых аппаратов (ÖKC) и электронных счетов в Турции?	هل يدعم آلات الكاشير المالية (ÖKC) والفاتورة الإلكترونية في تركيا؟
+702	Not yet. Cash register connection, e-Adisyon, e-Archive and e-Invoice are on our roadmap.	Derzeit nicht. Kassenanbindung, e-Adisyon, E-Archiv und E-Rechnung stehen auf unserer Roadmap.	Пока нет. Подключение кассовых аппаратов, e-Adisyon, e-Архив и электронные счета — в наших планах.	ليس حالياً. ربط آلة الكاشير وe-Adisyon والأرشيف الإلكتروني والفاتورة الإلكترونية ضمن خطتنا.
+703	Can my staff sign in from their own phones?	Können sich Mitarbeiter mit dem eigenen Handy anmelden?	Могут ли сотрудники входить со своих телефонов?	هل يمكن لموظفيّ الدخول من هواتفهم؟
+704	Yes. Everyone signs in from their own phone with their own permissions. Waiters take orders on the phone; staff see their shift, section and daily target on the "My day" screen and can request leave and shift swaps.	Ja. Jeder meldet sich mit eigenem Handy und eigenen Rechten an. Die Bedienung nimmt Bestellungen per Handy auf; das Team sieht Schicht, Bereich und Tagesziel im Bildschirm „Mein Tag“ und kann Urlaub und Schichttausch beantragen.	Да. Каждый входит со своего телефона со своими правами. Официант принимает заказы с телефона; сотрудник видит смену, зону и цель на день на экране «Мой день» и может запросить отгул или обмен сменой.	نعم. يدخل كل شخص من هاتفه بصلاحياته. يأخذ النادل الطلبات من الهاتف، ويرى الموظف مناوبته وقسمه وهدفه اليومي في شاشة «يومي» ويمكنه طلب إجازة أو تبديل مناوبة.
+705	Do orders from food delivery platforms show up on screen?	Erscheinen Bestellungen von Lieferplattformen auf dem Bildschirm?	Попадают ли заказы с платформ доставки на экран?	هل تظهر طلبات منصات توصيل الطعام على الشاشة؟
+706	There is an integration framework for this. For orders to come in, your business needs a partner account on each platform. Write to us for details.	Dafür gibt es eine Integrationsgrundlage. Damit Bestellungen ankommen, braucht Ihr Betrieb auf jeder Plattform ein Partnerkonto. Schreiben Sie uns für Details.	Для этого есть основа для интеграции. Чтобы заказы поступали, у бизнеса должен быть партнёрский аккаунт на каждой платформе. Напишите нам за подробностями.	توجد بنية للتكامل لهذا الغرض. لكي تصل الطلبات يجب أن يكون لعملك حساب شريك في كل منصة. راسلنا للتفاصيل.
+707	Are customer messages sent automatically?	Werden Kundennachrichten automatisch verschickt?	Отправляются ли сообщения клиентам автоматически?	هل تُرسل رسائل العملاء تلقائياً؟
+708	No. Messages go through a WhatsApp link and your staff send each one themselves with a single tap.	Nein. Nachrichten laufen über einen WhatsApp-Link, und Ihr Team verschickt jede einzeln mit einem Tippen.	Нет. Сообщения отправляются по ссылке WhatsApp, и каждое ваш сотрудник отправляет сам одним касанием.	لا. تُرسل الرسائل عبر رابط واتساب، ويرسل موظفوك كل رسالة بأنفسهم بلمسة واحدة.
+709	Which languages is the QR menu in?	In welchen Sprachen gibt es das QR-Menü?	На каких языках QR-меню?	بأي اللغات قائمة QR؟
+710	Turkish, English, German, Russian and Arabic. The menu has 14 allergen and diet labels; guests can filter out ingredients they don't want.	Türkisch, Englisch, Deutsch, Russisch und Arabisch. Das Menü hat 14 Allergen- und Ernährungslabels; Gäste können unerwünschte Zutaten herausfiltern.	Турецкий, английский, немецкий, русский и арабский. В меню 14 меток аллергенов и диет; гость может отфильтровать нежелательные ингредиенты.	التركية والإنجليزية والألمانية والروسية والعربية. في القائمة 14 وسماً للحساسية والحمية، ويمكن للضيف استبعاد المكونات التي لا يريدها.

@@ -1,0 +1,1966 @@
+## berber/index.html
+1	Berber ve Kuaför Randevu Programı | Tıkır
+2	Berber ve kuaförler için randevu ve kasa programı: koltuk ve usta takibi, sıra, müşteri notları ve uzun süredir gelmeyen müşteriyi geri çağırma.
+3	Tıkır: adisyon, kasa ve işletme yönetimi programı
+4	Ana sayfa
+5	Sektörler
+6	Berber ve kuaför
+7	Tıkır
+8	SC Mobile Studio
+9	Müşteriye randevu hatırlatması otomatik mi gider?
+10	Hayır. Mesajlar WhatsApp bağlantısıyla gider; her birini personeliniz tek dokunuşla kendisi gönderir.
+11	Birden fazla ustam var, her biri kendi takvimini görebilir mi?
+12	Evet. Her usta kendi telefonundan kendi yetkisiyle girer ve kendi randevularını görür.
+13	Kuaför salonunda da kullanılır mı?
+14	Evet. Berber ve kuaför aynı paneli kullanır: usta ve koltuk bazlı randevu, sıra, müşteri notları.
+15	Ürün satışı da yapabilir miyim?
+16	Evet. Şampuan, wax gibi ürünleri hizmetle aynı fişte satarsınız; stok kendiliğinden düşer.
+17	İçeriğe geç
+18	Tıkır ana sayfa
+19	T
+20	Ana menü
+21	Özellikler
+22	Fiyatlar
+23	Güvenlik
+24	Rehber
+25	İletişim
+26	Ara
+27	Ara (Ctrl+K)
+28	⌘K
+29	Dil: Türkçe
+30	TR
+31	Türkçe
+32	English
+33	Deutsch
+34	Giriş yap
+35	Menüyü aç
+36	Ürün menüsü
+37	Genel bakış
+38	Ürün menüsünü aç
+39	İletişime geç
+40	/ Berber ve kuaför
+41	Berber ve kuaförler için randevu ve kasa programı
+42	Randevular defterde, telefon çalarken koltuktaki müşteri bekler. Hangi ustanın ne kadar iş yaptığı ay sonunda hesaplanır, uzun süredir gelmeyen müşteriyi kimse hatırlamaz.
+43	Demo iste
+44	Tıkır · Randevular
+45	Randevular ekranı
+46	DEMO
+47	Tablette ikinci ekran
+48	Gerçek uygulamadan ekranlar · işletme adları ve tutarlar örnektir
+49	Kısaca
+50	Telefon çaldığında boş saat hazır. Müşterinin geçen seferki kesimi not edilmiş. Uzun süredir gelmeyen, tek dokunuşla hatırlanır.
+51	Çözüm
+52	Berber ve kuaför için neler var?
+53	Usta ve koltuk bazlı randevu
+54	Her ustanın ve koltuğun günü ayrı sütunda görünür. Boş saat bir bakışta bulunur, çakışan randevu verilmez.
+55	Randevusuz gelenler için sıra
+56	Kapıdan gelen müşteri sıraya yazılır; hangi ustanın ne zaman boşalacağı görünür.
+57	Müşteri notları
+58	Hangi kesim, hangi numara, hangi boya. Müşteri bir sonraki gelişinde aynı şeyi anlatmak zorunda kalmaz.
+59	Geri çağırma mesajı
+60	Uzun süredir gelmeyen müşteriler listelenir; personel tek dokunuşla WhatsApp üzerinden hatırlatma gönderir.
+61	Usta performansı ve prim
+62	Her ustanın yaptığı iş ve ciro kayıtlıdır; puantaj ve prim hesabı ay sonunda tartışma çıkarmaz.
+63	Hızlı satış ve gün sonu
+64	Hizmet ve ürün satışı aynı fişte; nakit, kart ve karma ödeme. Gün sonu özeti hazırdır.
+65	Hediye kartı
+66	Hediye kartı satarsınız; kart kısmen kullanılabilir, bakiyesi takip edilir.
+67	Sadakat puanı
+68	Düzenli gelen müşteriye puan ve kampanya tanımlarsınız.
+69	Gerçek ekranlar
+70	Ekranlar arasında gezinin.
+71	Koltuk panosu
+72	Kim müsait, kim müşteride, ne zaman boşalır; sıradakiler.
+73	Takvim
+74	Randevular ve hatırlatıcılar gün gün.
+75	Tıkır · Koltuk panosu
+76	Görüntüler Tıkır'ın test ortamından alındı; işletme adları, kişiler ve tutarlar örnektir. Kendiniz denemek için
+77	canlı demoyu
+78	açın.
+79	Bir gününüz
+80	Sabahtan gün sonuna.
+81	Sabah
+82	Günün randevuları usta usta ekranda. Personel vardiyasını telefonundan görür.
+83	Gün içi
+84	Telefonla arayan müşteriye boş saat hemen bulunur; randevusuz gelen sıraya yazılır.
+85	Koltukta
+86	Müşterinin notu açılır: geçen sefer hangi kesim, hangi boya yapıldı.
+87	Akşam
+88	Kasa kapanır, usta bazında iş ve ciro raporu hazırdır. Uzun süredir gelmeyenlere hatırlatma gönderilir.
+89	sektöre özel panel
+90	Her sektör kendi ekranlarını görür.
+91	dilde QR menü
+92	TR, EN, DE, RU ve AR.
+93	alerjen ve diyet etiketi
+94	Misafir menüyü süzebilir.
+95	cihazda aynı hesap
+96	Bilgisayar, tablet, telefon.
+97	Sık sorulan sorular
+98	Başka sorunuz mu var?
+99	Bize yazın
+100	İlgili sayfalar
+101	Oto yıkama
+102	Bölme takibi, yıkamacı primleri.
+103	Sayfaya git
+104	Telefon teknik servisi
+105	Cihaz kabul, IMEI, iş takibi.
+106	Tüm sektörler
+107	19 sektöre özel panel.
+108	Rehberden
+109	Berberde boş koltuğu azaltmak için randevu ve geri çağırma
+110	5 dk okuma
+111	Veresiye defterini dijitale taşımak: adım adım
+112	Bugün başlayın.
+113	Hesabınızı açın, sektörünüzü seçin.
+114	İsterseniz önce programı size canlı gösterelim.
+115	Kurulum yok
+116	19 sektöre özel panel
+117	Excel ile kolay geçiş
+118	Sayfadaki ekranlarda görünen isimler ve rakamlar örnektir.
+119	Güvenli sunucu · Şifreli bağlantı (HTTPS) · Verileriniz güvenli ortamda saklanır
+120	Ürün
+121	Yenilikler
+122	Canlı demo
+123	İhtiyaç analizi
+124	QR menü
+125	İşletme rehberi
+126	Restoran
+127	Kafe
+128	Pastane
+129	Market
+130	Giyim ve butik
+131	Teknik servis
+132	Otel ve pansiyon
+133	Kurumsal
+134	İletişim ve demo
+135	KVKK aydınlatma metni
+136	Çerez politikası
+137	Kullanım koşulları
+138	Bize ulaşın
+139	Telefon
+140	WhatsApp
+141	E-posta
+142	SC Mobile Studio tarafından Türkiye’de geliştirildi
+143	Kurulum yok · Tarayıcıdan çalışır
+144	WhatsApp'tan yazın
+145	Çubuğu kapat
+146	Ekran yakından
+147	Bilgisayar
+148	Kapat
+149	Ekranlar örnek verilerle çizildi. Telefonda yana kaydırabilirsiniz.
+150	Gitmeden önce: programı canlı görmek ister misiniz?
+151	Size programı gösterelim, sorularınızı o sırada cevaplayalım.
+## canli-demo/index.html
+152	Canlı demo: programı şimdi deneyin | Tıkır
+153	Kayıt olmadan Tıkır canlı demosunu açın: restoran, market, tekel ve kuaför için örnek verilerle satış yapın, masa açın, raporlara bakın.
+154	Demoyu kullanmak için kayıt olmam gerekiyor mu?
+155	Hayır. Bir sektör seçin, örnek verilerle dolu hesap doğrudan açılır. Ad, telefon ya da e-posta istemeyiz.
+156	Demoda yaptıklarım bir yere kaydediliyor mu?
+157	Hayır. Demo verileri yalnız kullandığınız tarayıcıda tutulur; bize gelmez. Ayarlar ekranından demo verilerini istediğiniz an ilk haline döndürebilirsiniz.
+158	Demo gerçek programla aynı mı?
+159	Demo, programın akışını göstermek için örnek verilerle çalışan bir önizlemedir; bazı ekranlar gerçek programdan farklı görünebilir. Ödeme, yazıcı, SMS ve platform bağlantıları demoda kapalıdır. Kendi işletmeniz için kurulum isterseniz bizimle iletişime geçin.
+160	Telefonda çalışır mı?
+161	Evet. Demo telefonda, tablette ve bilgisayarda tarayıcıdan açılır. Menü sol üstteki düğmeyle açılır.
+162	/ Canlı demo
+163	Canlı demo · kayıt yok
+164	Programı şimdi kendiniz kullanın
+165	Örnek verilerle dolu bir işletme açılır. Satış yapın, masa açın, siparişi mutfağa gönderin, gün sonu raporuna bakın; hepsi tarayıcınızda.
+166	Restoran demosunu aç
+167	Başka sektör seçin
+168	Kayıt ve kurulum yok
+169	Telefonda da çalışır
+170	Veriler yalnız tarayıcınızda
+171	Canlı demo: restoran paneli
+172	Canlı demo: telefonda hızlı satış
+173	Demoyu aç
+174	Gerçek uygulama
+175	Tıkır’ın kendisine demo hesabıyla girin
+176	Programın gerçek sunucuda çalışan hâli, örnek bir işletmenin verileriyle açılır. Kayıt gerekmez; demo hesabında yaptıklarınız gerçek işletmelere dokunmaz.
+177	Kullanıcı
+178	Kopyala
+179	Şifre
+180	Demo hesabıyla giriş yap
+181	Yeni sekmede açılır
+182	Hangi işletmeyi denemek istersiniz?
+183	Her demo hesabı kendi sektörünün ekranlarıyla açılır. Dilediğiniz an demodan çıkıp başka sektöre geçebilirsiniz.
+184	Lezzet Durağı demo ekranı
+185	Restoran · kafe · dönerci
+186	Lezzet Durağı
+187	Salon ve teras masa planı
+188	Mutfak ekranı ve sipariş takibi
+189	Paket servis, gel-al, platform siparişleri
+190	QR menü ve rezervasyon
+191	Bu demoyu aç
+192	Yıldız Market demo ekranı
+193	Market · şarküteri · mağaza
+194	Yıldız Market
+195	Barkodla hızlı satış
+196	Stok, tedarik ve kritik stok uyarısı
+197	Veresiye ve müşteri kartları
+198	Kampanyalar ve satış raporu
+199	Gece Tekel Bayi demo ekranı
+200	Tekel · büfe
+201	Gece Tekel Bayi
+202	Hızlı kasa ve gün sonu
+203	Stok takibi ve sayım
+204	Veresiye defteri
+205	Vardiya ve personel
+206	Makas Kuaför demo ekranı
+207	Berber · kuaför · güzellik
+208	Makas Kuaför
+209	Randevu takvimi
+210	Hizmet ve ürün satışı
+211	Müşteri geçmişi
+212	Personel ve vardiyalar
+213	Gerçek uygulamadan ekranlar
+214	Tıkır’ın bugünkü hâli, ekran ekran.
+215	Bu görüntüler geliştirmesi süren Tıkır uygulamasının test ortamından alındı (sürüm v2.06, Aralık 2026). İşletme adları, ürünler ve tutarlar örnek veridir; her ekranın köşesindeki DEMO etiketi bunu hatırlatır. Yukarıdaki canlı demo ise tarayıcınızda çalışan sadeleştirilmiş bir önizlemedir.
+216	Ekranları süz
+217	Hepsi
+218	Satış ve masa
+219	Fiş ve etiket
+220	Mutfak
+221	Yönetim
+222	Otel
+223	Genel bakış: günün özeti: büyüt
+224	Genel bakış: günün özeti (Tıkır, örnek verilerle)
+225	Sürüm v1.78
+226	Genel bakış: günün özeti
+227	Bugünkü net satış ve günlük hedef halkası
+228	Saatlik satış, ödeme yöntemleri, en çok satanlar
+229	Kurulum adımları ve “Bugün takvimde” kartı
+230	Canlı masa planı: büyüt
+231	Canlı masa planı (Tıkır, örnek verilerle)
+232	Sürüm v1.79
+233	Canlı masa planı
+234	Doluluk yüzdesi, açık hesap, ortalama oturma süresi
+235	Hazır, Çağıran ve Hesap rozetleri
+236	1 saati geçen masa turuncu, 2 saati geçen kırmızı
+237	Hızlı satış: favoriler ve çok satanlar: büyüt
+238	Hızlı satış: favoriler ve çok satanlar (Tıkır, örnek verilerle)
+239	Hızlı satış: favoriler ve çok satanlar
+240	Yıldızlı ürünler listenin başında
+241	Kuver, servis ücreti ve süreli masa sepette
+242	Ürün arayın ya da barkod okutun
+243	Kaydet ve yazdır: büyüt
+244	Kaydet ve yazdır (Tıkır, örnek verilerle)
+245	Sürüm v1.83
+246	Kaydet ve yazdır
+247	Fiş pencere açmadan bağlı yazıcıdan çıkar
+248	Ekranda “Fiş Kasa yazıcısına gönderildi” yazar
+249	İki yazıcı varsa ızgara ürünleri kendi yazıcısına gider
+250	Adisyon tasarımı ve canlı önizleme: büyüt
+251	Adisyon tasarımı ve canlı önizleme (Tıkır, örnek verilerle)
+252	Sürüm v2.04
+253	Adisyon tasarımı ve canlı önizleme
+254	Hazır şablonlar: Klasik, Fast food, Paket servis, Detaylı
+255	58 / 80 mm kâğıt, yazı tipi, logo boyutu, siyah bant başlık
+256	Paket müşterisi bloğu: ad, telefon, adres, kat
+257	Fişte işletmenizin QR kodları: büyüt
+258	Fişte işletmenizin QR kodları (Tıkır, örnek verilerle)
+259	Sürüm v2.05
+260	Fişte işletmenizin QR kodları
+261	Menü, Google yorum ya da kampanya için 2 özel QR
+262	Instagram QR’ı ve sosyal medya hesapları
+263	Fişte nasıl çıkacağını canlı görün
+264	Raf etiketi ve “etiketi basılmayan” uyarısı: büyüt
+265	Raf etiketi ve “etiketi basılmayan” uyarısı (Tıkır, örnek verilerle)
+266	Raf etiketi ve “etiketi basılmayan” uyarısı
+267	Fiyatı değişen ürün listeye düşer
+268	EAN-13 / Code128 barkodlu raf etiketi, A4’e 24 adet
+269	Birim fiyat (kg / L) etikette
+270	Mutfak ekranı: büyüt
+271	Mutfak ekranı (Tıkır, örnek verilerle)
+272	Sürüm v1.77
+273	Mutfak ekranı
+274	Bekliyor, Hazırlanıyor, Hazır sütunları
+275	Kartın başında masa adı
+276	Gecikme eşiği ayarlanır
+277	Fırın panosu: büyüt
+278	Fırın panosu (Tıkır, örnek verilerle)
+279	Fırın panosu
+280	Bekliyor → Fırında → Çıktı
+281	Fırındaki ürünün süresi canlı sayılır
+282	Yalnız fırın kategorileri düşer
+283	Süreli masa: bilardo, PlayStation: büyüt
+284	Süreli masa: bilardo, PlayStation (Tıkır, örnek verilerle)
+285	Sürüm v1.76
+286	Süreli masa: bilardo, PlayStation
+287	Sayaç masa açılınca başlar, durdurulabilir
+288	Saatlik ücret, en az süre, canlı tahmin
+289	Ödemede süre ücreti adisyona yazılır
+290	Self-servis kiosk: büyüt
+291	Self-servis kiosk (Tıkır, örnek verilerle)
+292	Sürüm v1.94
+293	Self-servis kiosk
+294	Müşteri siparişini kendisi verir
+295	Ödeme kasada alınır
+296	Sipariş kasada numarasıyla bekler
+297	Menü mühendisliği: büyüt
+298	Menü mühendisliği (Tıkır, örnek verilerle)
+299	Sürüm v1.89
+300	Menü mühendisliği
+301	Yıldız, Emektar, Bilmece, Zayıf grupları
+302	KDV hariç birim kâr × satış payı
+303	Ürün ürün somut öneri
+304	Takvim, notlar ve hatırlatıcılar: büyüt
+305	Takvim, notlar ve hatırlatıcılar (Tıkır, örnek verilerle)
+306	Takvim, notlar ve hatırlatıcılar
+307	Aylık takvim ve günün saatli çizelgesi
+308	Kişisel not ya da ekip notu
+309	Tekrarlayan hatırlatıcılar
+310	Otel ön büro: büyüt
+311	Otel ön büro (Tıkır, örnek verilerle)
+312	Sürüm v2.06
+313	Otel ön büro
+314	Bu gece doluluk, ortalama oda fiyatı, konaklayanlar
+315	Bugün girişler / çıkışlar, tek dokunuşla giriş yap
+316	Oda durumu: hazır, kirli, arızalı
+317	Rezervasyon şeması: büyüt
+318	Rezervasyon şeması (Tıkır, örnek verilerle)
+319	Rezervasyon şeması
+320	Oda × gün görünümü, 14 / 31 gün
+321	Opsiyonlu, onaylı, konaklıyor, çıktı renkleri
+322	Oda tipi bazında boş oda sayısı
+323	Folyo ve çıkış: büyüt
+324	Folyo ve çıkış (Tıkır, örnek verilerle)
+325	Folyo ve çıkış
+326	Konaklama, pansiyon, minibar, restoran / bar
+327	Konaklama vergisi, kapora ve kalan tutar
+328	Oda değiştir, folyoyu yazdır
+329	Kat hizmetleri: büyüt
+330	Kat hizmetleri (Tıkır, örnek verilerle)
+331	Kat hizmetleri
+332	Kirli → Temizlendi → Kontrol edildi
+333	Arızalı oda satış dışı, tarihli not
+334	Bugün giriş olan oda öne çıkar
+335	Oda tipleri ve fiyatlar: büyüt
+336	Oda tipleri ve fiyatlar (Tıkır, örnek verilerle)
+337	Oda tipleri ve fiyatlar
+338	Gecelik ve hafta sonu fiyatı
+339	Fiyata dahil kişi, ek yetişkin / çocuk ücreti
+340	Yatak, m² ve oda olanakları
+341	Doluluk ve gelir raporu: büyüt
+342	Doluluk ve gelir raporu (Tıkır, örnek verilerle)
+343	Doluluk ve gelir raporu
+344	Doluluk, oda geliri, ADR, RevPAR
+345	Ortalama kalış, iptal, gelmedi
+346	Kaynağa göre rezervasyon ve gelir
+347	Online rezervasyon talep sayfası: büyüt
+348	Online rezervasyon talep sayfası (Tıkır, örnek verilerle)
+349	Online rezervasyon talep sayfası
+350	Misafir tarih ve odayı kendisi seçer
+351	Dolu oda “Bu tarihlerde dolu” görünür; vergi fiyatta
+352	Ödeme girişte alınır
+353	Ekrana dokununca büyür; ok tuşlarıyla gezinebilirsiniz.
+354	Büyük ekran görüntüsü
+355	
+356	Önceki
+357	Sonraki
+358	İlk beş dakikada deneyin
+359	Satış yapın
+360	Hızlı Satış ekranında ürünlere dokunun, nakit veya kartla ödemeyi alın.
+361	Masa açın
+362	Masa Siparişi ekranında bir masaya sipariş girin, mutfağa gönderin.
+363	Mutfakta hazırlayın
+364	Mutfak ekranında siparişi “hazır” yapın; garson ekranı güncellenir.
+365	Fişi yazdırın
+366	Satıştan sonra açılan fişte “Fişi yazdır”a basın; masada “Adisyon yazdır” ve “Mutfak fişi” de var. Fişte DEMO damgası bulunur.
+367	Günü kapatın
+368	Günlük Özet ve raporlarda ciroyu, ödemeleri ve en çok satanları görün.
+369	Demo, programın akışını göstermek için örnek verilerle çalışır. Ödeme, yazıcı, SMS ve platform bağlantıları demoda kapalıdır; ihtiyaçlarınızı tek tek görmek için
+370	ihtiyaç analizini
+371	yapabilirsiniz.
+## canli-demo/uygulama/index.html
+372	Canlı demo uygulaması | Tıkır
+373	Tıkır canlı demo: örnek verilerle çalışan işletme paneli.
+374	· örnek verilerle; yaptıklarınız yalnız bu tarayıcıda kalır
+375	Demo sayfası
+376	Siteye dön
+377	Görüşme isteyin
+## cerez/index.html
+378	Çerez Politikası | Tıkır
+379	Tıkır çerez politikası: sitede hangi çerezlerin kullanıldığı, ne amaçla kullanıldığı ve çerezleri nasıl yönetebileceğiniz.
+380	/ Yasal
+381	Son güncelleme: 11 Aralık 2026. Bu metin genel bir taslaktır; yayından önce hukuk danışmanınızca gözden geçirilmelidir.
+382	Bu sitede kullanılan çerezler
+383	Bu site reklam, takip ya da analiz çerezi kullanmaz. Sitenin çalışması için tarayıcınızda yalnız teknik amaçlı küçük kayıtlar tutulabilir (örneğin sabit alt çubuğu kapattığınızı hatırlamak ve sayfaları daha hızlı açmak için önbellek). Bu kayıtlar sizi tanımlamak için kullanılmaz.
+384	İleride eklenebilecek araçlar
+385	Ziyaret istatistiği için bir analiz aracı eklenirse bu sayfa güncellenir ve gerekiyorsa açık rızanız istenir.
+386	Çerezleri nasıl yönetebilirsiniz
+387	Tarayıcınızın ayarlarından çerezleri ve site verilerini silebilir ya da engelleyebilirsiniz.
+## fiyatlar/index.html
+388	Ödeme dönemi
+389	Aylık
+390	Yıllık
+391	Kaç şubeniz var?
+392	Kaç kişi çalışıyor?
+393	16 ve üzeri
+394	Başlangıç
+395	Tek kasalı küçük işletmeler için.
+396	Size özel teklif
+397	1 şube
+398	3 personel hesabı
+399	Hızlı satış, kasa ve gün sonu
+400	Sektörünüze özel panel
+401	Stok, ürün ve müşteri kartı
+402	Veresiye ve karma ödeme
+403	Teklif alın
+404	Önerilen
+405	İşletme
+406	Ekibi olan, yoğun çalışan işletmeler için.
+407	15 personel hesabı
+408	Başlangıç paketindeki her şey
+409	Garson uygulaması ve mutfak ekranı
+410	Çok dilli QR menü ve masadan sipariş
+411	Randevu, sıra ve vardiya planı
+412	Sadakat puanı ve hediye kartı
+413	Menü mühendisliği ve yoğun saat tahmini
+414	Zincir
+415	Birden fazla şubesi olan işletmeler için.
+416	Birden fazla şube
+417	Sınırsız personel hesabı
+418	İşletme paketindeki her şey
+419	Tek hesaptan tüm şubeler
+420	Şube bazında yetki
+421	Şubeleri karşılaştıran raporlar
+422	Kurulumda birebir destek
+423	Bilgisayar, tablet ve telefonda aynı hesap
+## giyim/index.html
+424	Giyim, Butik ve Ayakkabı Mağazası Programı | Tıkır
+425	Giyim, butik ve ayakkabı mağazaları için satış ve stok programı: beden ve renk varyantları, barkod etiketi, iade ve değişim, toplu fiyat güncelleme, çoklu şube.
+426	Giyim, butik ve ayakkabı
+427	Beden ve renk takibi yapılabiliyor mu?
+428	Evet. Ürünlere beden ve renk varyantları tanımlanır; her varyantın stoku ayrı izlenir.
+429	İade edilen tutarı müşteriye bakiye olarak verebilir miyim?
+430	Evet. İade fişi ile tutar müşterinin kartına bakiye olarak yazılabilir.
+431	Ayakkabı mağazası da kullanabilir mi?
+432	Evet. Giyim, butik ve ayakkabı aynı paneli kullanır: numara ve renk varyantları, barkod ve stok.
+433	Birden fazla mağazam var, stoklarını ayrı görebilir miyim?
+434	Evet. Şubelerinizi tek hesaptan yönetir, şube bazında yetki verir ve şubeleri karşılaştırırsınız.
+435	/ Giyim, butik ve ayakkabı
+436	Giyim, butik ve ayakkabı mağazaları için satış ve stok programı
+437	Aynı modelin beş bedeni, üç rengi var; hangisinin kaldığını rafa bakmadan bilemezsiniz. Değişime gelen müşteri, sezon indiriminde tek tek değişen fiyatlar işi yavaşlatır.
+438	Giyim, butik ve ayakkabı için örnek program ekranı
+439	Telefonda örnek ekran
+440	Örnek ekranlar.
+441	Her bedenin, her rengin stoku ayrı. Etiket basılır, kasada okutulur. Değişim kayda geçer, hesap karışmaz.
+442	Giyim mağazası için neler var?
+443	Beden ve renk varyantları
+444	Bir ürünün her bedeni ve rengi ayrı stokla izlenir; hangi bedenin kaldığı ekranda.
+445	Barkod etiketi ve hızlı kasa
+446	Her varyant için barkod etiketi basılır; kasada okutulur, fiş çıkar.
+447	İade ve değişim
+448	İade ve değişim kayda geçer; istenirse tutar müşteriye bakiye olarak yazılır.
+449	Toplu fiyat güncelleme
+450	Sezon indiriminde bir kategorinin fiyatını tek seferde değiştirirsiniz.
+451	Hediye kartı ve sadakat
+452	Hediye kartı satılır, kısmen kullanılabilir; düzenli müşteriye puan ve kampanya.
+453	Çoklu şube
+454	Şubeleri tek hesaptan yönetir, şube bazında yetki verir ve şubeleri karşılaştırırsınız.
+455	Mal kabul
+456	Gelen ürünler beden ve renkleriyle stoka girer, barkod etiketleri basılır.
+457	Satış
+458	Barkod okutulur; nakit, kart ve karma ödeme alınır.
+459	Değişim
+460	Değişime gelen ürün kayda geçer, fark tahsil edilir ya da bakiyeye yazılır.
+461	Gün sonu
+462	Kasa kapanır; en çok satan modeller ve kalan bedenler raporda.
+463	Barkodlu kasa, tartılı ürün ve veresiye.
+464	Restoran için adisyon programı seçerken nelere bakılır?
+465	7 dk okuma
+## guvenlik/index.html
+466	Güvenlik ve KVKK | Tıkır
+467	Şifreli bağlantı (HTTPS), güvenli sunucu ve ayrı tutulan işletme verisi. Herkes yalnız yetkisi kadarını görür, kişisel veriler şifreli, her işlem kayıt altında.
+468	/ Güvenlik
+469	Güvenlik ve KVKK: verileriniz sizindir
+470	İşletmenizin verisi sizindir. Program güvenli sunucularda çalışır, verileriniz şifreli bağlantıyla taşınır ve güvenli ortamda saklanır. Kimin neyi göreceğine siz karar verirsiniz, yapılan her işlem kayıt altındadır.
+471	Güvenli altyapı
+472	Verileriniz güvenli ortamda
+473	Program güvenli sunucularda çalışır. Cihazınızdan çıkan her veri şifreli bağlantıyla taşınır ve güvenli ortamda saklanır.
+474	Cihazınız, şifreli bağlantı ile güvenli sunucuya, oradan şifreli saklamaya
+475	Cihazınız
+476	Bilgisayar, tablet, telefon
+477	Şifreli bağlantı (HTTPS)
+478	Güvenli sunucu
+479	Korunan ortam
+480	Yetkiye göre erişim
+481	Güvenli saklama
+482	Kişisel veriler şifreli
+483	Program ve verileriniz güvenli sunucularda, korunan bir ortamda çalışır ve saklanır.
+484	Şifreli bağlantı
+485	Cihazınızla sunucu arasındaki tüm veri şifreli bağlantı (HTTPS) üzerinden taşınır; yolda başkası tarafından okunamaz.
+486	Satış, stok ve müşteri kayıtlarınız güvenli ortamda saklanır; müşteri adı ve telefonu gibi kişisel veriler ayrıca şifrelenir.
+487	Yedekleme
+488	İşletme verisi ayrı
+489	Her işletmenin verisi diğerlerinden ayrıdır; başka bir işletmenin personeli sizin hiçbir verinizi göremez. Bu, her sürümde otomatik testlerle denenir.
+490	Garson kasayı, kasiyer raporu, şube personeli başka şubeyi göremez. Yetkileri siz verirsiniz.
+491	Müşteri adı, telefonu gibi bilgiler veritabanında şifreli saklanır (KVKK).
+492	İşlem kaydı
+493	Silinen, değiştirilen ve iade edilen her işlem, kimin yaptığıyla birlikte kayıtlıdır.
+494	İki adımlı doğrulama
+495	Hesabınıza girişte ikinci bir doğrulama adımı açabilirsiniz.
+496	Oturum yönetimi
+497	Hangi cihazlarda oturumun açık olduğunu görür, istediğinizi uzaktan kapatırsınız.
+498	Örnek yetki ayarı
+499	Kim neyi görür?
+500	Bir rol seçin. Yetkileri siz belirlersiniz; aşağıdaki yalnızca örnek bir ayardır.
+501	Rol
+502	Garson
+503	Kasiyer
+504	Şube müdürü
+505	İşletme sahibi
+506	Masa planı ve sipariş
+507	Görür
+508	Göremez
+509	Kasa ve ödeme
+510	İade ve iptal
+511	Raporlar ve ciro
+512	Stok ve ürünler
+513	Personel ve vardiya
+514	Diğer şubeler
+515	Sunucu ve barındırma
+516	Verilerin Türkiye'de barındırılması planlanıyor (KVKK).
+517	Kişisel verilerin nasıl işlendiğini
+518	KVKK aydınlatma metninde
+519	okuyabilirsiniz.
+## ihtiyac-analizi/index.html
+520	İhtiyaç analizi: size özel kurulum planı | Tıkır
+521	Altı kısa adımda işletmenizi ve ihtiyaçlarınızı seçin; Tıkır'ın neyi karşıladığını anında görün, size uygun paketi ve ilk hafta kurulum planını alın.
+522	Bu sayfayı doldurmak bir şey taahhüt ettirir mi?
+523	Hayır. Planı yalnız siz gönderirseniz görürüz. Göndermezseniz bilgiler yalnız sizin cihazınızda kalır.
+524	Yüzde nasıl hesaplanıyor?
+525	Seçtiğiniz her ihtiyaç, sitede anlatılan özelliklerle karşılaştırılır. Programda olanlar tam, şartlı olanlar yarım sayılır; olmayanlar sayılmaz ve açıkça listelenir.
+526	Önerilen paket kesin mi?
+527	Hayır, bir başlangıç önerisidir. Şube ve personel sayınıza, seçtiğiniz özelliklere göre yapılır. Fiyatı görüşmede işletmenize göre birlikte belirleriz.
+528	Listede olmayan bir ihtiyacım var.
+529	Dördüncü adımdaki kutuya yazın. Görüşmede dinleyip programda karşılığı olup olmadığını açıkça söyleriz.
+530	/ İhtiyaç analizi
+531	Size özel kurulum planı
+532	Altı kısa adımda işletmenizi anlatın. Programın ihtiyaçlarınızın hangisini karşıladığını anında görün; size uygun paketi ve ilk hafta planını alın.
+533	Yaklaşık 3 dakika
+534	Göndermeden kimse görmez
+535	Olmayanı açıkça yazarız
+536	Adımlar
+537	Ölçek
+538	Bugün
+539	İhtiyaçlar
+540	Cihazlar
+541	Planınız
+542	Anlık özete git
+543	İhtiyaç seçin, uyumu burada görün
+544	İşletmenizi tanıyalım
+545	Sektörünüze göre size uygun ekranları önereceğiz.
+546	Sektörünüz
+547	Seçin
+548	Restoran / dönerci
+549	Büfe
+550	Tekel
+551	Giyim / butik / ayakkabı
+552	Teknoloji mağazası
+553	Aksesuar mağazası
+554	Kırtasiye / kitapçı
+555	Pet shop
+556	Çiçekçi
+557	Berber / kuaför
+558	Oto yıkama / oto servis
+559	Kuru temizleme / terzi / ayakkabı tamiri
+560	Spor salonu / pilates / stüdyo
+561	Otel / pansiyon
+562	Diğer
+563	İşletmenizin adı
+564	(isteğe bağlı)
+565	Şehir
+566	Ne zaman başlamak istersiniz?
+567	Hemen
+568	Bir ay içinde
+569	Araştırıyorum
+570	İşletmeniz ne büyüklükte?
+571	Paket önerisi bu cevaplara göre yapılır.
+572	2–3 şube
+573	4 ve üzeri
+574	Günde yaklaşık kaç satış yapıyorsunuz?
+575	50'ye kadar
+576	200'den fazla
+577	Kaç masanız var?
+578	ör. 24
+579	Bugün nasıl çalışıyorsunuz?
+580	Şu an ne kullanıyorsunuz?
+581	Kâğıt ve defter
+582	Excel
+583	Yalnız yazarkasa
+584	Başka bir program
+585	Sizi en çok ne yoruyor?
+586	Seçtiklerinize göre bir sonraki adımda öneri yapacağız.
+587	Siparişler mutfağa geç ya da yanlış gidiyor
+588	Gün sonunda kasa tutmuyor
+589	Stokun ne zaman bittiğini geç fark ediyorum
+590	Hangi ürünün kazandırdığını bilmiyorum
+591	Veresiye defteri karışık
+592	Müşteri bir kez gelip bir daha gelmiyor
+593	Vardiya ve personel planı karışık
+594	Randevular çakışıyor ya da unutuluyor
+595	Şubeleri uzaktan izleyemiyorum
+596	Eski programdan geçmek gözümü korkutuyor
+597	Odalar karışıyor: çift rezervasyon, temizlenmemiş oda
+598	Neye ihtiyacınız var?
+599	Sektörünüze ve sorunlarınıza göre bazılarını işaretledik; dilediğinizi ekleyip çıkarın. Sağdaki panel programın hangilerini karşıladığını anında gösterir.
+600	Satış ve kasa
+601	Hızlı satış ve barkodlu kasa
+602	Önerildi
+603	Nakit, kart, havale, karma ödeme ve hesap bölme
+604	Kasa açma-kapama ve gün sonu
+605	Fiş ve mutfak yazıcısına yazdırma
+606	Kasada müşteriye dönük ikinci ekran
+607	Restoran ve kafe
+608	Masa planı ve doluluk
+609	Garsonun telefondan sipariş alması
+610	Rezervasyon ve bekleme listesi
+611	Paket servis, gel-al ve kurye takibi
+612	Komisyonsuz kendi online sipariş sayfanız
+613	Yemek platformu siparişlerinin aynı ekrana düşmesi
+614	Şartlı
+615	Hizmet sektörleri
+616	Randevu, koltuk ve usta takibi
+617	Oto yıkama: bölme takibi ve yıkamacı primi
+618	Teknik servis: cihaz kabul ve iş takibi
+619	Pasta veya çiçek siparişi ve üretim planı
+620	Rezervasyon şeması ve çakışmasız rezervasyon
+621	Ön büro: giriş, çıkış, doluluk
+622	Folyo: minibar, restoran, konaklama vergisi, kapora
+623	Kat hizmetleri ve arızalı oda takibi
+624	Stok ve ürün
+625	Stok, ürün kataloğu, beden ve renk varyantları
+626	Reçete ile hammadde düşümü ve maliyet
+627	Tedarikçiler ve barkod etiketi
+628	Eski programdan Excel/CSV ile aktarım
+629	Müşteri ve pazarlama
+630	Müşteri kartı ve veresiye takibi
+631	Sadakat puanı ve kampanyalar
+632	Müşteriye WhatsApp'tan mesaj
+633	Müşteri değerlendirmesi toplama
+634	Personel ve ekip
+635	Rol ve yetki: kim neyi görür
+636	Haftalık vardiya planı
+637	Personelin telefonunda günlük ekran ve kontrol listeleri
+638	Yoğun saat tahmini: kaç garson lazım
+639	Personel performansı, puantaj ve maaş
+640	Rapor ve yönetim
+641	Günlük özet ve satış raporları
+642	Muhasebe ve KDV özeti, banka hesapları
+643	Menü mühendisliği: hangi ürün kazandırıyor
+644	Birden fazla şubeyi tek hesaptan yönetme
+645	İşlem kaydı: kim ne yaptı
+646	Başka beklentiler
+647	e-Fatura / e-Arşiv
+648	Şu an yok
+649	Yazarkasa (ÖKC) bağlantısı
+650	İnternet yokken çalışma
+651	Otomatik toplu SMS veya WhatsApp gönderimi
+652	Listede olmayan bir ihtiyacınız var mı?
+653	ör. Özel bir rapor, belirli bir cihaz...
+654	Hangi cihazları kullanacaksınız?
+655	Program tarayıcıdan çalışır; bilgisayar, tablet ve telefonda aynı hesabı kullanırsınız. Kurulumda hangi cihazı nasıl bağlayacağımızı bu listeye göre konuşuruz.
+656	Tablet
+657	Fiş yazıcısı
+658	Mutfak yazıcısı
+659	Barkod okuyucu
+660	İkinci ekran
+661	Terazi
+662	Henüz cihazım yok
+663	Yazdır / PDF
+664	Bağlantıyı kopyala
+665	Canlı demoda deneyin
+666	Demo formuna geç
+667	Planı bize gönderin, sizi arayalım
+668	Görüşmede bu plan üzerinden ilerleriz; aynı soruları tekrar sormayız.
+669	Adınız soyadınız
+670	05xx xxx xx xx
+671	Sizi ne zaman arayalım?
+672	Öğle
+673	KVKK aydınlatma metnini
+674	okudum.
+675	Bu alanı boş bırakın
+676	Planı gönder
+677	Teşekkürler, planınız bize ulaştı. Sizi seçtiğiniz saatte arayacağız.
+678	Bilgileriniz şifreli bağlantıyla (HTTPS) gönderilir. Taslağınız yalnız bu cihazda saklanır; ad ve telefon saklanmaz.
+679	Geri
+680	Devam
+681	Anlık özet
+682	Henüz ihtiyaç seçmediniz.
+683	Önerilen paket
+684	Sektör paneli
+685	Görüşmede konuşalım
+686	Yüzde, yalnız sitede anlatılan özelliklere göre hesaplanır. Olmayanları açıkça yazarız.
+687	Baştan başla
+## iletisim/index.html
+688	QR
+## index.html
+689	Adisyon ve İşletme Yönetimi Programı | Tıkır
+690	Restoran, kafe, market, berber ve oto yıkama için bulut adisyon ve hızlı satış programı. QR menü, barkodlu kasa, stok, personel ve raporlar tek ekranda. Kurulum yok.
+691	Kurulum gerekiyor mu?
+692	Hayır. Program tarayıcıdan açılır. Yalnız fiş ve mutfak yazıcısı kullanacaksanız Windows bilgisayara küçük bir yazdırma aracı kurulur.
+693	Eski programımdaki veriler taşınır mı?
+694	Evet. Ürünlerinizi ve müşterilerinizi, veresiye bakiyeleriyle birlikte, Excel ya da CSV dosyasıyla tek seferde aktarabilirsiniz.
+695	Hangi sektörlere uygun?
+696	Restoran, kafe, market, berber ve oto yıkama başta olmak üzere 19 sektöre özel panel var. Her sektör kendi ekranlarını görür. Tamamı Sektörler sayfasında.
+697	Hangi cihazlarda çalışır?
+698	Bilgisayar, tablet ve telefonda; güncel bir tarayıcı yeterli. Aynı hesapla her cihazdan girersiniz.
+699	Fiş yazıcım çalışır mı?
+700	Fiş ve mutfak yazıcılarına Windows yazdırma aracıyla doğrudan yazdırılır. Yazıcı modeliniz için bize sorabilirsiniz.
+701	Yazarkasa (ÖKC) ve e-Fatura desteği var mı?
+702	Şu an yok. Yazarkasa bağlantısı ile e-Adisyon, e-Arşiv ve e-Fatura yol haritamızda.
+703	Personelim kendi telefonundan girebilir mi?
+704	Evet. Herkes kendi yetkisiyle kendi telefonundan girer. Garson siparişi telefondan alır; personel vardiyasını, bölümünü ve günlük hedefini \"Bugünüm\" ekranında görür, izin ve vardiya değişimi isteyebilir.
+705	Yemek platformlarından gelen siparişler ekrana düşer mi?
+706	Bunun için entegrasyon altyapısı var. Siparişlerin gelmesi için her platformda işletmenizin iş ortağı hesabı olması gerekir. Ayrıntılar için bize yazabilirsiniz.
+707	Müşteri mesajları otomatik mi gider?
+708	Hayır. Mesajlar WhatsApp bağlantısıyla gider ve her birini personeliniz tek dokunuşla kendisi gönderir.
+709	QR menü hangi dillerde?
+710	Türkçe, İngilizce, Almanca, Rusça ve Arapça. Menüde 14 alerjen ve diyet etiketi var; misafir istemediği içerikleri süzebilir.
+711	Verilerim güvende mi?
+712	Her işletmenin verisi ayrı tutulur, kişisel veriler şifreli saklanır, her işlem kimin yaptığıyla kayıtlıdır. Ayrıntılar Güvenlik sayfasında.
+713	Ürün tanıtımı
+714	Masada duran laptop ve telefon; ekranlarda programın örnek ekranları
+715	Tıkır ekranı: Genel bakış
+716	Tıkır ekranı: Masalar
+717	Tıkır ekranı: Fiş yazdırma
+718	Tıkır ekranı: Mutfak
+719	Tıkır ekranı: Otel
+720	Tıkır tablet ekranı: Genel bakış
+721	Tıkır tablet ekranı: Masalar
+722	Tıkır tablet ekranı: Fiş yazdırma
+723	Tıkır tablet ekranı: Mutfak
+724	Tıkır tablet ekranı: Otel
+725	Uygulamadan ekranlar
+726	Günün özeti tek ekranda.
+727	Net satış, günlük hedef, saatlik satış ve en çok satanlar; tablette canlı masa planı.
+728	Masalar canlı.
+729	Doluluk, oturma süresi, “hazır” ve garson çağrısı rozetleri; tablette masanın adisyonu.
+730	Fiş ve adisyon yazdırma.
+731	Adisyon tasarımını canlı önizleyin; “Kaydet ve yazdır” fişi bağlı yazıcıdan pencere açmadan çıkarır.
+732	Mutfak ekranı ve fırın panosu.
+733	Bekliyor, hazırlanıyor, hazır; fırındaki ürünün süresi canlı sayılır.
+734	Yeni: otel ve pansiyon.
+735	Rezervasyon şeması, ön büro, giriş/çıkış ve kat hizmetleri aynı programda.
+736	Masalar
+737	Fiş yazdırma
+738	Adisyon, kasa ve işletme yönetimi programı
+739	İşletmeniz
+740	tek ekranda.
+741	Yeni
+742	Menü mühendisliği ve yoğun saat tahmini.
+743	Adisyon, kasa, stok ve personel. Tarayıcıdan çalışır.
+744	Tanıtımı izleyin
+745	Restoran ve kafe.
+746	Sürükle-bırak masa planı, telefondan sipariş ve mutfak ekranı tek sistemde.
+747	Daha fazla bilgi
+748	Berber ve kuaför.
+749	Usta ve koltuk bazlı randevu, randevusuz gelenler için sıra ve müşteri notları.
+750	Oto yıkama ve oto servis.
+751	Hangi araç hangi bölmede, hangi aşamada; yıkamacı primleri otomatik hesaplanır.
+752	Market.
+753	Barkodlu hızlı kasa, tartılı ürün, veresiye ve stok takibi.
+754	Bilgisayarda, tablette, telefonda.
+755	Aynı hesap, aynı veriler. Kurulum gerekmez.
+756	Ekranlar örnek verilerle çizildi.
+757	Ekranı yakından görün
+758	Adisyon, kasa, stok ve personel. Tek hesapta, her cihazda. Kurulum yok; tarayıcıyı açın ve satışa başlayın.
+759	Bir arada
+760	Kasadan mutfağa, randevudan stoğa.
+761	Hepsi aynı hesapta, birbirine bağlı.
+762	Satılan ürün stoktan düşer, mutfak siparişi anında görür, gün sonu özeti kendiliğinden hazırlanır.
+763	tek hesap · her cihaz
+764	Tıkır’da bir arada
+765	Adisyon ve hızlı satış
+766	Masadan, tezgâhtan ya da paket; hesap kendiliğinden toplanır.
+767	Barkodlu kasa
+768	Tartılı ürün, karma ödeme ve hesap bölme.
+769	Mutfak ekranı ve yazıcı
+770	Garsonun aldığı sipariş mutfağa anında düşer.
+771	Çok dilli QR menü
+772	5 dil, 14 alerjen etiketi, masadan sipariş.
+773	Randevu ve sıra
+774	Usta ve koltuk bazlı randevu, randevusuz gelenlere sıra.
+775	Stok ve reçete
+776	Satılan ürünün hammaddesi stoktan düşer.
+777	Veresiye ve müşteri kartı
+778	Bakiye, müşteri notları ve tahsilat takibi.
+779	Vardiya planı, izin talebi, rol ve yetki.
+780	Raporlar ve gün sonu
+781	Gün sonu özeti, satış raporları ve menü mühendisliği.
+782	Rezervasyon şeması, folyo ve kat hizmetleri.
+783	Sadakat ve hediye kartı
+784	Sadakat puanı ve hediye kartı satışı.
+785	Tek hesaptan tüm şubeler, şube bazında yetki.
+786	Tüm özellikler
+787	Tanıtım videosu
+788	Kısa bir turla tanıyın.
+789	Sesli anlatımla baştan sona.
+790	Kurulumdan karekod menüye, sektör panellerinden güvenliğe kadar programı izleyin.
+791	Tanıtım videosunu oynat
+792	İzleyin · 1:23
+793	Video bölümleri
+794	0.00
+795	Giriş
+796	9.91
+797	18.08
+798	27.53
+799	Karekod menü
+800	35.28
+801	43.95
+802	50.33
+803	63.13
+804	73.54
+805	Başlayın
+806	Sektörünüzü seçin
+807	Size özel
+808	İşletmeniz hangisi?
+809	Seçin, panel size göre şekillensin.
+810	Her sektör kendi ekranlarını görür; restoran programına eklenmiş bir berber menüsü değil.
+811	Sektör seçin
+812	Berber
+813	Giyim
+814	+11 sektör
+815	Siparişler masadan mutfağa anında düşer.
+816	Yoğun saatte garson mutfakla salon arasında koşar, sipariş karışır, hesap kâğıtta kalır. Kapıda bekleyen misafir sıkılıp gider; gün sonunda hangi yemeğin gerçekten kazandırdığını kimse bilmez.
+817	Sürükle-bırak masa planı: salon, bahçe, teras ve doluluk tek bakışta
+818	Garson siparişi telefondan alır, mutfak ekranına ve yazıcısına anında düşer
+819	QR menü 5 dilde; misafir masadan sipariş verir, garson çağırır, hesap ister
+820	Rezervasyon ve bekleme listesi; misafir sırasını kendi telefonundan izler
+821	Restoran ve kafe sayfası
+822	Öne çıkanlar
+823	Öne çıkanları görün.
+824	Öne çıkan özellikler, yana kaydırılabilir
+825	Çok dilli QR menü.
+826	Misafir masadaki kodu okutur, menüyü kendi dilinde görür, alerjene göre süzer ve garson çağırır.
+827	Menü · Bahçe, masa 3
+828	EN
+829	DE
+830	RU
+831	AR
+832	Garson uygulaması ve mutfak ekranı.
+833	Sipariş garsonun telefonundan mutfak ekranına ve yazıcısına anında düşer.
+834	Hazırlanıyor
+835	Menü mühendisliği.
+836	Hangi yemeğin çok satıp az kazandırdığını görün, menünüzü ona göre düzenleyin.
+837	Son 30 gün
+838	Kâr ↑ · Satış →
+839	Menü mühendisliği örnek grafiği
+840	Bilmece
+841	Yıldız
+842	Zayıf
+843	Emektar
+844	Izgara köfte
+845	Sütlaç
+846	Lahmacun
+847	Salata
+848	Satış adedi
+849	Örnek ekran
+850	Randevu ve sıra.
+851	Usta ve koltuk bazlı randevu; randevusuz gelenler için sıra ve geri çağırma.
+852	Emre usta · Selin
+853	Murat B.
+854	Saç + sakal · Emre usta
+855	Geldi
+856	Kerem T.
+857	Saç kesimi · Can usta
+858	Onaylandı
+859	Zeynep Ç.
+860	Boya + fön · Selin
+861	Okan Y.
+862	Damat tıraşı · Emre usta
+863	Sırada
+864	Barkodlu hızlı kasa.
+865	Tartılı ürün, IMEI'li cihaz ve karma ödeme tek fişte.
+866	Satış #2481
+867	Kasa 1
+868	Süt 1 L
+869	Domates
+870	1,240 kg
+871	Ekmek ×2
+872	Deterjan 2,5 kg
+873	Toplam
+874	Nakit ₺ 100
+875	Kart ₺ 206,60
+876	Yoğun saat tahmini.
+877	Program geçmiş satışlarınıza bakar ve "Cuma akşamı kaç garson lazım?" sorusuna cevap verir.
+878	Cuma
+879	Satış adedi, saatlik
+880	20:00 için örnek tahmin:
+881	5 garson
+882	Yoğun saat tahmini örnek grafiği
+883	Kesikli çizgi: tahmin · Örnek ekran
+884	Personelin kendi ekranı.
+885	Vardiya, bölüm, izin talebi ve fotoğraflı açılış listesi telefonda.
+886	Bugünüm
+887	Ayşe K.
+888	Vardiya
+889	Bölüm
+890	Salon · Bahçe
+891	Bugünkü satış
+892	Açılış listesi
+893	6 / 6 tamam
+894	Önceki özellik
+895	Sonraki özellik
+896	Canlı deneme
+897	Kendiniz deneyin.
+898	Bir dakikalığına misafir olun.
+899	Menüden yemek seçin, siparişi gönderin ve mutfak ekranına düşüşünü izleyin. Hesap kasada kendiliğinden toplanır.
+900	Bahçe · Masa 3
+901	Menü dili
+902	Mercimek çorbası
+903	Mercimek çorbası azalt
+904	Mercimek çorbası ekle
+905	Izgara köfte azalt
+906	Izgara köfte ekle
+907	Lahmacun azalt
+908	Lahmacun ekle
+909	Fırın sütlaç
+910	Fırın sütlaç azalt
+911	Fırın sütlaç ekle
+912	Ayran
+913	Ayran azalt
+914	Ayran ekle
+915	Türk kahvesi
+916	Türk kahvesi azalt
+917	Türk kahvesi ekle
+918	Sepetiniz
+919	Siparişi gönder
+920	Garson çağır
+921	Sipariş yok
+922	Henüz sipariş yok. Telefondaki menüden bir şey seçin.
+923	Kasa · Bahçe, masa 3
+924	Masa boş
+925	Hesap
+926	Bu bir deneme ekranıdır; seçimleriniz hiçbir yere gönderilmez. Ürünler ve fiyatlar örnektir.
+927	Telefonunuzla deneyin
+928	Kameranızla okutun; deneme telefonunuzda açılsın. Siparişi telefondan verin, mutfağa düşüşünü burada izleyin.
+929	Sektörünüze göre şekillenir.
+930	Kayıtta sektörünüzü seçersiniz.
+931	Panel yalnız işletmenize gereken ekranları gösterir: restoranda masa planı ve mutfak ekranı, berberde randevu, markette barkodlu kasa. Gereksiz menülerle uğraşmazsınız.
+932	Sürükle-bırak masa planı
+933	QR menü 5 dilde
+934	Usta ve koltuk bazlı randevu takvimi
+935	Randevusuz gelenler için sıra (walk-in)
+936	Oto yıkama ve oto servis
+937	Bölme (bay) takibi
+938	Yıkamacı primleri otomatik hesaplanır
+939	Yıkama kartı ile peşin paket satışı
+940	Barkodlu hızlı kasa ve tartılı ürün desteği
+941	Nakit, kart, veresiye ve karma ödeme
+942	Stok hareketleri, tedarikçiler, barkod etiketi
+943	19 sektörün tamamını görün
+944	Panel kurucu
+945	Panelinizi kurun.
+946	İki soruyu cevaplayın.
+947	İşletmeniz için açılacak ekranları hemen görün.
+948	İşletmeniz ne iş yapıyor?
+949	Yalnız ben
+950	2–5 kişi
+951	6 kişi ve üzeri
+952	Sizin paneliniz
+953	2–5 kişilik bir ekip için önerilen kurulum. Kayıttan sonra istediğinizi açıp kapatabilirsiniz.
+954	Masa planı
+955	Garson uygulaması
+956	Paket servis
+957	Personel rolleri ve yetkiler
+958	Vardiya planı
+959	Raporlar
+960	Bu kurulum için iletişime geç
+961	Bu kurulumu bana gösterin
+962	Zaman hesabı
+963	Kâğıt işi size kaça mal oluyor?
+964	Adisyon kâğıdı, randevu defteri, gün sonu sayımı ve Excel.
+965	Bunlara ayırdığınız süreyi girin, gerisini biz hesaplayalım.
+966	Günde bu işlere ayırdığınız süre
+967	45 dk
+968	Haftada açık olduğunuz gün
+969	6 gün
+970	Ayda yaklaşık
+971	saat
+972	Yılda yaklaşık 29 tam iş günü.
+973	Tıkır'da siparişler, randevular ve gün sonu raporu ekranda hazır olur. Bu sürenin ne kadarını geri kazanacağınızı bizimle konuşarak kendi işletmenize göre görün.
+974	Hesap yalnız sizin girdiğiniz rakamlarla yapılır; bir iş günü 8 saat sayıldı.
+975	Ekip
+976	Bütün ekip. Tek sistemde.
+977	rol, sahipten mutfağa
+978	sektöre hazır panel
+979	alerjen etiketi
+980	Herkes kendi yetkisiyle girer.
+981	Garson sipariş alır, kasiyer ödemeyi alır, mutfak yalnız kendi ekranını görür. Siz her şeyi görürsünüz.
+982	Açılış
+983	Vardiya başı
+984	Öğle servisi
+985	Önce ve sonra
+986	Kâğıttan ekrana.
+987	Çizgiyi sağa sola çekin.
+988	Aynı masanın siparişi, bir kâğıt adisyonda ve Tıkır'ın gerçek ekranında.
+989	ADİSYON
+990	Masa
+991	Ali
+992	Tarih
+993	Adet
+994	Cinsi
+995	Tutar
+996	ızgara köfte
+997	çorba
+998	merc. çorba
+999	ayran
+1000	çay
+1001	(sonra)
+1002	kuver?
+1003	Tıkır gerçek uygulama ekranı: masanın siparişi sepette, mutfağa gönderildi
+1004	Önce ve sonra karşılaştırması: kâğıt adisyon ile ekran
+1005	Kâğıt adisyon
+1006	Kâğıtta
+1007	Sipariş el yazısıyla mutfağa taşınır.
+1008	Hesap elle toplanır.
+1009	Gün sonunda ne sattığınızı tahmin edersiniz.
+1010	Sipariş telefondan mutfak ekranına düşer.
+1011	Hesap kendiliğinden toplanır, istenirse bölünür.
+1012	Gün sonu özeti hazırdır.
+1013	Nasıl başlarsınız
+1014	Başlamak kolay
+1015	Dört adımda satışa hazır.
+1016	Kurulum yok.
+1017	Program tarayıcıdan açılır; bilgisayar, tablet ve telefonda aynı hesap.
+1018	Hesabınızı açın
+1019	Bize yazın, hesabınızı birlikte açalım. Programı indirmeniz gerekmez.
+1020	19 sektörden birini seçin; panel ve menüler ona göre hazırlanır.
+1021	Verilerinizi taşıyın
+1022	Eski programınızdaki ürün ve müşterileri Excel ile tek seferde aktarın.
+1023	Satışa başlayın
+1024	Windows yazdırma aracıyla fiş ve mutfak yazıcınızı bağlayın, ilk satışı yapın.
+1025	Neden Tıkır
+1026	Klasik adisyon programlarından farkı.
+1027	Her sektör kendi ekranlarını görür; size gereksiz menü kalabalığı yok.
+1028	Hangi yemeğin size para kazandırdığını görürsünüz.
+1029	Yoğun saat tahmini
+1030	Cuma akşamı kaç garson lazım, geçmiş satışlarınıza bakıp program söyler.
+1031	Personelin kendi uygulaması
+1032	Vardiya, bölüm, izin talebi ve kontrol listesi personelin telefonunda.
+1033	Çok dilli QR menü ve alerjen filtresi
+1034	Turistik bölgeler için 5 dil; misafir "şunları içermesin" diye süzer.
+1035	Bekleme listesi ve sıra sayfası
+1036	Kapıdaki kalabalığı müşteri kaybetmeden yönetirsiniz; misafir sırasını telefondan izler.
+1037	Yeni bir gelir kapısı; kodla her kasada, kısmen de kullanılır.
+1038	Kolay geçiş
+1039	Eski programınızdaki ürün ve müşterileri, veresiye bakiyeleriyle, Excel ile tek seferde taşırsınız.
+1040	Tarayıcıdan açılır; her cihazda aynı hesap.
+1041	Hangi cihazlarla çalışır
+1042	Elinizdeki cihazlarla başlayın.
+1043	Program tarayıcıda çalışır, ek bir kasa cihazı şart değildir. Yazıcı kullanacaksanız Windows bilgisayara küçük bir yazdırma aracı kurulur.
+1044	Güncel bir tarayıcı yeterli. Aynı hesapla kasadan, tabletten ya da telefondan girersiniz.
+1045	Fiş ve mutfak yazıcısı
+1046	Windows yazdırma aracıyla fiş ve mutfak yazıcılarına doğrudan yazdırılır.
+1047	Barkodla hızlı satış, tartılı ürünler ve IMEI'li cihazlar. Ürünlerinize barkod etiketi de basarsınız.
+1048	Müşteri ekranı
+1049	Kasadaki ikinci ekranda müşteri sepetini ve tutarı görür.
+1050	Garsonun telefonu
+1051	Garson siparişi kendi telefonundan alır, yalnız kendi bölümünün masalarını görür.
+1052	Siparişler mutfaktaki ekrana ve mutfak yazıcısına anında düşer.
+1053	Yazıcı ya da barkod okuyucu modelinizden emin değil misiniz?
+1054	Bize sorun
+1055	, birlikte bakalım.
+1056	Verileriniz sizindir.
+1057	Güvenli ortamda saklama
+1058	Şifreli kişisel veri
+1059	Program güvenli sunucularda çalışır, verileriniz güvenli ortamda saklanır. Kimin neyi göreceğine siz karar verirsiniz.
+1060	Yapılan her işlem, kimin ve ne zaman yaptığıyla birlikte kayıt altına alınır.
+1061	Güvenlik ve KVKK ayrıntıları
+1062	Örnek yorumlar
+1063	İşletmeler ne diyebilir?
+1064	Örnek yorum
+1065	"Garson siparişi masada telefondan giriyor, mutfakta ekrana düşüyor. Kâğıt adisyon taşımayı bıraktık."
+1066	İstanbul'da bir kafe sahibi
+1067	"Randevuları defterden takvime taşıdık. Hangi ustanın ne zaman boş olduğunu artık herkes görüyor."
+1068	İzmir'de bir berber salonu sahibi
+1069	"Barkodla satış yapıyoruz; veresiye defterindeki bakiyeleri de Excel ile programa aktardık."
+1070	Ankara'da bir mahalle marketi işletmecisi
+1071	Bunlar gerçek müşteri yorumu değil, örnektir. Gerçek yorumlar geldiğinde bunların yerine konacak.
+1072	Paketler
+1073	İşletmenize uyan paketi seçin.
+1074	Şube ve personel sayınıza göre.
+1075	Önce programı size gösterelim, sonra karar verin.
+1076	Tarayıcıdan açılır, her cihazda aynı hesap.
+1077	Ürün ve müşterileriniz Excel ile tek seferde taşınır.
+1078	Programı işletmenize göre size gösterelim, sonra karar verin.
+1079	Taahhüt yok
+1080	Aboneliğinizi dönem sonunda sonlandırabilirsiniz.
+1081	Daha az kayıp, daha hızlı servis.
+1082	Restoran ve kafe için adisyon programı seçerken bakılacak 10 nokta: kurulum, cihaz, garson uygulaması, mutfak ekranı, QR menü, yazıcı, veri taşıma ve güvenlik.
+1083	QR menü nasıl hazırlanır, alerjen bilgisi neden önemli?
+1084	QR menüyü adım adım hazırlayın: ürün açıklaması, fotoğraf, çok dilli menü, 14 alerjen etiketi, masa kodları ve masadan sipariş. Sık yapılan hatalar da burada.
+1085	6 dk okuma
+1086	Menü mühendisliği nedir, hangi yemek kazandırır nasıl anlaşılır?
+1087	Menü mühendisliği; her ürünü satış adedi ve kâr katkısına göre yıldız, emektar, bilmece ve zayıf olarak ayırır. Hesaplama adımları, örnek ve her gruba ne yapılacağı.
+1088	Tüm yazılar
+1089	Sık sorulan sorular.
+1090	Sorularda ara
+1091	Sorularda arayın: yazıcı, şube, QR menü…
+1092	Soru grupları
+1093	Tümü
+1094	Başlarken
+1095	Cihaz ve donanım
+1096	Ücret ve güvenlik
+1097	Restoran, kafe, market, berber ve oto yıkama başta olmak üzere 19 sektöre özel panel var. Her sektör kendi ekranlarını görür. Tamamı
+1098	sayfasında.
+1099	Fiş ve mutfak yazıcılarına Windows yazdırma aracıyla doğrudan yazdırılır. Yazıcı modeliniz için bize
+1100	sorabilirsiniz
+1101	İnternet kesilirse ne olur?
+1102	Program bulut tabanlıdır ve internet bağlantısıyla çalışır. Kesintiye karşı telefonunuzun mobil verisini ya da ikinci bir hattı yedek bağlantı olarak kullanmanızı öneririz. Kayıtlarınız sunucuda saklandığı için bağlantı gelince kaldığınız yerden devam edersiniz.
+1103	Evet. Herkes kendi yetkisiyle kendi telefonundan girer. Garson siparişi telefondan alır; personel vardiyasını, bölümünü ve günlük hedefini "Bugünüm" ekranında görür, izin ve vardiya değişimi isteyebilir.
+1104	Birden fazla şubem var, kullanabilir miyim?
+1105	Evet. Şubelerinizi tek hesaptan yönetir, şube bazında yetki verir ve şubeleri karşılaştırırsınız. Başlangıç ve İşletme paketleri tek şube içindir; birden fazla şubesi olan işletmeler Zincir paketini kullanır.
+1106	Bunun için entegrasyon altyapısı var. Siparişlerin gelmesi için her platformda işletmenizin iş ortağı hesabı olması gerekir. Ayrıntılar için bize
+1107	yazabilirsiniz
+1108	Her işletmenin verisi ayrı tutulur, kişisel veriler şifreli saklanır, her işlem kimin yaptığıyla kayıtlıdır. Ayrıntılar
+1109	Verilerim hangi ülkede saklanıyor?
+1110	Ayrıntılar
+1111	Aboneliği nasıl sonlandırırım?
+1112	Taahhüt yoktur; bize yazmanız yeterli, aboneliğiniz dönem sonunda sona erer. Koşullar
+1113	sayfasında yer alacak.
+1114	Bu aramaya uygun soru bulamadık.
+1115	, cevaplayalım.
+1116	Cevabını bulamadığınız bir soru mu var?
+1117	Yerli yazılım
+1118	İşiniz tıkır tıkır işlesin.
+1119	Tıkır, SC Mobile Studio tarafından Türkiye’de geliştirilen bir işletme programıdır. Adı “tıkır tıkır işliyor” sözünden gelir: kasa, mutfak, masa ve stok aksamadan, saat gibi çalışsın diye. Buradaki restoran, kafe, market ve berberlerin gündelik işine göre tasarlanır.
+1120	Türkiye’de geliştirildi
+1121	Türkçe arayüz, Türk lirası
+1122	Önerileriniz geliştiren ekibe ulaşır
+1123	Son yenilikleri görün
+1124	Anlatmayalım, kendiniz kullanın.
+1125	Kayıt olmadan örnek bir restoran, market, tekel ya da kuaför hesabı açın; satış yapın, masa açın, raporlara bakın.
+1126	Canlı demoyu aç
+1127	Kayıt yok · telefonda da çalışır
+1128	Size özel plan
+1129	Program sizin işletmenize yeter mi?
+1130	Altı kısa adımda ihtiyaçlarınızı seçin. Neyin programda olduğunu, neyin olmadığını anında görün; size uygun paketi ve ilk hafta planını alın.
+1131	İhtiyaç analizine başla
+1132	Yaklaşık 3 dakika · Göndermeden kimse görmez
+## kafe/index.html
+1133	Kafe Adisyon Programı ve QR Menü | Tıkır
+1134	Kafeler için adisyon ve hızlı satış programı: tezgâhta hızlı satış, masadan QR sipariş, 5 dilde menü, reçeteyle stok, sadakat puanı ve hediye kartı.
+1135	Tezgâhta satış ve masa servisi birlikte kullanılabilir mi?
+1136	Evet. Hızlı satış ekranı ve masa planı aynı programdadır; ikisini aynı gün içinde kullanırsınız.
+1137	Türkçe, İngilizce, Almanca, Rusça ve Arapça. Menüde 14 alerjen ve diyet etiketi var.
+1138	Reçeteyle stok düşümü nasıl çalışır?
+1139	Ürüne reçete tanımlarsınız; her satışta reçetedeki hammaddeler stoktan düşer ve ürünün maliyeti hesaplanır.
+1140	Sadakat kartı var mı?
+1141	Sadakat puanı ve kampanyalar tanımlanır; ayrıca hediye kartı satılır ve kısmen kullanılabilir.
+1142	Hayır. Program tarayıcıdan açılır. Fiş yazıcısı kullanacaksanız Windows bilgisayara küçük bir yazdırma aracı kurulur.
+1143	/ Kafe
+1144	Kafeler için adisyon ve QR menü programı
+1145	Sabah tezgâhta kahve kuyruğu, öğleden sonra dolan masalar. Yabancı misafir menüyü anlamaz, garson masaya yetişemez; ay sonunda hangi içeceğin gerçekten kazandırdığını bilmezsiniz.
+1146	Tıkır · Hızlı satış
+1147	Hızlı satış ekranı
+1148	Tezgâhta kuyruk kısalır. Masadaki misafir kendi dilinde sipariş verir. Her latte, reçetesindeki sütü stoktan kendisi düşer.
+1149	Kafe için neler var?
+1150	Tezgâhta hızlı satış
+1151	Al-götür siparişler hızlı satış ekranından saniyeler içinde girilir; nakit, kart ve karma ödeme.
+1152	Masadan QR sipariş
+1153	Misafir masadaki kodu okutur, siparişini kendisi verir, garson çağırır ya da hesabı ister.
+1154	5 dilde menü ve alerjenler
+1155	Türkçe, İngilizce, Almanca, Rusça ve Arapça. 14 alerjen ve diyet etiketiyle misafir menüyü süzebilir.
+1156	Salon ve bahçe ayrı bölümler; hangi masada hesap açık, tek bakışta.
+1157	Reçeteyle stok
+1158	Her latte kendi reçetesindeki sütü ve kahveyi stoktan düşer; reçete maliyetini görürsünüz.
+1159	Düzenli gelen misafire puan ve kampanya tanımlarsınız.
+1160	Hediye kartı satarsınız; kısmen kullanılabilir, bakiyesi takip edilir.
+1161	Hangi içecek ve tatlının çok satıp az kazandırdığını görür, menünüzü ona göre düzenlersiniz.
+1162	Hızlı satış
+1163	Tezgâhta sepet, not ve “Kaydet ve yazdır”.
+1164	Hangi masada hesap açık, tek bakışta.
+1165	Fiş ve adisyon tasarımı
+1166	Logonuz, QR kodlarınız, canlı önizleme.
+1167	Hangi içecek gerçekten kazandırıyor?
+1168	Barista fotoğraflı açılış listesini tamamlar; vardiyası telefonunda.
+1169	Sabah kuyruğu
+1170	Al-götür siparişler tezgâhta hızlı satış ekranından girilir.
+1171	Öğleden sonra
+1172	Masadaki misafir QR menüden kendi dilinde sipariş verir; sipariş bara düşer.
+1173	Kasa kapanır; hangi ürünün ne kadar kazandırdığı raporda.
+1174	Masa planı, garson uygulaması ve mutfak ekranı.
+1175	Pasta siparişi, üretim planı ve vitrin satışı.
+1176	5 dilde menü, alerjen filtresi, masadan sipariş.
+## kullanim-kosullari/index.html
+1177	Kullanım Koşulları | Tıkır
+1178	Tıkır kullanım koşulları: web sitesinin ve programın kullanımına ilişkin şartlar, taraflar ve sorumluluklar.
+1179	Taraflar ve hizmetin tanımı
+1180	Bu koşullar,
+1181	("Tıkır") ile programı kullanan işletme ("Kullanıcı") arasındaki ilişkiyi düzenler. Tıkır; adisyon, hızlı satış, stok, müşteri, randevu, personel ve raporlama özellikleri sunan, tarayıcıdan çalışan bulut tabanlı bir işletme yönetimi programıdır.
+1182	Hesap ve kullanım
+1183	Kullanıcı, hesabına giriş bilgilerini korumaktan ve personeline verdiği yetkilerden sorumludur. Program hukuka aykırı amaçlarla kullanılamaz.
+1184	Abonelik ve ödeme
+1185	Kullanıcı, kendisine sunulan teklife göre bir paket seçer. Abonelik seçilen dönem için peşin ödenir ve dönem sonunda Kullanıcı aksini bildirmedikçe yenilenir. Taahhüt yoktur.
+1186	Verilerin sahipliği
+1187	Programa girilen ürün, müşteri, satış ve diğer tüm işletme verileri Kullanıcı'ya aittir. Tıkır bu verileri yalnız hizmeti sunmak için işler ve satmaz.
+1188	Hizmet sürekliliği
+1189	Hizmetin kesintisiz çalışması için makul özen gösterilir. Planlı bakım çalışmaları mümkün olduğunca önceden duyurulur. Program internet bağlantısıyla çalışır; bağlantıdan kaynaklanan kesintiler Tıkır'ın sorumluluğunda değildir.
+1190	Fikrî mülkiyet
+1191	Program, site içeriği, metinler, görseller ve tasarım Tıkır'a aittir; izinsiz kopyalanamaz, çoğaltılamaz ve yayımlanamaz.
+1192	Fesih
+1193	Kullanıcı aboneliğini dilediği zaman sonlandırabilir; abonelik ödenmiş dönemin sonunda sona erer. Koşulların ağır ihlali hâlinde Tıkır hesabı askıya alabilir.
+1194	Uyuşmazlık
+1195	Bu koşullara Türkiye Cumhuriyeti hukuku uygulanır.
+## kvkk/index.html
+1196	KVKK Aydınlatma Metni | Tıkır
+1197	Tıkır KVKK aydınlatma metni: hangi kişisel verilerin hangi amaçla işlendiği ve 6698 sayılı Kanun kapsamındaki haklarınız.
+1198	KVKK
+1199	Veri sorumlusu
+1200	6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") kapsamında veri sorumlusu
+1201	'dır (
+1202	iletişim sayfasında belirtilen adres
+1203	). Bu metin, internet sitemizi ziyaret eden, demo talep eden ve bizimle iletişime geçen kişilere yöneliktir.
+1204	İşlenen kişisel veriler ve amaçları
+1205	Demo ve iletişim formunda paylaştığınız ad soyad, işletme adı, sektör ve telefon numarası; talebinize dönüş yapmak, size programı tanıtmak, teklif hazırlamak ve sözleşme öncesi süreci yürütmek amacıyla işlenir. Sitenin güvenli çalışması için sunucu kayıtları (IP adresi, tarih ve saat, tarayıcı bilgisi) tutulabilir.
+1206	Verilerin aktarılması
+1207	Kişisel verileriniz pazarlama amacıyla üçüncü kişilere satılmaz. Hizmetin sunulması için çalıştığımız barındırma ve iletişim altyapısı sağlayıcılarına, yalnız gerekli olduğu ölçüde ve KVKK'nın 8. ve 9. maddelerine uygun olarak aktarılabilir; yasal zorunluluk hâlinde yetkili kurumlarla paylaşılabilir.
+1208	Toplama yöntemi ve hukuki sebep
+1209	Verileriniz sitedeki formlar, telefon, e-posta ve WhatsApp üzerinden elektronik ortamda toplanır. Hukuki sebepler: bir sözleşmenin kurulmasıyla doğrudan ilgili olması (md. 5/2-c), hukuki yükümlülüklerin yerine getirilmesi (md. 5/2-ç) ve temel hak ve özgürlüklerinize zarar vermemek kaydıyla meşru menfaatimiz (md. 5/2-f).
+1210	Saklama süresi
+1211	Demo talebiniz sözleşmeye dönüşmezse verileriniz en geç 2 yıl içinde silinir ya da anonim hâle getirilir; ilgili mevzuatta öngörülen süreler saklıdır.
+1212	Haklarınız
+1213	KVKK'nın 11. maddesi uyarınca verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltilmesini ya da silinmesini isteme, aktarıldığı kişileri bilme ve itiraz etme haklarına sahipsiniz. Başvurularınızı
+1214	iletişim sayfasındaki kanallar
+1215	üzerinden iletebilirsiniz; en geç 30 gün içinde cevaplanır.
+1216	Programı kullanan işletmelerin verileri için programdaki KVKK sayfasına bakın:
+1217	programdaki KVKK sayfası
+## market/index.html
+1218	Market Barkod ve Kasa Programı | Tıkır
+1219	Marketler için barkodlu hızlı satış programı: tartılı ürün, veresiye takibi, stok, barkod etiketi ve müşteri ekranı. Tarayıcıdan çalışır, kurulum yok.
+1220	Barkod okuyucum çalışır mı?
+1221	Klavye gibi çalışan barkod okuyucular tarayıcıda doğrudan çalışır. Modeliniz için bize sorabilirsiniz.
+1222	Eski programımdaki veresiye bakiyeleri taşınır mı?
+1223	Evet. Müşterilerinizi bakiyeleriyle birlikte Excel ya da CSV dosyasıyla aktarabilirsiniz.
+1224	Yazarkasa (ÖKC) bağlantısı var mı?
+1225	Birden fazla kasa kullanabilir miyim?
+1226	Evet. Aynı hesapla birden fazla cihazdan girilir; kasa hareketleri ve gün sonu raporlarda görünür.
+1227	/ Market
+1228	Marketler için barkodlu kasa ve stok programı
+1229	Kasada kuyruk uzar, tartılı ürün ve veresiye defteri işi yavaşlatır. Stok sayımı bir gün sürer, hangi ürünün bittiğini raf boşalınca öğrenirsiniz.
+1230	Tıkır · Mağaza
+1231	Mağaza ekranı
+1232	Barkod okutulur, fiş çıkar. Veresiye defteri kaybolmaz. Hangi ürünün bittiğini raf boşalmadan görürsünüz.
+1233	Market için neler var?
+1234	Barkodlu hızlı kasa
+1235	Ürün okutulur, fiş çıkar. Kasadaki kuyruk kısalır.
+1236	Tartılı ürün
+1237	Meyve, sebze ve şarküteri ürünleri kiloyla aynı fişe eklenir.
+1238	Tek fişte birden fazla ödeme yöntemi; veresiye müşteri kartına işlenir.
+1239	Stok, tedarikçi ve barkod etiketi
+1240	Stok hareketleri, tedarikçiler ve raf için barkod etiketi aynı programda.
+1241	Bir kategorideki ya da bir tedarikçinin ürünlerinin fiyatını tek seferde güncellersiniz.
+1242	Kasadaki ikinci ekranda müşteri sepeti ve tutarı görür.
+1243	Veresiye takibi
+1244	Her müşterinin bakiyesi ve hareketleri kartında. Defter kaybolmaz, hesap karışmaz.
+1245	Eski programınızdaki ürünleri ve müşterileri, veresiye bakiyeleriyle, Excel ile tek seferde aktarın.
+1246	Raf ve fiyat etiketi
+1247	Fiyatı değişen ürünlerin etiketi tek seferde; birim fiyat uyarısı.
+1248	Ürün etiketi
+1249	EAN-13 ve Code128 barkodlu etiket yazdırma.
+1250	Sepet, kampanya, kupon ve karma ödeme.
+1251	Tıkır · Raf ve fiyat etiketi
+1252	Kasa açılır, açılış listesi telefondan tamamlanır.
+1253	Barkod okutulur, tartılı ürün eklenir; müşteri tutarı ikinci ekranda görür.
+1254	Veresiye
+1255	Veresiye alan müşterinin bakiyesi kartına işlenir; ödeme yaptığında düşer.
+1256	Kasa kapanır; satış, ödeme yöntemi ve stok raporları hazırdır.
+1257	Beden ve renk varyantları, iade ve değişim.
+## otel/index.html
+1258	Otel ve Pansiyon Programı: Ön Büro ve Rezervasyon | Tıkır
+1259	Otel ve pansiyon için bulut ön büro programı: rezervasyon şeması, çakışmasız rezervasyon, giriş/çıkış, folyo, kat hizmetleri ve doluluk raporu.
+1260	Aynı odaya iki rezervasyon girilebilir mi?
+1261	Hayır. Program çakışan geceyi kabul etmez; aynı anda gelen istekler arasında da yalnız biri kaydedilir.
+1262	Restoran ve minibar harcamaları odaya yazılır mı?
+1263	Evet. Minibar, restoran ve bar harcamaları folyoya eklenir; çıkışta tek hesapta görünür ve kalan tutar normal kasadan alınır.
+1264	Online rezervasyonda ödeme alınıyor mu?
+1265	Hayır. Online sayfa bir rezervasyon talebidir; ödeme girişte alınır.
+1266	Rezervasyonun nereden geldiğini görebilir miyim?
+1267	Evet. Her rezervasyona kaynak yazılır (telefon, kapıdan, online sayfa, acente gibi). Raporda kaynak bazında rezervasyon, gece ve gelir görünür.
+1268	Kimlik bildirimini program mı gönderir?
+1269	Program, konaklayanların kimlik bildirimi için gereken listeyi hazırlar; bildirimi siz yaparsınız.
+1270	Otelde restoran ya da kafe de var, ayrı program gerekir mi?
+1271	Hayır. Masa, mutfak ve hızlı satış ekranları aynı hesapta; harcamayı odaya yazabilirsiniz.
+1272	Eski programımdaki bilgileri aktarabilir miyim?
+1273	Evet. Geçiş sihirbazı müşteri, ürün ve tedarikçileri aktarır; önce kontrol eder, yarıda kalırsa kaldığı yerden sürer, 14 gün içinde geri alınabilir.
+1274	/ Otel ve pansiyon
+1275	Yeni · v2.06
+1276	Otel ve pansiyonlar için ön büro ve rezervasyon programı
+1277	Rezervasyonlar defterde, telefonda ve mesajlarda dağınık. Aynı oda iki misafire verilir, çıkışta minibar unutulur, resepsiyon hangi odanın temizlendiğini bilmez.
+1278	Ön büro
+1279	Folyo
+1280	Online talep sayfası
+1281	ADR / RevPAR
+1282	Kimlik bildirimi listesi
+1283	Tıkır · Ön büro
+1284	Ön büro ekranı
+1285	bu gece dolu
+1286	bugün giriş
+1287	oda hazır
+1288	Telefonda aynı ekran
+1289	Hangi oda boş, hangisi kirli, kim bugün çıkıyor: tek ekranda. Aynı oda iki misafire verilmez. Minibar da restoran da çıkışta aynı folyoda.
+1290	Otel ve pansiyon için 69 özellik
+1291	Rezervasyondan çıkışa, aynı ekranda.
+1292	Özellik başlıkları
+1293	Rezervasyon
+1294	Folyo ve ödeme
+1295	Raporlar ve kimlik bildirimi
+1296	Misafir kartı
+1297	Otelin restoranı ve fazlası
+1298	Tıkır · Yeni rezervasyon
+1299	Yeni rezervasyon ekranı
+1300	10 özellik
+1301	Telefonda konuşurken bir dakikada kaydedin.
+1302	Giriş ve çıkış tarihi, yetişkin ve çocuk sayısı
+1303	Oda tipi kartlarında toplam fiyat ve boş oda sayısı
+1304	Dolu oda tipi seçilemez
+1305	Oda baştan seçilir ya da “girişte otomatik atansın”
+1306	Pansiyon tipi: yalnız oda, oda + kahvaltı, yarım pansiyon
+1307	Opsiyonlu ya da onaylı kayıt, tahmini geliş saati
+1308	Kapora ve indirim rezervasyonda
+1309	Özel istek ve not alanı
+1310	En az gece kuralı
+1311	Çakışmasız kayıt: aynı oda aynı geceye bir kez
+1312	Tıkır · Rezervasyon şeması
+1313	Rezervasyon şeması ekranı
+1314	6 özellik
+1315	Hangi oda hangi gece dolu, tek bakışta.
+1316	Odalar satırda, günler sütunda
+1317	14 ya da 31 günlük görünüm, tarih seçici ve “Bugün”
+1318	Opsiyonlu, onaylı, konaklıyor ve çıktı ayrı renkte
+1319	Her oda tipi için o gece kaç boş oda kaldığı
+1320	Oda numarasının altında temizlik durumu
+1321	Arızalı ya da satış dışı oda işaretli
+1322	7 özellik
+1323	Resepsiyonun günü bu ekranla başlar.
+1324	Bu gece doluluk yüzdesi
+1325	Ortalama oda fiyatı ve oda başı gelir
+1326	Konaklayan oda ve misafir sayısı
+1327	Bugün girişler: tek dokunuşla “Giriş yap”
+1328	Bugün çıkışlar ve konaklayanlar listesi
+1329	“Kapıdan gelen misafir” için hızlı kayıt
+1330	Oda durumu özeti: hazır, kirli, arızalı
+1331	Tıkır · Folyo
+1332	Folyo ekranı
+1333	8 özellik
+1334	Çıkışta hiçbir harcama unutulmaz.
+1335	Konaklama ve pansiyon satırları
+1336	Minibar, restoran / bar ve diğer harcamalar odaya
+1337	Yanlış satır tek dokunuşla iptal
+1338	Konaklama vergisi folyoda ayrı satır
+1339	Kapora ve ara ödemeler düşülür, kalan tutar görünür
+1340	Çıkışta kalan tutar normal kasadan alınır
+1341	Folyoyu yazdır
+1342	Konaklama sırasında oda değiştir
+1343	Tıkır · Kat hizmetleri
+1344	Kat hizmetleri ekranı
+1345	Resepsiyon hangi odanın hazır olduğunu bilir.
+1346	Yapılacaklar, kirli, temiz, kontrol edildi, arızalı süzgeçleri
+1347	Bugün giriş olan oda saatiyle işaretli
+1348	Dolu odada konaklayan misafirin adı
+1349	Arızalı oda satış dışı; nedeni ve tarihi notta
+1350	“Satışa aç” ile oda yeniden satılır
+1351	Tıkır · Oda tipleri ve fiyatlar
+1352	Oda tipleri ve fiyatlar ekranı
+1353	Fiyat kuralını bir kez girin, hesap kendiliğinden.
+1354	Gecelik fiyat ve hafta sonu (Cuma, Cumartesi gecesi) fiyatı
+1355	Sezon fiyatı
+1356	Fiyata dahil kişi; ek yetişkin ve çocuk ücreti gece başına
+1357	En fazla yetişkin ve çocuk sayısı
+1358	Yatak tipi ve oda büyüklüğü (m²)
+1359	Olanaklar: klima, Wi-Fi, TV, minibar, kasa, balkon, deniz ya da bahçe manzarası
+1360	Tıkır · Online talep sayfası
+1361	Online talep sayfası ekranı
+1362	Misafir tarih ve odayı kendisi seçer.
+1363	Tarih, kişi sayısı ve pansiyon seçimi
+1364	Oda kartlarında kapasite, m² ve olanaklar
+1365	Dolu oda “Bu tarihlerde dolu” olarak görünür
+1366	Az kalan odada “Son 2 oda!” uyarısı
+1367	Fiyatta konaklama vergisi gösterilir
+1368	Giriş ve çıkış saati, kahvaltı saati, iletişim ve KVKK metni
+1369	Ödeme girişte alınır (sayfada online ödeme yok)
+1370	Gelen talep listede “Online sayfa” kaynağıyla görünür
+1371	Tıkır · Raporlar
+1372	Raporlar ekranı
+1373	Ay sonunda tahmin değil, rakam.
+1374	Doluluk ve oda geliri, tarih aralığıyla
+1375	Ortalama oda fiyatı (ADR) ve oda başı gelir (RevPAR)
+1376	Ortalama kalış, iptal ve gelmedi sayısı
+1377	Günlük doluluk grafiği
+1378	Kaynağa göre rezervasyon, gece ve gelir
+1379	Kimlik bildirimi için konaklayanlar listesi (bildirimi siz yaparsınız)
+1380	Kim geldi, ne istedi, daha önce kaldı mı?
+1381	Ad soyad, telefon, e-posta
+1382	TC kimlik ya da pasaport no, uyruk
+1383	Misafir geçmişi kartta (ör. “İlk konaklama”)
+1384	Rezervasyon kaynağı: telefon, doğrudan, kapıdan, online sayfa, acente, Booking.com, Expedia
+1385	Listede ad, telefon, rezervasyon no ya da oda ile arama
+1386	Tarih aralığı ve duruma göre süzme
+1387	WhatsApp onay mesajı tek dokunuşla hazırlanır; gönderen sizsiniz
+1388	5 özellik
+1389	Tek programda otel, restoran ve ekip.
+1390	Otelin restoranı, kafesi ya da barı Tıkır’ın restoran ekranlarıyla çalışır
+1391	Restoran ve bar harcaması misafirin folyosuna eklenir
+1392	Personel hesapları ve yetkiler
+1393	Geçiş sihirbazı: müşteri, ürün ve tedarikçi listelerini aktarın; 14 gün içinde geri alın
+1394	Ekranlar Tıkır’ın test ortamından alındı; otel adı, misafirler ve tutarlar örnektir.
+1395	Kendiniz deneyin
+1396	Küçük bir otel, tarayıcınızda.
+1397	Mavi Koy Otel · 9 oda
+1398	Örnek veriyi yenile
+1399	Otel ekranları
+1400	Rezervasyonlar
+1401	Bu deneme için JavaScript gerekir.
+1402	Deneyin: girişi bekleyen misafiri içeri alın, folyoya minibar ekleyip çıkış yapın, şemada boş bir hücreye rezervasyon girin, dolu odaya ikinci rezervasyonu deneyin, kat hizmetlerinde odayı “Temizlendi” yapın. Bu küçük deneme yalnız sizin tarayıcınızda çalışır, sayfa yenilenince sıfırlanır ve programın tamamı değildir; tam programı görmek için
+1403	demo isteyin
+1404	Bir rezervasyonun yolculuğu
+1405	Talepten rapora, aynı kayıt.
+1406	Talep
+1407	Telefon, kapı, acente ya da online talep sayfası.
+1408	Opsiyon / onay
+1409	Kapora alınır, durum “onaylı” olur.
+1410	Oda atanır, misafir “konaklıyor”a geçer.
+1411	Konaklama
+1412	Minibar, restoran ve bar folyoya yazılır.
+1413	Çıkış
+1414	Kalan tutar kasadan, folyo yazdırılır.
+1415	Oda hazır
+1416	Kat hizmetleri: temizlendi, kontrol edildi.
+1417	Rapor
+1418	Doluluk, ADR, RevPAR, kaynak.
+1419	ekran
+1420	Ön büro, şema, rezervasyonlar, kat hizmetleri, odalar, oda tipleri, raporlar.
+1421	güne kadar şema
+1422	14 ya da 31 gün, tek bakışta.
+1423	rezervasyon durumu
+1424	Opsiyonlu, onaylı, konaklıyor, çıktı.
+1425	çift rezervasyon
+1426	Aynı oda aynı geceye bir kez verilir.
+1427	Tezgâhta hızlı satış, masadan QR sipariş.
+## oto-yikama/index.html
+1428	Oto Yıkama Programı ve İş Takibi | Tıkır
+1429	Oto yıkama ve oto servisler için iş takip programı: bölme takibi, yıkamacı primleri, yıkama kartı, müşteriyi geri kazanma ve kasa tek ekranda.
+1430	Yıkamacı primleri nasıl hesaplanır?
+1431	Her aracın hangi yıkamacıya yazıldığı kayıtlıdır; prim kurallarınıza göre ay sonunda toplanır. Ayrıntılar için bize sorabilirsiniz.
+1432	Yıkama kartı nasıl çalışır?
+1433	Müşteriye peşin bir paket satarsınız. Her gelişte kartındaki haktan düşülür, kalan hak müşteri kartında görünür.
+1434	Oto servisler de kullanabilir mi?
+1435	Evet. Oto yıkama ve oto servis aynı paneli kullanır: bölme takibi, iş takibi, müşteri kartı ve kasa.
+1436	Müşteriye mesajlar otomatik mi gider?
+1437	/ Oto yıkama ve oto servis
+1438	Oto yıkama ve oto servisler için iş takip programı
+1439	Hangi araç hangi bölmede, ne zaman biter belli değil; müşteri sürekli sorar. Yıkamacı primleri ay sonunda tartışma olur, bir kez gelen müşteri bir daha dönmez.
+1440	Hangi araç hangi bölmede, tek bakışta. Kim hangi aracı yıkadı, kayıtta. Prim hesabı ay sonunda tartışma çıkarmaz.
+1441	Oto yıkama ve oto servis için neler var?
+1442	Hangi araç hangi bölmede, hangi aşamada; ekranda görünür. Müşteri sorduğunda cevap hazırdır.
+1443	Yıkamacı primleri
+1444	Kim hangi aracı yıkadı kayıtlıdır; primler otomatik hesaplanır, ay sonunda tartışma çıkmaz.
+1445	Yıkama kartı
+1446	Peşin paket satarsınız; müşteri kartındaki yıkama hakkı her gelişte düşer.
+1447	Müşteriyi geri kazanma
+1448	Uzun süredir gelmeyen müşteriler listelenir; personel tek dokunuşla WhatsApp üzerinden mesaj gönderir.
+1449	Yıkama, ek hizmet ve ürün aynı fişte; nakit, kart ve karma ödeme.
+1450	Silinen, değiştirilen ve iade edilen her işlem, kimin yaptığıyla kayıtlıdır.
+1451	Araç girişi
+1452	Plaka ve hizmet seçilir, araç boş bir bölmeye alınır.
+1453	Yıkama
+1454	Araç aşama aşama ilerler; yıkamacı kayda geçer.
+1455	Teslim
+1456	Ödeme alınır, yıkama kartı varsa hakkı düşer.
+1457	Kasa kapanır, yıkamacı bazında iş ve prim raporu hazırdır.
+1458	Usta ve koltuk bazlı randevu, sıra.
+1459	Oto yıkamada yıkamacı primi nasıl adil hesaplanır?
+## ozellikler/index.html
+1460	Özellikler: Adisyon, QR Menü, Stok, Personel | Tıkır
+1461	Adisyon ve hızlı satış, masa planı, garson uygulaması, QR menü, randevu, barkodlu kasa, stok, veresiye, personel vardiyası ve raporlar: tüm özellikler tek sayfada.
+1462	/ Özellikler
+1463	Adisyon, kasa ve işletme programı özellikleri
+1464	Satıştan personele, stoktan rapora: programda bugün çalışan her şey, dokuz başlıkta.
+1465	Rapor, finans ve yönetim
+1466	Hızlı satış ekranı ve barkodlu market kasası (tartılı ürün, IMEI'li cihaz desteği)
+1467	Nakit, kart, havale, veresiye ve karma ödeme; hesap bölme; döviz ile tahsilat
+1468	Kasa açma ve kapama, gün sonu, kasa hareketleri, gider defteri
+1469	İade ve değişim, iade fişi (müşteriye bakiye olarak)
+1470	Müşteri ekranı: kasadaki ikinci ekranda sepet ve tutar
+1471	Fiş ve mutfak yazıcılarına doğrudan yazdırma (Windows yazdırma aracı)
+1472	Gerçek uygulama · örnek veri
+1473	Sürükle-bırak masa planı; bahçe, teras, salon gibi bölümler; doluluk görünümü
+1474	Garson ekranı: garson telefondan sipariş alır, yalnız kendi bölümünün masalarını görür
+1475	Mutfak ekranı ve mutfak yazıcısı
+1476	QR menü, masadan QR sipariş, garson çağırma, hesap isteme
+1477	Rezervasyon ve bekleme listesi: tahmini süre, "masanız hazır" mesajı, misafirin sırasını izlediği sayfa
+1478	Paket servis, gel-al, kurye takibi, arayanı tanıma
+1479	Yemek platformu siparişlerinin aynı ekrana düşmesi için entegrasyon altyapısı (her platform için iş ortağı hesabı gerekir)
+1480	Komisyonsuz online sipariş sayfası: işletmenizin kendi linki
+1481	Tıkır · Masalar
+1482	Masalar ekranı
+1483	Menü 5 dilde: Türkçe, İngilizce, Almanca, Rusça, Arapça
+1484	14 alerjen ve diyet etiketleri: vegan, vejetaryen, glütensiz, acı, helal, laktozsuz
+1485	Misafir "şunları içermesin" diye menüyü süzebilir
+1486	Örnek ekran.
+1487	Berber ve kuaför: randevu, koltuk ve usta takibi, sıra, müşteri notları, uzun süredir gelmeyen müşteriye geri çağırma
+1488	Oto yıkama: bölme takibi, yıkamacı primleri, yıkama kartı, müşteriyi geri kazanma
+1489	Teknik servis: cihaz kabul, IMEI, iş takibi, müşteriye durum bağlantısı
+1490	Pastane: pasta siparişi ve üretim planı; çiçekçi: çiçek siparişleri
+1491	Rezervasyon şeması (oda × gün), sezon ve hafta sonu fiyatı, pansiyon tipleri, en az gece kuralı
+1492	Çakışmasız rezervasyon: aynı oda aynı geceye iki kez verilmez
+1493	Ön büro: doluluk, ADR, RevPAR, bugün giriş/çıkış, konaklayanlar
+1494	Folyo: ekstralar, indirim, konaklama vergisi, kapora; kalan tutar kasadan
+1495	Kat hizmetleri, arızalı oda, kimlik bildirimi listesi, doluluk raporu
+1496	Online rezervasyon talep sayfası (ödeme girişte)
+1497	Otel sayfasına git
+1498	Otel ön büro ekranı
+1499	Ürün kataloğu, kategoriler, beden ve renk varyantları, toplu fiyat güncelleme
+1500	Reçete ile hammadde düşümü ve reçete maliyeti
+1501	Eski programdan Excel/CSV ile ürün ve müşteri aktarımı (veresiye bakiyeleriyle)
+1502	Müşteri kartları ve veresiye takibi
+1503	Hediye kartı: satış, kısmi kullanım, bakiye takibi
+1504	WhatsApp bağlantısıyla müşteri mesajları: personel tek dokunuşla gönderir
+1505	Değerlendirme toplama
+1506	Rol ve yetki: sahip, müdür, kasiyer, garson, mutfak; personele özel yetki
+1507	Haftalık vardiya planı, günlük bölüm ataması, otomatik dağıtım
+1508	Personelin telefonunda "Bugünüm": vardiya, bölüm, günlük satış, hedef
+1509	İzin ve vardiya değişim talepleri; fotoğraflı açılış ve kapanış kontrol listeleri
+1510	Yoğun saat tahmini: geçmiş satışlara göre kaç garson gerektiği
+1511	Tıkır · Personel performansı
+1512	Personel performansı ekranı
+1513	Günlük özet, satış raporları, ödeme yöntemine göre dağılım
+1514	Menü mühendisliği: hangi ürün kazandırıyor, hangisi menüden çıkmalı
+1515	Çoklu şube: şube bazlı yetki ve şube karşılaştırma
+1516	Takvim, duyurular, işlem kaydı (kim ne yaptı)
+1517	Tıkır · Menü mühendisliği
+1518	Menü mühendisliği ekranı
+## pastane/index.html
+1519	Pastane Programı: Sipariş, Üretim ve Kasa | Tıkır
+1520	Pastaneler için satış ve sipariş programı: pasta siparişi ve üretim planı, vitrin satışı, tartılı ürün, reçete maliyeti, stok ve müşteri kartları tek ekranda.
+1521	Özel pasta siparişlerini takip edebilir miyim?
+1522	Evet. Pasta siparişleri teslim tarihiyle kaydedilir ve üretim planında görünür.
+1523	Kiloyla satış yapılabiliyor mu?
+1524	Evet. Tartılı ürünler kiloyla satış fişine eklenir.
+1525	Ürün maliyetini görebilir miyim?
+1526	Evet. Reçete tanımlanan ürünlerin reçete maliyeti hesaplanır.
+1527	Oturma alanım var, masa servisi yapabilir miyim?
+1528	Evet. Pastane yeme-içme ekranlarını kullanır: masa planı, QR menü ve sipariş aynı sistemde.
+1529	/ Pastane
+1530	Pastaneler için sipariş, üretim ve kasa programı
+1531	Doğum günü pastası siparişleri deftere yazılır, hangi gün kaç pasta çıkacağı mutfakta kâğıtta kalır. Vitrin satışı, kiloyla satılan kurabiye ve maliyet hesabı ayrı ayrı yürür.
+1532	Tıkır · Takvim
+1533	Takvim ekranı
+1534	Pasta siparişi deftere değil, plana yazılır. Vitrin satışı saniyeler sürer. Her ürünün maliyetini bilirsiniz.
+1535	Pastane için neler var?
+1536	Pasta siparişi ve üretim planı
+1537	Özel siparişler teslim tarihiyle kaydedilir; hangi gün ne üretileceği planda görünür.
+1538	Vitrin satışında hızlı kasa
+1539	Tezgâhtaki satışlar hızlı satış ekranından girilir; nakit, kart ve karma ödeme.
+1540	Kurabiye, baklava gibi kiloyla satılan ürünler aynı fişe eklenir.
+1541	Reçete maliyeti ve stok
+1542	Ürüne reçete tanımlarsınız; her satışta hammadde stoktan düşer, ürünün maliyeti hesaplanır.
+1543	Müşteri kartları
+1544	Sipariş veren müşterinin bilgileri ve geçmiş siparişleri kartında.
+1545	Oturma alanı olan pastanelerde misafir masadan menüyü açar ve sipariş verir.
+1546	Takvim ve hatırlatıcılar
+1547	Teslimatlar, siparişler ve günlük işler takvimde.
+1548	Vitrin satışı saniyeler sürer.
+1549	Barkodlu etiket; fiyatı değişen ürün uyarısı.
+1550	Tıkır · Takvim ve hatırlatıcılar
+1551	Günün teslim edilecek siparişleri ve üretim planı ekranda.
+1552	Vitrin
+1553	Tezgâhtaki satışlar hızlı kasadan; tartılı ürünler kiloyla.
+1554	Sipariş
+1555	Telefonla gelen pasta siparişi teslim tarihiyle kaydedilir.
+1556	Kasa kapanır; satış ve stok raporu hazırdır.
+## rehber/berber-randevu-bos-koltuk/index.html
+1557	Berberde Boş Koltuğu Azaltmanın 6 Yolu | Tıkır
+1558	Berber ve kuaförde boş saatleri azaltmanın yolları: usta bazlı randevu, randevusuz gelenler için sıra, hatırlatma, müşteri notları ve geri çağırma.
+1559	/ Hizmet sektörleri
+1560	Berberde gelir, koltukların dolu geçen saatlerinden gelir. Gelmeyen bir randevu, boş geçen bir öğleden sonra ya da bir daha dönmeyen müşteri doğrudan kayıptır. Bu rehberde boş koltuğu azaltmanın pratik yollarını topladık.
+1561	11 Aralık 2026
+1562	· 5 dk okuma · Tıkır ·
+1563	Paylaş
+1564	İçindekiler
+1565	1. Randevuları usta usta görün
+1566	2. Randevusuz gelenleri sıraya alın
+1567	3. Randevudan önce hatırlatın
+1568	4. Müşteri notları tutun
+1569	5. Uzun süredir gelmeyeni geri çağırın
+1570	6. Ölçün: hangi saatler boş?
+1571	Özet
+1572	Tek bir defterde bütün ustaların randevularını takip etmek zordur. Her ustanın ve koltuğun gününü ayrı sütunda görmek, boş saatleri ilk bakışta gösterir. Telefon çaldığında koltuktaki müşteriyi bekletmeden en yakın boş saati söyleyebilirsiniz.
+1573	Her müşteri randevu almaz. Kapıdan gelen müşteriyi sıraya yazmak ve hangi ustanın ne zaman boşalacağını görmek, randevular arasındaki boşlukları doldurur. Müşteri ne kadar bekleyeceğini bildiğinde gitmek yerine beklemeyi seçer.
+1574	Unutulan randevu, boş koltuktur. Randevudan bir gün önce ya da aynı sabah gönderilen kısa bir mesaj, gelmeme oranını düşürür. Mesajda saat, usta adı ve iptal için ne yapılacağı yazsın; böylece gelemeyecek müşteri haber verir, siz de saati başkasına verirsiniz.
+1575	"Geçen sefer üç numara, yanlar açık" bilgisini hatırlamak müşteriyi mutlu eder. Kesim, boya ve tercihleri müşteri kartına not almak, hangi usta karşılarsa karşılasın aynı hizmeti verir ve müşterinin geri dönme isteğini artırır.
+1576	Düzenli müşteriniz üç haftada bir geliyordu ve iki aydır gelmiyorsa, büyük ihtimalle başka bir yere gidiyor. Bu müşterileri listeleyip kısa bir mesajla hatırlamak, yeni müşteri bulmaktan çok daha ucuzdur. Tıkır'ta uzun süredir gelmeyen müşteriler listelenir; personel WhatsApp bağlantısıyla tek dokunuşla mesaj gönderir.
+1577	Haftanın hangi günleri ve saatleri boş geçiyor? Bu bilgiyle o saatlere özel kampanya yapabilir, ustaların vardiyasını yoğun saatlere kaydırabilirsiniz. Usta bazında iş ve ciro raporu, prim hesabını da adil kılar.
+1578	Randevuları usta ve koltuk bazında görün.
+1579	Randevusuz gelenleri sıraya alın.
+1580	Randevudan önce hatırlatın.
+1581	Müşteri notları tutun.
+1582	Uzun süredir gelmeyeni geri çağırın.
+1583	Boş saatleri ölçün ve değerlendirin.
+1584	İşletmeniz için konuşalım.
+1585	Kurulum yok; tarayıcıdan açılır. Sektörünüzü seçin, panel ona göre hazırlansın.
+1586	İlgili sektörler
+1587	Diğer yazılar
+## rehber/index.html
+1588	İşletme Rehberi: Adisyon, QR Menü ve Stok | Tıkır
+1589	Restoran, kafe, market, berber ve oto yıkama için pratik rehberler: adisyon programı seçimi, QR menü, menü mühendisliği, veresiye, randevu ve prim.
+1590	/ Rehber
+1591	Adisyondan menüye, veresiyeden prim hesabına: işletmenizi daha az kayıpla, daha hızlı yönetmek için kısa ve uygulanabilir yazılar.
+1592	Market ve perakende
+1593	Kâğıt veresiye defterini programa taşımanın adımları: müşteri listesi, bakiyelerin doğrulanması, Excel ile aktarım, tahsilat takibi ve müşteriye hatırlatma.
+1594	Oto yıkamada yıkamacı primi için 4 yöntem: araç başı sabit prim, ciro yüzdesi, hizmete göre prim ve ekip havuzu. Artıları, eksileri ve kaydın önemi.
+## rehber/menu-muhendisligi-nedir/index.html
+1595	Menü Mühendisliği Nedir, Nasıl Yapılır? | Tıkır
+1596	/ Restoran ve kafe
+1597	Çok satan yemek her zaman çok kazandıran yemek değildir. Menü mühendisliği, her ürünün ne kadar satıldığını ve size ne kadar kazandırdığını birlikte değerlendirerek menünüzü bilinçli düzenlemenizi sağlar.
+1598	· 7 dk okuma · Tıkır ·
+1599	Menü mühendisliği ne demek?
+1600	Önce kâr katkısını hesaplayın
+1601	Dört grup: yıldız, emektar, bilmece, zayıf
+1602	Basit bir örnek
+1603	Dikkat edilmesi gerekenler
+1604	Elle mi, programla mı?
+1605	Menü mühendisliği, menüdeki her ürünü iki soruya göre değerlendirir:
+1606	Ne kadar satılıyor?
+1607	ve
+1608	Her satışta ne kadar kazandırıyor?
+1609	Bu yöntem 1980'lerde restoran işletmeciliği için geliştirildi ve bugün hâlâ menü kararlarının temelidir.
+1610	Bir ürünün kâr katkısı, satış fiyatından reçete maliyetinin çıkarılmasıyla bulunur:
+1611	Kâr katkısı = Satış fiyatı − Reçete maliyeti
+1612	Örneğin satış fiyatı 320 ₺, reçete maliyeti 140 ₺ olan ızgara köftenin kâr katkısı 180 ₺'dir. Reçete maliyetini doğru bilmek için her ürünün reçetesini ve hammadde fiyatlarını güncel tutmanız gerekir.
+1613	Ürünler, menünün ortalama satış adedi ve ortalama kâr katkısıyla karşılaştırılarak dört gruba ayrılır:
+1614	Grup
+1615	Kâr katkısı
+1616	Ne yapılır?
+1617	Yüksek
+1618	Koruyun. Menüde göze çarpan yerde tutun, kalitesini değiştirmeyin.
+1619	Düşük
+1620	Maliyeti düşürmenin yolunu arayın, porsiyonu gözden geçirin ya da fiyatı dikkatlice artırın.
+1621	Görünür kılın: menüde yerini değiştirin, garsonlara önermesini söyleyin, açıklamasını güçlendirin.
+1622	Menüden çıkarmayı ya da yeniden tasarlamayı düşünün.
+1623	Son 30 günde lahmacun çok satılmış ama kâr katkısı düşük: bir
+1624	emektar
+1625	. Sütlaç az satılmış ama kâr katkısı yüksek: bir
+1626	bilmece
+1627	. Izgara köfte hem çok satılmış hem çok kazandırmış: bir
+1628	yıldız
+1629	. Salata ise hem az satılmış hem az kazandırmış: bir
+1630	zayıf
+1631	Bu tabloya bakarak sütlacı tatlı bölümünün en üstüne taşıyabilir, garsonlara hesap öncesi önermesini söyleyebilirsiniz. Lahmacunda ise hamur ve kıyma maliyetini gözden geçirebilirsiniz.
+1632	Dönemi doğru seçin.
+1633	Mevsimlik ürünleri ayrı değerlendirin; yazın soğuk içecekler, kışın çorbalar öne çıkar.
+1634	Reçeteleri güncel tutun.
+1635	Hammadde fiyatı değiştiğinde kâr katkısı da değişir.
+1636	Tek başına karar vermeyin.
+1637	Zayıf görünen bir ürün, başka ürünlerin satışını getiriyor olabilir (ör. çocuk menüsü).
+1638	Düzenli tekrarlayın.
+1639	Ayda bir bakmak, değişiklikleri zamanında görmenizi sağlar.
+1640	Hesaplayıcı
+1641	Kendi menünüzü deneyin
+1642	Ürünlerinizi, son dönemdeki satış adetlerini, fiyatlarını ve reçete maliyetlerini yazın; her ürünün hangi gruba girdiğini anında görün. Hesap tarayıcınızda yapılır, hiçbir yere gönderilmez. Örnek değerleri silip kendi ürünlerinizi yazabilirsiniz.
+1643	Fiyat (₺)
+1644	Maliyet (₺)
+1645	Sil
+1646	+ Ürün ekle
+1647	Örneğe dön
+1648	Menü matrisi grafiği
+1649	Yatay: satış adedi · Dikey: kâr katkısı (fiyat − maliyet). Kesikli çizgiler menünün ortalamasıdır; kâr katkısı ortalaması satış adedine göre ağırlıklıdır.
+1650	Menü mühendisliğini bir hesap tablosuyla da yapabilirsiniz; ancak her ay satış adetlerini ve maliyetleri yeniden toplamak zaman alır. Tıkır'ta reçeteler ve satışlar zaten kayıtlı olduğu için ürünleriniz bu dört gruba kendiliğinden yerleşir; hangi yemeğin kazandırdığını tek ekranda görürsünüz.
+## rehber/oto-yikama-prim-hesaplama/index.html
+1651	Oto Yıkamada Yıkamacı Primi Nasıl Hesaplanır? | Tıkır
+1652	Prim, yıkamacıyı motive eder; ama hesap belirsizse ay sonunda tartışmaya dönüşür. Adil bir prim sistemi iki şeye dayanır: herkesin önceden bildiği net bir kural ve kimin hangi aracı yıkadığının doğru kaydı.
+1653	Sık kullanılan prim yöntemleri
+1654	Kuralı yazılı ve önceden belirleyin
+1655	Kayıt olmadan adalet olmaz
+1656	Kaliteyi de hesaba katın
+1657	Programla hesaplamak
+1658	Yöntem
+1659	Nasıl çalışır?
+1660	Artısı
+1661	Eksisi
+1662	Araç başı sabit
+1663	Her yıkanan araç için sabit tutar
+1664	Anlaşılması en kolay
+1665	Hızlı ama özensiz yıkamayı ödüllendirebilir
+1666	Ciro yüzdesi
+1667	Yıkamacının yaptığı işlerin cirosundan yüzde
+1668	Pahalı hizmetleri satmayı teşvik eder
+1669	Fiyatlar değişince prim de değişir
+1670	Hizmete göre
+1671	İç-dış yıkama, detaylı temizlik gibi her hizmete ayrı tutar
+1672	Emeği en iyi yansıtır
+1673	Kayıt tutmadan hesaplanamaz
+1674	Ekip havuzu
+1675	Günlük prim toplanır, ekipte paylaştırılır
+1676	Ekip çalışmasını destekler
+1677	Çok çalışanla az çalışan aynı alabilir
+1678	Hangi yöntemi seçerseniz seçin, kuralı işe başlarken yazılı olarak paylaşın. "Detaylı iç temizlikte prim ne kadar?", "İki kişi birlikte yıkarsa nasıl bölünür?", "Müşteri şikâyet ederse ne olur?" gibi soruların cevabı önceden belli olsun.
+1679	Prim tartışmalarının çoğu kurala değil, kayda itirazdan çıkar: "O aracı ben yıkadım." Her aracın girişte bir bölmeye alınması, yıkayan kişinin kayda geçmesi ve aracın aşama aşama ilerlemesi bu tartışmayı bitirir. Yıkamacı da gün içinde kaç araç yıkadığını görebildiğinde ay sonunu beklemeden ne kazanacağını bilir.
+1680	Yalnız adede dayalı prim, hızı ödüllendirir. Şikâyet gelen işlerde primin düşmesi ya da müşteri memnuniyetine bağlı küçük bir ek, kaliteyi korur. Bu kuralları da önceden yazın.
+1681	Tıkır'ta bölme takibi sayesinde hangi aracın hangi yıkamacıya yazıldığı kayıtlıdır ve yıkamacı primleri otomatik hesaplanır. Gün sonunda kasa, ay sonunda prim raporu hazırdır. Ayrıntılar
+1682	oto yıkama sayfasında
+## rehber/qr-menu-nasil-hazirlanir/index.html
+1683	QR Menü Nasıl Hazırlanır? Adım Adım Rehber | Tıkır
+1684	İyi bir QR menü misafirin beklemesini kısaltır, garsonun yükünü azaltır ve yabancı misafire kendi dilinde hizmet eder. Kötü hazırlanmış bir QR menü ise telefonda açılmayan bir PDF'ten ibarettir.
+1685	· 6 dk okuma · Tıkır ·
+1686	QR menü nedir, PDF menüden farkı ne?
+1687	Adım adım QR menü hazırlama
+1688	Alerjen bilgisi neden önemli?
+1689	Kaç dilde menü gerekir?
+1690	Masadan sipariş açılmalı mı?
+1691	Sık yapılan hatalar
+1692	Masadaki karekod okutulduğunda telefonda açılan menüye QR menü denir. En basit hâli, basılı menünün PDF'idir. Ancak PDF telefonda küçük görünür, yakınlaştırmak gerekir ve fiyat değiştiğinde dosyayı yeniden hazırlamak gerekir. Adisyon programına bağlı bir QR menüde ise fiyatı bir kez değiştirirsiniz; kasada, garsonun telefonunda ve menüde aynı anda güncellenir.
+1693	Kategorileri belirleyin.
+1694	Çorbalar, ana yemekler, tatlılar, içecekler. Misafirin aradığını üç dokunuşta bulması hedeftir.
+1695	Her ürüne kısa bir açıklama yazın.
+1696	"Izgara köfte, közlenmiş biber ve pilav ile" gibi bir cümle yeter. Gramaj ve porsiyon bilgisi soru sayısını azaltır.
+1697	Fotoğraf ekleyin.
+1698	Gün ışığında, sade bir zeminde çekilmiş gerçek fotoğraflar en iyi sonucu verir. Bütün fotoğrafları aynı açıdan çekmeye çalışın.
+1699	Alerjen ve diyet etiketlerini işaretleyin.
+1700	Aşağıda ayrıntısı var.
+1701	Çevirileri ekleyin.
+1702	Yabancı misafiriniz çoksa menüyü onların dilinde sunun.
+1703	Masa kodlarını basın.
+1704	Her masaya o masaya ait kod koyun; böylece sipariş ve garson çağrısı doğru masaya gelir.
+1705	Deneyin.
+1706	Farklı telefonlarla, mobil veriyle okutun; menünün birkaç saniyede açıldığından emin olun.
+1707	Gıda alerjisi olan bir misafir için yanlış bilgi ciddi sağlık sorunlarına yol açabilir. Avrupa Birliği ve Türk Gıda Kodeksi düzenlemeleri, tüketicinin bilgilendirilmesi gereken 14 alerjen grubunu tanımlar:
+1708	Gluten içeren tahıllar
+1709	Kabuklular
+1710	Yumurta
+1711	Balık
+1712	Yer fıstığı
+1713	Soya
+1714	Süt (laktoz dahil)
+1715	Sert kabuklu meyveler
+1716	Kereviz
+1717	Hardal
+1718	Susam
+1719	Kükürt dioksit ve sülfitler
+1720	Acı bakla (lupin)
+1721	Yumuşakçalar
+1722	Menünüzde bu bilgiyi açıkça göstermek hem misafiri korur hem de garsonun her masada aynı soruyu cevaplamasını önler. Yükümlülükleriniz için güncel mevzuatı ve gerekirse uzman görüşünü esas alın.
+1723	Diyet etiketleri de (vegan, vejetaryen, glütensiz, acı, helal, laktozsuz) misafirin seçim yapmasını kolaylaştırır. En kullanışlısı, misafirin "şunları içermesin" diye menüyü süzebilmesidir.
+1724	Bu, misafirlerinize bağlıdır. Turistik bölgelerde İngilizcenin yanında Almanca, Rusça ve Arapça sık ihtiyaç duyulan dillerdir. Çeviriyi otomatik araçlara bırakırsanız yemek adlarını mutlaka kontrol edin; "İskender" ya da "lahmacun" gibi adlar çevrilmez, kısaca açıklanır.
+1725	Masadan QR sipariş, yoğun saatlerde garsonun masaya gelmesini beklemeden siparişin mutfağa ulaşmasını sağlar. Bazı işletmeler yalnız menüyü göstermeyi, siparişi yine garsonun almasını tercih eder. İkisini de deneyip misafirlerinize uygun olanı seçin. Garson çağırma ve hesap isteme düğmeleri ise her iki durumda da işe yarar.
+1726	Telefonda okunmayan, yakınlaştırma gerektiren PDF menü.
+1727	Kasadaki fiyatla menüdeki fiyatın farklı olması.
+1728	Biten ürünün menüde görünmeye devam etmesi.
+1729	Bütün masalarda aynı kodun olması; çağrının hangi masadan geldiği anlaşılmaz.
+1730	Alerjen bilgisinin hiç olmaması ya da güncellenmemesi.
+1731	Tıkır'ta QR menü; adisyon, garson ve mutfak ekranıyla aynı sistemdedir, 5 dilde açılır ve 14 alerjen etiketini destekler. Ayrıntılar
+1732	QR menü sayfasında
+## rehber/restoran-adisyon-programi-secimi/index.html
+1733	Adisyon Programı Seçerken Nelere Bakılır? | Tıkır
+1734	Yanlış seçilen bir adisyon programı yoğun saatte siparişleri karıştırır, personeli yorar ve sizi yıllarca bir sisteme bağlar. Bu rehberde, karar vermeden önce sormanız gereken soruları sırayla topladık.
+1735	1. Kurulum mu, tarayıcı mı?
+1736	2. Hangi cihazlarda çalışıyor?
+1737	3. Garson siparişi nereden alacak?
+1738	4. Sipariş mutfağa nasıl ulaşıyor?
+1739	5. QR menü ve masadan sipariş
+1740	6. Yazıcı, barkod okuyucu ve diğer donanım
+1741	7. Yazarkasa (ÖKC) ve e-belge ihtiyacınız
+1742	8. Eski verilerinizi taşıyabilecek misiniz?
+1743	9. Raporlar size karar verdiriyor mu?
+1744	10. Güvenlik, yetki ve işlem kaydı
+1745	Kısa kontrol listesi
+1746	Klasik adisyon programları bir bilgisayara kurulur; veriler o bilgisayarda durur. Bulut tabanlı programlar ise tarayıcıdan açılır, veriler sunucuda tutulur. Bulut tabanlı bir programda:
+1747	Evden ya da tatildeyken telefonunuzdan satışlara bakabilirsiniz.
+1748	Bilgisayar bozulursa veriler kaybolmaz; başka bir cihazdan girip devam edersiniz.
+1749	Güncellemeler için kimsenin işletmeye gelmesi gerekmez.
+1750	Sorulacak soru:
+1751	"Programı kullanmak için neyi kurmam gerekiyor?"
+1752	Çoğu bulut programda yalnız yazıcılar için küçük bir yardımcı araç kurulur.
+1753	Kasada bilgisayar, garsonun elinde telefon, mutfakta tablet olabilir. Programın bu cihazların hepsinde aynı hesapla çalışıp çalışmadığını sorun. Ayrı cihaz için ayrı lisans istenip istenmediğini de öğrenin.
+1754	Garsonun siparişi kâğıda yazıp kasaya girmesi hem zaman kaybıdır hem hata kaynağıdır. İyi bir program garsonun siparişi masada, kendi telefonundan almasına izin verir. Şuna da bakın: garson yalnız kendi bölümünün masalarını görebiliyor mu? Kalabalık bir salonda bu, yanlış masaya sipariş yazılmasını önler.
+1755	İki yol vardır: mutfak yazıcısı ve mutfak ekranı. Yazıcı alışılmış yöntemdir; ekran ise siparişleri sırayla gösterir, hazır olanı işaretletir ve kâğıt kaybını önler. Programın ikisini birden destekleyip desteklemediğini sorun; işletmeniz büyüdükçe ekrana geçmek isteyebilirsiniz.
+1756	QR menü artık bir PDF bağlantısından fazlası olmalı. Bakılacaklar:
+1757	Menü adisyonla aynı sistemde mi? Fiyatı bir yerde değiştirdiğinizde her yerde değişmeli.
+1758	Kaç dilde? Turistik bölgedeyseniz İngilizce yetmeyebilir.
+1759	Alerjen bilgisi gösterilebiliyor mu?
+1760	Misafir masadan sipariş verebiliyor, garson çağırabiliyor mu?
+1761	Ayrıntılar için
+1762	QR menü nasıl hazırlanır
+1763	yazımıza bakabilirsiniz.
+1764	Elinizdeki fiş yazıcısının, mutfak yazıcısının ve varsa barkod okuyucunun programla çalışıp çalışmadığını satın almadan önce sorun. Yeni donanım almanız gerekiyorsa bunu toplam maliyete ekleyin.
+1765	İşletmenizin vergi durumuna göre yazarkasa bağlantısı ya da e-Arşiv, e-Fatura gibi e-belgeler gerekebilir. Bu konuda mali müşavirinize danışın ve programın bu bağlantıları bugün sunup sunmadığını açıkça sorun. Not: Tıkır'da yazarkasa ve e-belge bağlantıları şu an yoktur; yol haritamızdadır.
+1766	Yüzlerce ürünü ve müşteriyi elle girmek günler sürer. Programın Excel ya da CSV dosyasıyla toplu aktarım sunup sunmadığını, veresiye bakiyelerinin de taşınıp taşınmadığını sorun.
+1767	Gün sonu toplamı her programda vardır. Fark yaratan raporlar şunlardır: hangi ürünün gerçekten kazandırdığı (
+1768	menü mühendisliği
+1769	), hangi saatlerde kaç personel gerektiği, hangi garsonun ne sattığı. Bu raporlar menünüzü ve vardiyalarınızı değiştirmenizi sağlar.
+1770	Garson kasayı, kasiyer raporları görmemeli: rol ve yetki tanımlanabiliyor mu?
+1771	Silinen ve iade edilen her işlem kimin yaptığıyla kayıtlı mı?
+1772	Müşteri bilgileri KVKK'ya uygun saklanıyor mu, sunucu nerede?
+1773	Kurulum ne gerektiriyor?
+1774	Hangi cihazlarda, kaç cihazda çalışıyor?
+1775	Garson telefondan sipariş alabiliyor mu?
+1776	Mutfak ekranı ve mutfak yazıcısı var mı?
+1777	QR menü kaç dilde, alerjen gösteriyor mu?
+1778	Donanımım çalışıyor mu?
+1779	Yazarkasa ve e-belge ihtiyacım karşılanıyor mu?
+1780	Verilerimi Excel ile taşıyabilir miyim?
+1781	Hangi ürünün kazandırdığını görebiliyor muyum?
+1782	Yetki, işlem kaydı ve KVKK nasıl?
+1783	Bir programı seçmeden önce mutlaka canlı olarak görün ve yoğun bir saatinizi düşünerek gerçek bir sipariş akışını baştan sona deneyin.
+## rehber/veresiye-defteri-dijital/index.html
+1784	Veresiye Defterini Dijitale Taşımak: 5 Adım | Tıkır
+1785	/ Market ve perakende
+1786	Veresiye defteri mahalle esnafının vazgeçilmezidir; ama kaybolabilir, ıslanabilir, okunmaz hâle gelebilir. Defteri programa taşımak, kimin ne kadar borcu olduğunu her an doğru bilmenizi sağlar.
+1787	Neden dijital veresiye?
+1788	1. Müşteri listesini çıkarın
+1789	2. Bakiyeleri doğrulayın
+1790	3. Excel ile programa aktarın
+1791	4. Geçiş gününü belirleyin
+1792	5. Tahsilatı takip edin
+1793	Müşteriye nazikçe hatırlatma
+1794	Kişisel verilere dikkat
+1795	Kaybolmaz:
+1796	Bilgiler sunucuda durur; defter kaybolsa da kayıt kaybolmaz.
+1797	Hesap karışmaz:
+1798	Her alışveriş ve her ödeme tarihiyle müşteri kartına işlenir.
+1799	Satışla birlikte işlenir:
+1800	Kasada "veresiye" seçildiğinde tutar müşterinin bakiyesine kendiliğinden eklenir.
+1801	Toplamı bilirsiniz:
+1802	Piyasada ne kadar alacağınız olduğunu tek ekranda görürsünüz.
+1803	Defterdeki her müşteri için ad, soyad ve telefon numarasını bir Excel dosyasına yazın. Aynı kişinin farklı yazılışlarını (ör. "Ali amca" ve "Ali Yılmaz") birleştirin. Telefon numarası, ileride hatırlatma yapmak ve aynı adlı müşterileri ayırmak için önemlidir.
+1804	Her müşterinin güncel borcunu tek bir sayı olarak hesaplayın. Emin olmadığınız bakiyeleri müşteriyle bir sonraki gelişinde birlikte kontrol edin. Programa doğru bir başlangıç bakiyesiyle geçmek, sonraki bütün hesapların temelidir.
+1805	Müşteri listesini ve bakiyeleri programa tek seferde aktarın. Tıkır'ta müşteriler, veresiye bakiyeleriyle birlikte Excel ya da CSV dosyasıyla aktarılır; yüzlerce müşteriyi elle girmeniz gerekmez.
+1806	Belirli bir günden itibaren bütün veresiye satışları programa girin ve defteri kapatın. İki sistemi birlikte uzun süre yürütmek hatalara yol açar. Eski defteri bir süre saklayın.
+1807	Müşteri ödeme yaptığında tutarı kartına işleyin; kısmi ödemeler de kaydedilir. Belirli aralıklarla bakiyesi yüksek ve uzun süredir ödeme yapmayan müşterilere bakın.
+1808	Hatırlatma, müşteriyi kırmadan yapılmalıdır. Kısa ve kibar bir mesaj yeterlidir: "Merhaba, hesabınızda 450 ₺ bakiye bulunuyor. Uygun olduğunuzda uğrayabilirsiniz. İyi günler." Tıkır'ta mesajlar WhatsApp bağlantısıyla gider; her birini personeliniz tek dokunuşla kendisi gönderir.
+1809	Müşteri adı ve telefonu kişisel veridir. Müşterilerinizi bilgilendirin, bu bilgileri yalnız gerekli amaçla kullanın ve yetkisi olmayan personelin görmesini engelleyin. Tıkır'ta kişisel veriler şifreli saklanır ve her personel yalnız yetkisi kadarını görür.
+## restoran/index.html
+1810	Restoran ve Kafe Adisyon Programı | Tıkır
+1811	Restoran ve kafeler için bulut adisyon programı: masa planı, garson telefondan sipariş, mutfak ekranı, QR menü, rezervasyon ve paket servis tek sistemde.
+1812	Garsonlar kendi telefonlarını kullanabilir mi?
+1813	Evet. Her garson kendi telefonundan, kendi yetkisiyle girer ve yalnız kendi bölümünün masalarını görür.
+1814	Mutfak yazıcısı ve fiş yazıcısı çalışır mı?
+1815	Evet. Windows bilgisayara kurulan küçük yazdırma aracıyla fiş ve mutfak yazıcılarına doğrudan yazdırılır. Yazıcı modeliniz için bize sorabilirsiniz.
+1816	Hesap bölünebiliyor mu?
+1817	Evet. Hesap kişilere ya da ürünlere göre bölünür; nakit, kart, havale ve karma ödeme alınır.
+1818	Bunun için entegrasyon altyapısı var. Siparişlerin gelmesi için her platformda işletmenizin iş ortağı hesabı olması gerekir.
+1819	Kafe ve restoran için ayrı panel mi var?
+1820	Kayıtta sektörünüzü seçersiniz; kafe ve restoran aynı yeme-içme ekranlarını kullanır. Kafeye özel ayrıntılar Kafe sayfasında.
+1821	Restoran ve kafeler için adisyon programı
+1822	Sipariş masada alınır, mutfağa anında düşer. Hesap kendiliğinden toplanır. Gün sonunda hangi yemeğin kazandırdığını bilirsiniz.
+1823	Restoran ve kafe için neler var?
+1824	Salon, bahçe ve terası ayrı bölümler olarak çizin. Hangi masa dolu, hangisinde hesap açık, tek bakışta görünür.
+1825	Garson telefondan sipariş alır
+1826	Garson yalnız kendi bölümünün masalarını görür. Sipariş mutfak ekranına ve mutfak yazıcısına anında düşer; kâğıt adisyon kaybolmaz.
+1827	Mutfak, gelen siparişleri sırasıyla ekranda görür ve hazır olanı işaretler. Yazıcı tercih edenler için mutfak fişi de çıkar.
+1828	QR menü ve masadan sipariş
+1829	Misafir masadaki kodu okutur, menüyü 5 dilde açar, sipariş verir, garson çağırır ya da hesabı ister.
+1830	Kapıda bekleyen misafire tahmini süre verilir; masa hazır olunca mesaj gider, misafir sırasını kendi telefonundan izler.
+1831	Paket servis ve gel-al
+1832	Paket ve gel-al siparişleri, kurye takibi ve arayanı tanıma aynı ekranda. Komisyonsuz online sipariş sayfanız da olur.
+1833	Hangi yemeğin çok satıp az kazandırdığını, hangisinin hem çok satıp hem kazandırdığını görürsünüz.
+1834	Program geçmiş satışlarınıza bakar ve yoğun saatlerde kaç garson gerektiğini tahmin eder.
+1835	Reçete ve stok
+1836	Satılan her porsiyon, reçetesindeki hammaddeyi stoktan düşer; reçete maliyetini de görürsünüz.
+1837	Doluluk, oturma süresi, hazır ve garson çağrısı rozetleri.
+1838	Adisyon
+1839	Masanın siparişi, ikram, not ve ödeme tek ekranda.
+1840	Siparişler sırasıyla; hazır olan işaretlenir.
+1841	Canlı önizleme; kaydet ve yazdır.
+1842	Hangi ürün çok satıp az kazandırıyor?
+1843	Personel fotoğraflı açılış listesini telefondan tamamlar; vardiyasını ve bölümünü "Bugünüm" ekranında görür.
+1844	Garson siparişi masada telefondan alır, mutfak ekranına düşer. QR menüden gelen siparişler de aynı yere gelir.
+1845	Akşam yoğunluğu
+1846	Kapıdaki misafirler bekleme listesine yazılır; masa boşalınca "masanız hazır" mesajı gider.
+1847	Kasa kapatılır; ödeme yöntemine göre dağılım ve günlük özet hazırdır.
+## sektorler/index.html
+1848	19 Sektöre Özel İşletme Programı | Tıkır
+1849	Restoran, kafe, pastane, market, butik, pet shop, çiçekçi, berber, oto yıkama ve teknik servis için hazır panel. Sektörünüzü seçin, program ona göre açılsın.
+1850	/ Sektörler
+1851	19 sektöre özel işletme programı
+1852	19 sektör için hazır panel. Kayıtta sektörünüzü seçin, program ona göre açılsın.
+1853	Sürükle-bırak masa planı: salon, bahçe, teras ve doluluk tek bakışta.
+1854	Usta ve koltuk bazlı randevu takvimi.
+1855	Bölme (bay) takibi: hangi araç nerede, hangi aşamada.
+1856	Barkodlu hızlı kasa ve tartılı ürün desteği.
+1857	Yeme-içme
+1858	Masa, garson, mutfak, QR menü ve paket servis tek sistemde.
+1859	Ayrıntılı sayfa
+1860	Panel hazır
+1861	Perakende
+1862	Barkodlu hızlı kasa, stok ve varyantlar.
+1863	Hizmet
+1864	Randevu, iş takibi, müşteri kartı.
+1865	Genel satış ve stok.
+## teknik-servis/index.html
+1866	Telefon Teknik Servis Programı | Tıkır
+1867	Telefon teknik servisleri için iş takip programı: cihaz kabul, IMEI kaydı, iş takibi, müşteriye durum bağlantısı, aksesuar stoku ve barkodlu kasa.
+1868	Müşteri cihazının durumunu nasıl görür?
+1869	Kabulde müşteriye bir durum bağlantısı verilir; cihazın hangi aşamada olduğunu oradan izler.
+1870	IMEI kaydı tutuluyor mu?
+1871	Evet. Hem servise gelen cihazlarda hem de satılan IMEI'li cihazlarda IMEI kaydedilir.
+1872	Aksesuar stokunu da takip edebilir miyim?
+1873	Evet. Ürün kataloğu, stok hareketleri, tedarikçiler ve barkod etiketi aynı programda.
+1874	/ Telefon teknik servisi
+1875	Telefon teknik servisleri için iş takip programı
+1876	Teslim alınan cihazlar kâğıt fişle rafa konur, müşteri gün boyu arayıp "telefonum hazır mı" diye sorar. Hangi cihazın kimde, hangi aşamada olduğu dağınık kalır.
+1877	Telefon teknik servisi için örnek program ekranı
+1878	Cihaz IMEI numarasıyla kayda girer. Müşteri durumunu kendi bağlantısından izler. Hazır olduğunda tek dokunuşla haber verilir.
+1879	Teknik servis için neler var?
+1880	Cihaz kabul ve IMEI
+1881	Cihaz, IMEI numarası ve arıza bilgisiyle kayda alınır.
+1882	İş takibi
+1883	Her cihazın hangi aşamada olduğu ekranda görünür; hiçbir iş rafta unutulmaz.
+1884	Müşteriye durum bağlantısı
+1885	Müşteri, kendisine verilen bağlantıdan cihazının durumunu izler; sizi aramasına gerek kalmaz.
+1886	Aksesuar ve cihaz satışı
+1887	Kılıf, şarj aleti gibi ürünler barkodla satılır; IMEI'li cihaz satışı da aynı kasada.
+1888	Müşteri kartı
+1889	Müşterinin geçmiş cihazları ve işlemleri kartında.
+1890	WhatsApp ile haber verme
+1891	Cihaz hazır olunca personel tek dokunuşla WhatsApp üzerinden müşteriye yazar.
+1892	Kabul
+1893	Cihaz IMEI ve arıza bilgisiyle kaydedilir, müşteriye durum bağlantısı verilir.
+1894	Onarım
+1895	Teknisyen işi aşama aşama ilerletir; müşteri durumu bağlantıdan görür.
+1896	Hazır
+1897	Cihaz hazır olunca müşteriye tek dokunuşla haber verilir.
+1898	Ödeme alınır, iş kapanır; gün sonu raporu hazırdır.
+## yenilikler/index.html
+1899	Yenilikler: menü mühendisliği ve yoğun saat tahmini | Tıkır
+1900	Tıkır'a yeni eklenenler: hangi yemeğin kazandırdığını gösteren menü mühendisliği ve geçmiş satışlara bakıp kaç garson gerektiğini söyleyen yoğun saat tahmini.
+1901	Yoğun saat tahmini nasıl çalışır?
+1902	Program geçmiş satışlarınıza bakar; gün ve saat bazında ne kadar yoğunluk beklendiğini ve kaç garson gerektiğini gösterir. Bu sayfadaki grafik örnek verilerle çizildi.
+1903	Menü mühendisliği ne işe yarar?
+1904	Her ürünün ne kadar sattığını ve ne kadar kazandırdığını birlikte gösterir. Ürünler yıldız, emektar, bilmece ve zayıf olarak gruplanır; menüyü buna göre düzenlersiniz.
+1905	Bu özellikler hangi pakette var?
+1906	İşletme ve Zincir paketlerinde. Paketler için size özel teklif hazırlıyoruz.
+1907	Ayrıca bir şey kurmam gerekir mi?
+1908	Hayır. Program tarayıcıdan çalışır; iki özellik de hesabınızdaki satış verileriyle çalışır.
+1909	/ Yenilikler
+1910	Son eklenenler
+1911	Hangi yemeğin gerçekten kazandırdığını ve cuma akşamı kaç garson gerektiğini program söylesin. İkisini de aşağıda örnek verilerle deneyebilirsiniz.
+1912	Menü mühendisliği örnek ekranı
+1913	Telefonda gün sonu örnek ekranı
+1914	Bu sayfada
+1915	Sorular
+1916	Örnek tahmin
+1917	Kaç garson lazım?
+1918	Bir gün seçin. Çubuklar saatlik sipariş sayısını, üstlerindeki sayılar o saat için gereken garsonu gösterir.
+1919	Gün
+1920	Pzt
+1921	Sal
+1922	Çar
+1923	Per
+1924	Cum
+1925	Cmt
+1926	Paz
+1927	Saatlik sipariş ve garson tahmini grafiği
+1928	Bir garson saatte
+1929	siparişe yetişir
+1930	Örnek verilerle çizildi. Programda tahmin, sizin geçmiş satışlarınızdan hesaplanır.
+1931	Vardiyayı yoğunluğa göre planlarsınız
+1932	Sakin saatte fazla personel beklemez
+1933	Yoğun saatte masalar beklemez
+1934	Hangi ürün çok satıp az kazandırıyor, hangisi az satıp çok kazandırıyor? Kendi menünüzden birkaç ürün yazın, grupları görün.
+1935	Daha fazlası için:
+1936	Menü mühendisliği nedir?
+1937	Hangi paketlerde olduğunu görmek için
