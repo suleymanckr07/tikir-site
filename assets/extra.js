@@ -619,10 +619,10 @@ bar.innerHTML=(logo?`<a class="mlogo" href="${esc(logo.getAttribute('href'))}" a
 lnav.querySelector('.lnav-in').appendChild(bar);
 // panel
 const p=document.createElement('div');p.className='mm';p.id='mm';p.setAttribute('role','dialog');p.setAttribute('aria-modal','true');p.setAttribute('aria-label',T[0]);p.hidden=true;
-p.innerHTML=`<div class="mm-in"><nav class="mm-l">${main.map((a,i)=>`<a href="${esc(a.getAttribute('href'))}" style="--i:${i}"${isCur(a)?' aria-current="page"':''}><span>${esc(a.textContent)}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>`).join('')}</nav>`+
+p.innerHTML=`<div class="mm-in">`+(langs.length?`<p class="mm-h mm-hl">${T[3]}</p><div class="mm-g mm-gt">${langs.map(a=>`<a href="${esc(a.getAttribute('href'))}" lang="${esc(a.lang)}"${a.hasAttribute('aria-current')?' aria-current="true"':''}>${esc(a.textContent)}</a>`).join('')}</div>`:'')+
+ `<nav class="mm-l">${main.map((a,i)=>`<a href="${esc(a.getAttribute('href'))}" style="--i:${i}"${isCur(a)?' aria-current="page"':''}><span>${esc(a.textContent)}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>`).join('')}</nav>`+
  (sek.length?`<p class="mm-h">${T[2]}</p><div class="mm-s">${sek.map(a=>`<a href="${esc(a.getAttribute('href'))}">${esc(a.textContent)}</a>`).join('')}</div>`:'')+
- (langs.length?`<p class="mm-h">${T[3]}</p><div class="mm-g">${langs.map(a=>`<a href="${esc(a.getAttribute('href'))}" lang="${esc(a.lang)}"${a.hasAttribute('aria-current')?' aria-current="true"':''}>${esc(a.textContent)}</a>`).join('')}</div>`:'')+
- `<div class="mm-c">${cta?`<a class="btn b1" href="${esc(cta.getAttribute('href'))}" data-cta="kayit">${esc(cta.textContent)}</a>`:''}${contact?`<a class="btn b2" href="${esc(contact.getAttribute('href'))}">${esc(contact.textContent)}</a>`:''}${giris?`<a class="mm-gi" href="${esc(giris.getAttribute('href'))}" data-cta="giris">${esc(giris.textContent)}</a>`:''}</div></div>`;
+  `<div class="mm-c">${cta?`<a class="btn b1" href="${esc(cta.getAttribute('href'))}" data-cta="kayit">${esc(cta.textContent)}</a>`:''}${contact?`<a class="btn b2" href="${esc(contact.getAttribute('href'))}">${esc(contact.textContent)}</a>`:''}${giris?`<a class="mm-gi" href="${esc(giris.getAttribute('href'))}" data-cta="giris">${esc(giris.textContent)}</a>`:''}</div></div>`;
 document.body.appendChild(p);
 // demo düğmesinin adı: sayfadaki ilk "Demo" bağlantısından
 const demoA=[...document.querySelectorAll('main a.btn.b2, main a.more')].find(a=>/demo|Demo|демо|عرض/.test(a.textContent));

@@ -1095,3 +1095,7 @@ html{overflow-x:clip}
 /* Telefonda üst çubukta marka adı kısalmasın */
 @media (max-width:345px){.lnav-in .lnav-t{font-size:0}}
 @media (max-width:360px){.lnav-r .btn.sm{padding:0 10px;font-size:12.5px}}
+/* Telefon menüsünde dil seçimi en üstte, tek satır */
+.mm-hl{margin-top:2px}
+.mm-gt{flex-wrap:nowrap;gap:6px;margin-bottom:8px}
+.mm-gt a{flex:1 1 0;text-align:center;padding:10px 4px;font-size:13.5px}
