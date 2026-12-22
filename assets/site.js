@@ -454,8 +454,8 @@ const PKS={
 const PCH=[['restoran','Restoran','catal'],['kafe','Kafe','kahve'],['market','Market','sepet'],['berber','Berber','makas'],['oto','Oto yıkama','araba'],[0,'Teknik servis','telefon','teknik-servis'],[0,'Giyim','giyim','giyim'],[0,'+11 sektör','kutu']];
 let pkSel=null;
 const pch=$('#pchips');
-if(pch){pch.innerHTML=PCH.map(([k,a,i,u])=>k?`<button role="tab" data-pk="${k}" aria-selected="false">${ic(i)}<span>${a}</span></button>`:`<a href="#${u||'sektorler'}">${ic(i)}<span>${a}</span></a>`).join('');
- pch.addEventListener('click',e=>{const b=e.target.closest('button[data-pk]');if(b)pickSek(b.dataset.pk,true)})}
+if(pch&&!pch.querySelector('button[data-pk]')){pch.innerHTML=PCH.map(([k,a,i,u])=>k?`<button role="tab" data-pk="${k}" aria-selected="false">${ic(i)}<span>${a}</span></button>`:`<a href="${u||'sektorler'}/">${ic(i)}<span>${a}</span></a>`).join('')}
+if(pch){pch.addEventListener('click',e=>{const b=e.target.closest('button[data-pk]');if(b)pickSek(b.dataset.pk,true)})}
 function pickSek(k,user){const P=PKS[k],S=SP[P.sp];pkSel=user?k:pkSel;
  $$('#pchips button').forEach(b=>{const on=b.dataset.pk===k;b.setAttribute('aria-selected',on);b.classList.toggle('on',on)});
  const box=$('#pbox');if(!box)return;
