@@ -92,7 +92,7 @@ function picker(){const w=document.createElement('div');w.className='swp';w.setA
  Object.keys(D).forEach(k=>{const b=document.createElement('button');b.type='button';b.dataset.c=k;b.title=T[1][k];b.setAttribute('aria-label',T[1][k]);b.style.setProperty('--a',D[k][0]);b.style.setProperty('--b',D[k][1]);b.addEventListener('click',()=>set(k,true));w.appendChild(b)});return w}
 const st=document.getElementById('stage');
 if(st){const g=document.createElement('div');g.className='dglow';g.setAttribute('aria-hidden','true');st.insertBefore(g,st.firstChild);
- const h=st.querySelector('.htx .buy');if(h)h.parentNode.insertBefore(picker(),h.nextSibling)}
+}
 document.querySelectorAll('.phead .devs').forEach(d=>{const p=d.parentNode,s=p.querySelector('.shot');p.insertBefore(picker(),s?s.nextSibling:d.nextSibling);
  if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches){const z=d.closest('.phead');
   z.addEventListener('pointermove',e=>{const b=d.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;d.style.setProperty('--try',(Math.max(-.6,Math.min(.6,x))*9).toFixed(2)+'deg');d.style.setProperty('--trx',(Math.max(-.6,Math.min(.6,-y))*6).toFixed(2)+'deg')},{passive:true});
@@ -371,8 +371,8 @@ function show(k){if(k===cur)return;const first=cur<0;cur=k;
  [M[k+1],T[k+1]].forEach(im=>{if(im&&im.loading==='lazy')im.loading='eager'})}
 function tick(){raf=0;const r=story.getBoundingClientRect(),tot=r.height-innerHeight,p=tot>0?cl(-r.top/tot):0;
  const W=stage.clientWidth,H=stage.clientHeight,hh=hx?hx.offsetHeight:300,capH=W<760?230:150;
- const nar=W<760,s0=nar?Math.max(.26,Math.min(W*.92/1000,(H-hh-70)/640)):Math.max(.3,Math.min(W*.6/1000,(H-hh-110)/640)),s1=nar?Math.max(.26,Math.min(W*.94/1000,(H-capH-60)/640)):Math.max(.3,Math.min(W*.86/1000,(H-capH-40)/640));
- const g=ease(cl(p/HE)),o=ease(cl((p-OU)/(1-OU))),s=(s0+(s1-s0)*g)*(1-.14*o),y0=nar?Math.max(64,(H-hh-640*s0)/2+20):Math.max(12,(H-hh-90-640*s0)/2),y1=Math.max(10,(H-capH-640*s1)/2),y=y0+(y1-y0)*g-24*o;
+ const nar=W<760,vh0=vt.offsetHeight||640,bo=hx?(parseFloat(getComputedStyle(hx).bottom)||64):64,av=H-hh-bo-18,s0=nar?Math.max(.2,Math.min(W*.92/1000,(av-56)/vh0)):Math.max(.3,Math.min(W*.6/1000,(H-hh-110)/640)),s1=nar?Math.max(.26,Math.min(W*.94/1000,(H-capH-60)/640)):Math.max(.3,Math.min(W*.86/1000,(H-capH-40)/640));
+ const g=ease(cl(p/HE)),o=ease(cl((p-OU)/(1-OU))),s=(s0+(s1-s0)*g)*(1-.14*o),y0=nar?Math.max(40,56+(av-56-vh0*s0)/2):Math.max(12,(H-hh-90-640*s0)/2),y1=Math.max(10,(H-capH-640*s1)/2),y=y0+(y1-y0)*g-24*o;
  vt.style.setProperty('--s',s.toFixed(4));vt.style.setProperty('--y',y.toFixed(1)+'px');
  const q=cl((p-HE)/(OU-HE))*N;show(Math.min(N-1,Math.floor(q)));
  B.forEach((b,i)=>b.style.setProperty('--f',cl(q-i).toFixed(3)))}

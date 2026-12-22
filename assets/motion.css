@@ -1304,3 +1304,14 @@ footer{content-visibility:auto;contain-intrinsic-size:auto 420px}
 .vt-txt p{position:relative;inset:auto;grid-area:1/1}
 .rs-dm{color:#fff!important}.rs-new{color:#0b1a17!important}
 .vplay span.sr,summary span.sr,.kbtn span.sr{padding:0!important;background:none!important;backdrop-filter:none!important}
+/* Üst kısım sadeleştirme: masaüstünde ikinci çubuk yalnız kaydırınca görünür */
+@media(min-width:834px){
+ .lnav{position:fixed;left:0;right:0;top:0;transform:translateY(-100%);opacity:0;visibility:hidden;transition:transform .35s var(--ease),opacity .35s,visibility 0s .35s}
+ .lnav.sc{transform:none;opacity:1;visibility:visible;transition:transform .35s var(--ease),opacity .35s}
+}
+/* Telefonda giriş: yalnız başlık, düğmeler ve sesli dinle */
+@media(max-width:833px){
+ .htx .hn{display:none}
+ .htx .buy>div:first-child{display:none}
+ .htx .buy{background:none;padding:0;border-radius:0;gap:0;margin-top:16px}
+}
